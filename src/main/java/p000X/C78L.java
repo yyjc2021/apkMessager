@@ -1,0 +1,22 @@
+package p000X;
+
+import com.facebook.video.common.playerorigin.PlayerOrigin;
+
+/* renamed from: X.78L, reason: invalid class name */
+/* loaded from: classes4.dex */
+public final class C78L implements Runnable {
+    public static final String __redex_internal_original_name = "ThreadBackgroundVideoHelper$maybePlayVideo$1";
+    public final /* synthetic */ String A00;
+
+    public C78L(String str) {
+        this.A00 = str;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        C167327sI c167327sIA06 = ((C131276Fw) C272118f.A01(66885)).A06(PlayerOrigin.A03, this.A00);
+        if (C24750yX.areEqual(c167327sIA06 != null ? c167327sIA06.A18() : null, "Valid")) {
+            c167327sIA06.ChJ(EnumC105054wK.A09);
+        }
+    }
+}

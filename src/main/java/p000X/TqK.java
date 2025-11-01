@@ -1,0 +1,24 @@
+package p000X;
+
+/* loaded from: classes11.dex */
+public final class TqK implements InterfaceC60205UDk {
+    public static final TqK A00 = new TqK();
+    public static final C58543TMy A01;
+    public static final C58543TMy A02;
+    public static final C58543TMy A03;
+    public static final C58543TMy A04;
+
+    static {
+        TWH twhA00 = TWH.A00();
+        EnumC56722STf enumC56722STf = EnumC56722STf.DEFAULT;
+        A01 = TWH.A0C(enumC56722STf, twhA00);
+        A02 = TWH.A0E(enumC56722STf, "isColdCall");
+        A03 = TWH.A0F(enumC56722STf, "imageInfo");
+        A04 = TWH.A0G(enumC56722STf, "detectorOptions");
+    }
+
+    @Override // p000X.InterfaceC60119U8w
+    public final /* bridge */ /* synthetic */ void AQp(Object obj, Object obj2) {
+        throw null;
+    }
+}

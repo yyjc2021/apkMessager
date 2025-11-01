@@ -1,0 +1,191 @@
+package p000X;
+
+import android.content.Context;
+import androidx.lifecycle.LifecycleOwner;
+import com.facebook.auth.usersession.FbUserSession;
+import com.facebook.messaging.advancedcrypto.plugins.core.privacysettings.securityalerts.PrivacySettingsSecurityAlertsRow;
+import com.facebook.messaging.encryptedbackups.plugins.privacysettings.PrivacySettingEncryptedBackups;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.concurrent.atomic.AtomicInteger;
+import redex.C$StoreFenceHelper;
+
+/* renamed from: X.Tdc, reason: case insensitive filesystem */
+/* loaded from: classes11.dex */
+public final class C58843Tdc implements EAS {
+    public int A00;
+    public Context A01;
+    public LifecycleOwner A02;
+    public FbUserSession A03;
+    public C4H2 A04;
+    public C1YE A05;
+    public InterfaceC36308HNj A06;
+    public PrivacySettingsSecurityAlertsRow A07;
+    public PrivacySettingEncryptedBackups A08;
+    public Object A09;
+    public Object A0A;
+
+    private boolean A00() {
+        boolean zA00;
+        Boolean bool;
+        Object obj;
+        Boolean boolBZU;
+        if (this.A09 == null) {
+            AtomicInteger atomicIntegerA15 = C18N.A15();
+            C1YE c1ye = this.A05;
+            String strA00 = AbstractC93724aA.A00(4);
+            c1ye.A02("messaging.advancedcrypto.core.privacysettings.securityalerts.PrivacySettingsSecurityAlertsRow");
+            try {
+                try {
+                    C4H2 c4h2 = this.A04;
+                    if (c4h2 == null || (boolBZU = c4h2.BZU(strA00)) == null) {
+                        int i = C1Y5.A00;
+                        zA00 = (AbstractC124295tE.A00 != i || (bool = AbstractC124295tE.A01) == null) ? AbstractC124295tE.A00(c1ye, atomicIntegerA15, i) : bool.booleanValue();
+                    } else {
+                        zA00 = boolBZU.booleanValue();
+                    }
+                    if (zA00) {
+                        this.A07 = new PrivacySettingsSecurityAlertsRow(this.A03, this.A01);
+                        obj = C1Y5.A02;
+                    } else {
+                        obj = C1Y5.A03;
+                    }
+                    this.A09 = obj;
+                } catch (Exception e) {
+                    this.A09 = C1Y5.A03;
+                    throw e;
+                }
+            } finally {
+                C18P.A17(c1ye);
+            }
+        }
+        return this.A09 != C1Y5.A03;
+    }
+
+    private boolean A01() {
+        boolean zA00;
+        Boolean bool;
+        Object obj;
+        Boolean boolBZU;
+        if (this.A0A == null) {
+            AtomicInteger atomicIntegerA15 = C18N.A15();
+            C1YE c1ye = this.A05;
+            c1ye.A02("messaging.encryptedbackups.privacysettings.PrivacySettingEncryptedBackups");
+            try {
+                try {
+                    C4H2 c4h2 = this.A04;
+                    if (c4h2 == null || (boolBZU = c4h2.BZU("com.facebook.messaging.encryptedbackups.plugins.EncryptedBackupsKillSwitch")) == null) {
+                        int i = C1Y5.A00;
+                        zA00 = (AbstractC464822s.A00 != i || (bool = AbstractC464822s.A01) == null) ? AbstractC464822s.A00(c1ye, atomicIntegerA15, i) : bool.booleanValue();
+                    } else {
+                        zA00 = boolBZU.booleanValue();
+                    }
+                    if (zA00) {
+                        Context context = this.A01;
+                        InterfaceC36308HNj interfaceC36308HNj = this.A06;
+                        FbUserSession fbUserSession = this.A03;
+                        C18Q.A0W(context, interfaceC36308HNj, fbUserSession);
+                        PrivacySettingEncryptedBackups privacySettingEncryptedBackups = new PrivacySettingEncryptedBackups();
+                        privacySettingEncryptedBackups.A00 = context;
+                        privacySettingEncryptedBackups.A02 = interfaceC36308HNj;
+                        privacySettingEncryptedBackups.A01 = fbUserSession;
+                        C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+                        this.A08 = privacySettingEncryptedBackups;
+                        obj = C1Y5.A02;
+                    } else {
+                        obj = C1Y5.A03;
+                    }
+                    this.A0A = obj;
+                } catch (Exception e) {
+                    this.A0A = C1Y5.A03;
+                    throw e;
+                }
+            } finally {
+                C18P.A17(c1ye);
+            }
+        }
+        return this.A0A != C1Y5.A03;
+    }
+
+    /* JADX WARN: Type inference failed for: r2v3, types: [boolean, int] */
+    @Override // p000X.EAS
+    public List ALS(C0Kf c0Kf) {
+        AtomicInteger atomicIntegerA15 = C18N.A15();
+        C1YE c1ye = this.A05;
+        String strA0h = AbstractC56224RyX.A0h(c1ye);
+        try {
+            int i = this.A00;
+            int i2 = i;
+            if (i == -1) {
+                ?? A1N = AnonymousClass001.A1N(A01() ? 1 : 0);
+                int i3 = A1N;
+                if (A00()) {
+                    i3 = A1N + 1;
+                }
+                this.A00 = i3;
+                i2 = i3;
+            }
+            ArrayList arrayListA0u = AnonymousClass001.A0u(i2);
+            if (A01()) {
+                atomicIntegerA15.getAndIncrement();
+                c1ye.A04("messaging.encryptedbackups.privacysettings.PrivacySettingEncryptedBackups", strA0h);
+                try {
+                    try {
+                        ECI.A1E(c0Kf, this.A08.A00(), arrayListA0u);
+                    } catch (Exception e) {
+                        throw e;
+                    }
+                } finally {
+                    C18P.A18(c1ye);
+                }
+            }
+            if (A00()) {
+                atomicIntegerA15.getAndIncrement();
+                c1ye.A04("messaging.advancedcrypto.core.privacysettings.securityalerts.PrivacySettingsSecurityAlertsRow", strA0h);
+                ECI.A1E(c0Kf, this.A07.A00(), arrayListA0u);
+                C18P.A18(c1ye);
+            }
+            return arrayListA0u;
+        } finally {
+            c1ye.A00();
+        }
+    }
+
+    @Override // p000X.EAS
+    public void Bh9() {
+        C18N.A19();
+        AbstractC56225RyY.A1E(this.A05);
+    }
+
+    @Override // p000X.EAS
+    public void DDt() {
+        AtomicInteger atomicIntegerA15 = C18N.A15();
+        C1YE c1ye = this.A05;
+        c1ye.A05("messaging.messengerprefs.privacysettings.settingitems.PrivacySettingsItemInterfaceSpec", "subscribe");
+        try {
+            if (A01()) {
+                atomicIntegerA15.getAndIncrement();
+                c1ye.A04("messaging.encryptedbackups.privacysettings.PrivacySettingEncryptedBackups", "subscribe");
+                try {
+                    try {
+                        this.A08.A02.DJE();
+                        C18P.A18(c1ye);
+                    } catch (Exception e) {
+                        throw e;
+                    }
+                } catch (Throwable th) {
+                    C18P.A18(c1ye);
+                    throw th;
+                }
+            }
+        } finally {
+            c1ye.A00();
+        }
+    }
+
+    @Override // p000X.EAS
+    public void DHE() {
+        C18N.A19();
+        AbstractC56224RyX.A0w(this.A05);
+    }
+}

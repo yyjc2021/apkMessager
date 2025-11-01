@@ -1,0 +1,315 @@
+package com.meta.metaai.imagine.model;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.facebookpay.offsite.models.message.OffsiteInitAvailabilityRequestKt;
+import kotlin.enums.EnumEntries;
+import p000X.AbstractC22360AkL;
+import p000X.AbstractC269016z;
+import p000X.C42123Jvq;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* loaded from: classes8.dex */
+public final class ImagineSource implements Parcelable {
+    public static final /* synthetic */ EnumEntries A00;
+    public static final /* synthetic */ ImagineSource[] A01;
+    public static final ImagineSource A02;
+    public static final ImagineSource A03;
+    public static final ImagineSource A04;
+    public static final ImagineSource A05;
+    public static final ImagineSource A06;
+    public static final ImagineSource A07;
+    public static final ImagineSource A08;
+    public static final ImagineSource A09;
+    public static final ImagineSource A0A;
+    public static final ImagineSource A0B;
+    public static final ImagineSource A0C;
+    public static final ImagineSource A0D;
+    public static final ImagineSource A0E;
+    public static final ImagineSource A0F;
+    public static final ImagineSource A0G;
+    public static final ImagineSource A0H;
+    public static final ImagineSource A0I;
+    public static final ImagineSource A0J;
+    public static final ImagineSource A0K;
+    public static final ImagineSource A0L;
+    public static final ImagineSource A0M;
+    public static final ImagineSource A0N;
+    public static final ImagineSource A0O;
+    public static final ImagineSource A0P;
+    public static final ImagineSource A0Q;
+    public static final ImagineSource A0R;
+    public static final ImagineSource A0S;
+    public static final ImagineSource A0T;
+    public static final ImagineSource A0U;
+    public static final ImagineSource A0V;
+    public static final ImagineSource A0W;
+    public static final ImagineSource A0X;
+    public static final ImagineSource A0Y;
+    public static final ImagineSource A0Z;
+    public static final ImagineSource A0a;
+    public static final ImagineSource A0b;
+    public static final ImagineSource A0c;
+    public static final ImagineSource A0d;
+    public static final ImagineSource A0e;
+    public static final ImagineSource A0f;
+    public static final ImagineSource A0g;
+    public static final ImagineSource A0h;
+    public static final ImagineSource A0i;
+    public static final ImagineSource A0j;
+    public static final ImagineSource A0k;
+    public static final ImagineSource A0l;
+    public static final ImagineSource A0m;
+    public static final ImagineSource A0n;
+    public static final ImagineSource A0o;
+    public static final ImagineSource A0p;
+    public static final ImagineSource A0q;
+    public static final ImagineSource A0r;
+    public static final ImagineSource A0s;
+    public static final ImagineSource A0t;
+    public static final ImagineSource A0u;
+    public static final ImagineSource A0v;
+    public static final ImagineSource A0w;
+    public static final ImagineSource A0x;
+    public static final ImagineSource A0y;
+    public static final ImagineSource A0z;
+    public static final ImagineSource A10;
+    public static final ImagineSource A11;
+    public static final ImagineSource A12;
+    public static final ImagineSource A13;
+    public static final ImagineSource A14;
+    public static final ImagineSource A15;
+    public static final ImagineSource A16;
+    public static final ImagineSource A17;
+    public static final ImagineSource A18;
+    public static final ImagineSource A19;
+    public static final ImagineSource A1A;
+    public static final ImagineSource A1B;
+    public static final ImagineSource A1C;
+    public static final ImagineSource A1D;
+    public static final ImagineSource A1E;
+    public static final ImagineSource A1F;
+    public static final ImagineSource A1G;
+    public static final ImagineSource A1H;
+    public static final ImagineSource A1I;
+    public static final ImagineSource A1J;
+    public static final ImagineSource A1K;
+    public static final ImagineSource A1L;
+    public static final ImagineSource A1M;
+    public static final ImagineSource A1N;
+    public static final ImagineSource A1O;
+    public static final ImagineSource A1P;
+    public static final Parcelable.Creator CREATOR;
+    public final String value;
+
+    static {
+        ImagineSource imagineSourceA00 = A00("FB_STORY", "FbStory", 0);
+        A0K = imagineSourceA00;
+        ImagineSource imagineSourceA002 = A00("IG_STORY", "IgStory", 1);
+        A0l = imagineSourceA002;
+        ImagineSource imagineSourceA003 = A00("IG_PROFILE", "IgProfile", 2);
+        A0j = imagineSourceA003;
+        ImagineSource imagineSourceA004 = A00("IG_CALLING", "IgCalling", 3);
+        A0P = imagineSourceA004;
+        ImagineSource imagineSourceA005 = A00("IG_COMPOSER_OVERFLOW", "IgComposerOverflow", 4);
+        A0T = imagineSourceA005;
+        ImagineSource imagineSourceA006 = A00("IG_GROUP_CHAT_IMAGE", "IgGroupChatImage", 5);
+        A0d = imagineSourceA006;
+        ImagineSource imagineSourceA007 = A00("IG_STICKER_TRAY", "IgStickerTray", 6);
+        A0k = imagineSourceA007;
+        ImagineSource imagineSourceA008 = A00("IG_IMAGINE_CREATE_MUSTACHE", "IgImagineCreateMustache", 7);
+        A0e = imagineSourceA008;
+        ImagineSource imagineSourceA009 = A00("IG_MEMU_IN_FEED_IMAGINE_YOURSELF_MUSTACHE", "IgMemuInFeedImagineYourselfMustache", 8);
+        A0g = imagineSourceA009;
+        ImagineSource imagineSourceA0010 = A00("IG_MEMU_IN_FEED_STORY_MIMICRY", "IgMemuInFeedStoryMimicry", 9);
+        A0h = imagineSourceA0010;
+        ImagineSource imagineSourceA0011 = A00("IG_EDIT_WITH_AI_MUSTACHE", "IgEditWithAiMustache", 10);
+        A0c = imagineSourceA0011;
+        ImagineSource imagineSourceA0012 = A00("IG_EDIT_WITH_AI_LONG_PRESS_FOR_IMAGINE_IMAGE", "IgEditWithAiLongPressForImagineImage", 11);
+        A0Y = imagineSourceA0012;
+        ImagineSource imagineSourceA0013 = A00("IG_EDIT_WITH_AI_LONG_PRESS_FOR_USER_IMAGE", "IgEditWithAiLongPressForUserImage", 12);
+        A0Z = imagineSourceA0013;
+        ImagineSource imagineSourceA0014 = A00("IG_EDIT_WITH_AI_MEDIA_VIEWER_FOR_IMAGINE_IMAGE", "IgEditWithAiMediaViewerForImagineImage", 13);
+        A0a = imagineSourceA0014;
+        ImagineSource imagineSourceA0015 = A00("IG_EDIT_WITH_AI_MEDIA_VIEWER_FOR_USER_IMAGE", "IgEditWithAiMediaViewerForUserImage", 14);
+        A0b = imagineSourceA0015;
+        ImagineSource imagineSourceA0016 = A00("IG_EDIT_WITH_AI_IN_THREAD_SHORTCUT_FOR_IMAGINE_IMAGE", "IgEditWithAiInThreadShortcutForImagineImage", 15);
+        A0W = imagineSourceA0016;
+        ImagineSource imagineSourceA0017 = A00("IG_EDIT_WITH_AI_IN_THREAD_SHORTCUT_FOR_USER_IMAGE", "IgEditWithAiInThreadShortcutForUserImage", 16);
+        A0X = imagineSourceA0017;
+        ImagineSource imagineSourceA0018 = A00("IG_IMAGINE_THIS_LONG_PRESS", "IgImagineThisLongPress", 17);
+        A0f = imagineSourceA0018;
+        ImagineSource imagineSourceA0019 = A00("IG_DIRECT_CELEBRATION_INTENT", "IgDirectCelebrationIntent", 18);
+        A0V = imagineSourceA0019;
+        ImagineSource imagineSourceA0020 = A00("IG_META_AI_INTENT_DETECTION_MUSTACHE", "IgMetaAIIntentDetectionMustache", 19);
+        A0i = imagineSourceA0020;
+        ImagineSource imagineSourceA0021 = A00("IG_COMPOSER_GALLERY", "IgComposerGallery", 20);
+        A0S = imagineSourceA0021;
+        ImagineSource imagineSourceA0022 = A00("IG_AI_STUDIO_SCENE_CREATION", "IgAiStudioSceneCreation", 21);
+        A0O = imagineSourceA0022;
+        ImagineSource imagineSourceA0023 = A00("MSGR_STORY", "MsgrStory", 22);
+        A1B = imagineSourceA0023;
+        ImagineSource imagineSourceA0024 = A00("FB_FEED_SPROUT", "FbFeedSprout", 23);
+        A0C = imagineSourceA0024;
+        ImagineSource imagineSourceA0025 = A00("FB_FEED_REWRITE_TRAY", "FbFeedRewriteTray", 24);
+        A0A = imagineSourceA0025;
+        ImagineSource imagineSourceA0026 = A00("FB_FEED_SATP_BACKGROUND_PICKER", "FbFeedSatpBackgroundPicker", 25);
+        A0B = imagineSourceA0026;
+        ImagineSource imagineSourceA0027 = A00("MSGR_INTERNAL_SETTINGS", "MsgrInternalSettings", 26);
+        A12 = imagineSourceA0027;
+        ImagineSource imagineSourceA0028 = A00("MSGR_CALLING", "MsgrCalling", 27);
+        A0o = imagineSourceA0028;
+        ImagineSource imagineSourceA0029 = A00("MSGR_COMPOSER_BUTTON", "MsgrComposerButton", 28);
+        A0r = imagineSourceA0029;
+        ImagineSource imagineSourceA0030 = A00("MSGR_COMPOSER_GALLERY", "MsgrComposerGallery", 29);
+        A0s = imagineSourceA0030;
+        ImagineSource imagineSourceA0031 = A00("MSGR_COMPOSER_OVERFLOW", "MsgrComposerOverflow", 30);
+        A0v = imagineSourceA0031;
+        ImagineSource imagineSourceA0032 = A00("MSGR_COMPOSER_LONG_PRESS_FOR_BOT_IMAGE", "MsgrComposerLongPressForBotImage", 31);
+        A0t = imagineSourceA0032;
+        ImagineSource imagineSourceA0033 = A00("MSGR_COMPOSER_LONG_PRESS_FOR_USER_IMAGE", "MsgrComposerLongPressForUserImage", 32);
+        A0u = imagineSourceA0033;
+        ImagineSource imagineSourceA0034 = A00("MSGR_GROUP_CHAT_IMAGE", "MsgrGroupChatImage", 33);
+        A0y = imagineSourceA0034;
+        ImagineSource imagineSourceA0035 = A00("MSGR_MUSTACHE_NUX", "MsgrMustacheNux", 34);
+        A16 = imagineSourceA0035;
+        ImagineSource imagineSourceA0036 = A00("FB_MUSTACHE_NUX", "FbMustacheNux", 35);
+        A0D = imagineSourceA0036;
+        ImagineSource imagineSourceA0037 = A00("MSGR_MEDIA_VIEWER_FOR_BOT_IMAGE", "MsgrMediaViewerForBotImage", 36);
+        A14 = imagineSourceA0037;
+        ImagineSource imagineSourceA0038 = A00("MSGR_MEDIA_VIEWER_FOR_USER_IMAGE", "MsgrMediaViewerForUserImage", 37);
+        A15 = imagineSourceA0038;
+        ImagineSource imagineSourceA0039 = A00("MSGR_AI_CARD", "MsgrAiCard", 38);
+        A0m = imagineSourceA0039;
+        ImagineSource imagineSourceA0040 = A00("FB_COMMENTS", "FbComments", 39);
+        A07 = imagineSourceA0040;
+        ImagineSource imagineSourceA0041 = A00("FOA_NATIVE_PLAYGROUND", "FOANativePlayground", 40);
+        A0L = imagineSourceA0041;
+        ImagineSource imagineSourceA0042 = A00("FB_FEED_CTA_PROFILE", "FbFeedCTAProfile", 41);
+        A09 = imagineSourceA0042;
+        ImagineSource imagineSourceA0043 = A00("FB_FEED_CTA_COMPOSER", "FbFeedCTAProfile", 42);
+        A08 = imagineSourceA0043;
+        ImagineSource imagineSourceA0044 = A00("BLOKS", "Bloks", 43);
+        A02 = imagineSourceA0044;
+        ImagineSource imagineSourceA0045 = A00("FB_PROFILE_COVER_PHOTO", "FbProfileCoverPhoto", 44);
+        A0E = imagineSourceA0045;
+        ImagineSource imagineSourceA0046 = A00("FB_PROFILE_PHOTO", "FbProfilePhoto", 45);
+        A0F = imagineSourceA0046;
+        ImagineSource imagineSourceA0047 = A00("FB_STORIES_VIEWER_ATTRIBUTION", "FbStoriesViewerAttribution", 46);
+        A0J = imagineSourceA0047;
+        ImagineSource imagineSourceA0048 = A00("FB_STORIES_MIDCARD", "FbStoriesMidcard", 47);
+        A0H = imagineSourceA0048;
+        ImagineSource imagineSourceA0049 = A00("FB_STORIES_BACKDROP", "FbStoriesBackdrop", 48);
+        A0G = imagineSourceA0049;
+        ImagineSource imagineSourceA0050 = A00("MSGR_IMAGINE_LONG_PRESS", "MsgrImagineLongPress", 49);
+        A0z = imagineSourceA0050;
+        ImagineSource imagineSourceA0051 = A00("MSGR_IMAGINE_MUSTACHE_NUX", "MsgrImagineMustacheNux", 50);
+        A10 = imagineSourceA0051;
+        ImagineSource imagineSourceA0052 = A00("FB_STORIES_TRY_IMAGINE_STICKER", "FbStoriesTryImagineSticker", 51);
+        A0I = imagineSourceA0052;
+        ImagineSource imagineSourceA0053 = A00("MSGR_STANDALONE_COMMUNITY_PHOTO", "MsgrStandaloneCommunityImage", 52);
+        A1A = imagineSourceA0053;
+        ImagineSource imagineSourceA0054 = A00("FB_AD", "FbAd", 53);
+        A03 = imagineSourceA0054;
+        ImagineSource imagineSourceA0055 = A00("FB_AD_STORY", "FbAdStory", 54);
+        A04 = imagineSourceA0055;
+        ImagineSource imagineSourceA0056 = A00("SLV_GALLERY", "SlvGallery", 55);
+        A1I = imagineSourceA0056;
+        ImagineSource imagineSourceA0057 = A00("MSGR_AI_STUDIO_AVATAR_IMAGE", "MsgrAiStudioAvatarImage", 56);
+        A0n = imagineSourceA0057;
+        ImagineSource imagineSourceA0058 = A00("MSGR_MEDIA_EDITOR", "MsgrMediaEditor", 57);
+        A13 = imagineSourceA0058;
+        ImagineSource imagineSourceA0059 = A00("FB_AI_CHARACTER_CONTENT", "FBAiCharacterContent", 58);
+        A06 = imagineSourceA0059;
+        ImagineSource imagineSourceA0060 = A00("FB_AI_CHARACTERS_STYLES_SELECTION", "FBAiCharactersStylesSelection", 59);
+        A05 = imagineSourceA0060;
+        ImagineSource imagineSourceA0061 = A00("IG_CANVAS_INSPIRATION_COMPOSER", "IgCanvasInspirationComposer", 60);
+        A0R = imagineSourceA0061;
+        ImagineSource imagineSourceA0062 = A00("MSGR_CANVAS_INSPIRATION_COMPOSER", "MsgrCanvasInspirationComposer", 61);
+        A0q = imagineSourceA0062;
+        ImagineSource imagineSourceA0063 = A00("IG_CANVAS_CREATE_LONG_PRESS", "IgCanvasCreateLongPress", 62);
+        A0Q = imagineSourceA0063;
+        ImagineSource imagineSourceA0064 = A00("MSGR_CANVAS_CREATE_LONG_PRESS", "MsgrCanvasCreateLongPress", 63);
+        A0p = imagineSourceA0064;
+        ImagineSource imagineSourceA0065 = A00("WHATSAPP", "Whatsapp", 64);
+        A1P = imagineSourceA0065;
+        ImagineSource imagineSourceA0066 = A00("MSGR_PHOTO_MESSAGE_SIDE_ENTRY_FOR_BOT_IMAGE", "MsgrPhotoMessageSideEntryForBotImage", 65);
+        A17 = imagineSourceA0066;
+        ImagineSource imagineSourceA0067 = A00("MSGR_PHOTO_MESSAGE_SIDE_ENTRY_FOR_USER_IMAGE", "MsgrPhotoMessageSideEntryForUserImage", 66);
+        A18 = imagineSourceA0067;
+        ImagineSource imagineSourceA0068 = A00("MSGR_DETERMINISTIC_ENTRYPOINT", "MsgrDeterministicEntrypoint", 67);
+        A0w = imagineSourceA0068;
+        ImagineSource imagineSourceA0069 = A00("IG_AI_CHARACTER_PROFILE_PICTURE_EDIT", "IgAiCharacterProfilePictureEdit", 68);
+        A0M = imagineSourceA0069;
+        ImagineSource imagineSourceA0070 = A00("MSGR_EDIT_MUSTACHE_NUX", "MsgrEditMustacheNux", 69);
+        A0x = imagineSourceA0070;
+        ImagineSource imagineSourceA0071 = A00("MSGR_IMAGINE_UPSELL_ADMIN_TEXT", "MsgrImagineUpsellAdminText", 70);
+        A11 = imagineSourceA0071;
+        ImagineSource imagineSourceA0072 = A00("SLV_CHARACTERS", "SlvCharacters", 71);
+        A1C = imagineSourceA0072;
+        ImagineSource imagineSourceA0073 = A00("SLV_WEARABLES_LIGHTBOX", "SlvWearablesLightbox", 72);
+        A1O = imagineSourceA0073;
+        ImagineSource imagineSourceA0074 = A00("SLV_COMPOSER_ATTACHMENT", "SlvComposerAttachment", 73);
+        A1D = imagineSourceA0074;
+        ImagineSource imagineSourceA0075 = A00("SLV_COMPOSER_CAMERA_ATTACHMENT", "SlvComposerCameraAttachment", 74);
+        A1E = imagineSourceA0075;
+        ImagineSource imagineSourceA0076 = A00("SLV_WEARABLES_COMPOSE_LIGHTBOX", "SlvWearablesComposeLightbox", 75);
+        A1N = imagineSourceA0076;
+        ImagineSource imagineSourceA0077 = A00("SLV_IN_THREAD_LIGHTBOX", "SlvInThreadLightbox", 76);
+        A1K = imagineSourceA0077;
+        ImagineSource imagineSourceA0078 = A00("SLV_IN_RESPONSE_TOOLBAR", "SlvInResponseToolbar", 77);
+        A1J = imagineSourceA0078;
+        ImagineSource imagineSourceA0079 = A00("SLV_DEEPLINK", "SlvDeeplink", 78);
+        A1H = imagineSourceA0079;
+        ImagineSource imagineSourceA0080 = A00("SLV_REMIX", "SlvRemix", 79);
+        A1M = imagineSourceA0080;
+        ImagineSource imagineSourceA0081 = A00("IG_AI_STUDIO_AVATAR_IMAGE", "IgAiStudioAvatarImage", 80);
+        A0N = imagineSourceA0081;
+        ImagineSource imagineSourceA0082 = A00("SLV_CONVERSATION_STARTER", "SlvConversationStarter", 81);
+        A1F = imagineSourceA0082;
+        ImagineSource imagineSourceA0083 = A00("SLV_CONVERSATION_STARTER_IN_PROMPT_RESPONSE", "SilverstoneConversationStarterInPromptResponse", 82);
+        A1G = imagineSourceA0083;
+        ImagineSource imagineSourceA0084 = A00("SLV_NOTIFICATION", "SlvNotification", 83);
+        A1L = imagineSourceA0084;
+        ImagineSource imagineSourceA0085 = A00("MSGR_RTC_LOCAL_MEDIA_SHARE", "MsgrRtcLocalMediaShare", 84);
+        A19 = imagineSourceA0085;
+        ImagineSource imagineSourceA0086 = A00("IG_CONNECT_2025_DEEPLINK", "IgConnect2025Deeplink", 85);
+        A0U = imagineSourceA0086;
+        ImagineSource imagineSourceA0087 = A00(OffsiteInitAvailabilityRequestKt.DEFAULT_PARTNER_ID, "Unknown", 86);
+        ImagineSource[] imagineSourceArr = new ImagineSource[87];
+        System.arraycopy(new ImagineSource[]{imagineSourceA00, imagineSourceA002, imagineSourceA003, imagineSourceA004, imagineSourceA005, imagineSourceA006, imagineSourceA007, imagineSourceA008, imagineSourceA009, imagineSourceA0010, imagineSourceA0011, imagineSourceA0012, imagineSourceA0013, imagineSourceA0014, imagineSourceA0015, imagineSourceA0016, imagineSourceA0017, imagineSourceA0018, imagineSourceA0019, imagineSourceA0020, imagineSourceA0021, imagineSourceA0022, imagineSourceA0023, imagineSourceA0024, imagineSourceA0025, imagineSourceA0026, imagineSourceA0027}, 0, imagineSourceArr, 0, 27);
+        System.arraycopy(new ImagineSource[]{imagineSourceA0028, imagineSourceA0029, imagineSourceA0030, imagineSourceA0031, imagineSourceA0032, imagineSourceA0033, imagineSourceA0034, imagineSourceA0035, imagineSourceA0036, imagineSourceA0037, imagineSourceA0038, imagineSourceA0039, imagineSourceA0040, imagineSourceA0041, imagineSourceA0042, imagineSourceA0043, imagineSourceA0044, imagineSourceA0045, imagineSourceA0046, imagineSourceA0047, imagineSourceA0048, imagineSourceA0049, imagineSourceA0050, imagineSourceA0051, imagineSourceA0052, imagineSourceA0053, imagineSourceA0054}, 0, imagineSourceArr, 27, 27);
+        System.arraycopy(new ImagineSource[]{imagineSourceA0055, imagineSourceA0056, imagineSourceA0057, imagineSourceA0058, imagineSourceA0059, imagineSourceA0060, imagineSourceA0061, imagineSourceA0062, imagineSourceA0063, imagineSourceA0064, imagineSourceA0065, imagineSourceA0066, imagineSourceA0067, imagineSourceA0068, imagineSourceA0069, imagineSourceA0070, imagineSourceA0071, imagineSourceA0072, imagineSourceA0073, imagineSourceA0074, imagineSourceA0075, imagineSourceA0076, imagineSourceA0077, imagineSourceA0078, imagineSourceA0079, imagineSourceA0080, imagineSourceA0081}, 0, imagineSourceArr, 54, 27);
+        System.arraycopy(new ImagineSource[]{imagineSourceA0082, imagineSourceA0083, imagineSourceA0084, imagineSourceA0085, imagineSourceA0086, imagineSourceA0087}, 0, imagineSourceArr, 81, 6);
+        A01 = imagineSourceArr;
+        A00 = AbstractC269016z.A00(imagineSourceArr);
+        CREATOR = C42123Jvq.A00(38);
+    }
+
+    public ImagineSource(String str, int i, String str2) {
+        this.value = str2;
+    }
+
+    public static ImagineSource A00(String str, String str2, int i) {
+        return new ImagineSource(str, i, str2);
+    }
+
+    public static ImagineSource valueOf(String str) {
+        return (ImagineSource) Enum.valueOf(ImagineSource.class, str);
+    }
+
+    public static ImagineSource[] values() {
+        return (ImagineSource[]) A01.clone();
+    }
+
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        AbstractC22360AkL.A0z(parcel, this);
+    }
+}

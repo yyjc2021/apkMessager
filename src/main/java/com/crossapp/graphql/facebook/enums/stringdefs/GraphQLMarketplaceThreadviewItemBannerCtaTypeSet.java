@@ -1,0 +1,22 @@
+package com.crossapp.graphql.facebook.enums.stringdefs;
+
+import com.facebookpay.offsite.models.message.OffsiteInitAvailabilityRequestKt;
+import java.util.Set;
+import p000X.AbstractC23750vr;
+import p000X.C18O;
+import p000X.ECH;
+
+/* loaded from: classes11.dex */
+public final class GraphQLMarketplaceThreadviewItemBannerCtaTypeSet {
+    public static final Set A00;
+
+    static {
+        String[] strArr = new String[52];
+        ECH.A1Y(new String[]{"MORE_OPTIONS", "NONE", "OPEN_NATIVE", "RATE_BUYER", "RATE_SELLER", "REPORT_BUYER", "REPORT_PRO", "REPORT_SELLER", "REQUEST_BUYER_RATING", "REQUEST_LOCAL_DELIVERY", "REQUEST_PAYMENT", "SAVED_REPLIES", "SEE_DETAILS", "SEE_DETAILS_GROUP", "SEND_PAYMENT", "SERVER_MUTATION", "SHIPPED_MAKE_OFFER", "SHOW_SAFETY_TIPS", "SHOW_TRANSACTION_SURVEY", "TEST_DRIVE_HOME_TOUR", "TOGGLE_FOLLOW_SELLER", "UNIVERSAL_ORDER_TRACKER", OffsiteInitAvailabilityRequestKt.DEFAULT_PARTNER_ID, "VIEW_PROFILE", "VIEW_SIMILAR_ITEMS"}, C18O.A1X(new String[]{"BUYER_INITIATED_PAYMENT", "CHANGE_AVAILABILITY", "CHANGE_AVAILABILITY_AND_RATE", "CHANGE_AVAILABILITY_AND_SHOW_SELECT_BUYER", "CHANGE_AVAILABILITY_AND_SHOW_TRANSACTION_SURVEY", "CHANGE_RATING", "CHECKOUT", "CLOSE_THREAD", "CONTINUE_ON_WHATSAPP", "CREATE_DISCOUNT", "CREATE_INVOICE", "CREATE_MEETING_PLAN", "CREATE_NEW_ITEM", "FIND_SIMILAR", "FOLLOW_SELLER", "GET_DELIVERY", "LABEL_CHAT", "MAKE_OFFER", "MARK_AS_AVAILABLE", "MARK_AS_PAID", "MARK_AS_PENDING", "MARK_AS_SHIPPED", "MARK_AS_SOLD", "MARK_AS_SOLD_GROUP", "MEETING_PLAN", "MEETING_PLAN_SAFETY_HUB", "MESSAGE_SETTINGS"}, strArr) ? 1 : 0, strArr);
+        A00 = AbstractC23750vr.A05(strArr);
+    }
+
+    public static final Set getSet() {
+        return A00;
+    }
+}

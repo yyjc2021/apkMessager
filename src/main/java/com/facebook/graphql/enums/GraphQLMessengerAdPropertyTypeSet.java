@@ -1,0 +1,13 @@
+package com.facebook.graphql.enums;
+
+import java.util.Set;
+import p000X.AbstractC22363AkO;
+
+/* loaded from: classes7.dex */
+public final class GraphQLMessengerAdPropertyTypeSet {
+    public static final Set A00 = AbstractC22363AkO.A0r("OFFSITE_AD");
+
+    public static final Set getSet() {
+        return A00;
+    }
+}

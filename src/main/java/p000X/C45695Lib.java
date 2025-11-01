@@ -1,0 +1,9 @@
+package p000X;
+
+/* renamed from: X.Lib, reason: case insensitive filesystem */
+/* loaded from: classes9.dex */
+public final class C45695Lib extends HT4 implements InterfaceC39441nf {
+    public C45695Lib(int i, int[] iArr) {
+        super(i, iArr);
+    }
+}

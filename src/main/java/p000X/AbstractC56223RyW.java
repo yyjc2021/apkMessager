@@ -1,0 +1,500 @@
+package p000X;
+
+import com.facebook.acra.util.minidump.MinidumpReader;
+import com.facebook.auth.login.p006ui.AuthFragmentLogoViewGroup;
+import com.facebook.common.dextricks.StringTreeSet;
+import com.facebook.errorreporting.field.ReportFieldString;
+import com.facebook.media.attachment.Kaleidoscope;
+import com.facebook.messaging.threadview.jumppill.UnopenedContentPillController;
+import com.facebook.privacy.e2ee.EncryptedBlob;
+import com.facebook.proxygen.TraceEventType;
+import com.facebook.proxygen.TraceFieldType;
+import com.facebook.smartcapture.logging.C0251MC;
+import com.facebook.tigon.tigonhuc.HucClient;
+import com.mapbox.mapboxsdk.C0424R;
+import com.mapbox.mapboxsdk.constants.MapboxConstants;
+
+/* renamed from: X.RyW, reason: case insensitive filesystem */
+/* loaded from: classes11.dex */
+public abstract class AbstractC56223RyW {
+    public static String A00(int i) {
+        switch (i) {
+            case 0:
+                return ", offlineThreadingId=";
+            case 1:
+                return "Event";
+            case 2:
+                return "cache_name";
+            case 3:
+                return TraceFieldType.FallbackReason;
+            case 4:
+                return "onIsShownAggregated(Z)V";
+            case 5:
+                return "EntityAtRange";
+            case 6:
+                return "Error(error=";
+            case 7:
+                return "InstantArticle";
+            case 8:
+                return TraceEventType.CertVerification;
+            case 9:
+                return "com.facebook.fbwebrtc.multiway.RtcMessageHeader";
+            case 10:
+                return "isDownloaded";
+            case 11:
+                return "is_selected";
+            case 12:
+                return "messaging.threadsettings.actionbutton.ActionButtonInterfaceSpec";
+            case 13:
+                return "player_state";
+            case 14:
+                return "poll_question";
+            case 15:
+                return TraceFieldType.PreviousState;
+            case 16:
+                return "visitAncestors called on an unattached node";
+            case 17:
+                return ", alpha=";
+            case 18:
+                return ", mask=";
+            case 19:
+                return ",status=";
+            case 20:
+                return "COMMUNITY_CHANNEL:";
+            case 21:
+                return "COMMUNITY_INSIGHTS_ENTRY_POINT";
+            case 22:
+                return "FETCH_TPID_API_START";
+            case 23:
+                return "MCAMailboxCutover";
+            case 24:
+                return "MCAMailboxMediaReceiverFetch";
+            case 25:
+                return "MCAMailboxOrca";
+            case 26:
+                return "MUTATION";
+            case 27:
+                return "RICH_TEXT";
+            case 28:
+                return "SoLoader.init() failed";
+            case 29:
+                return "UPDATE ";
+            case 30:
+                return "avatar_detail";
+            case 31:
+                return "bk.action.bloks.OpenBottomSheet";
+            case 32:
+                return "camera_post_type";
+            case C0424R.styleable.mapbox_MapView_mapbox_uiLogo /* 33 */:
+                return "com.facebook.fbwebrtc.multiway.RtcMessageBody";
+            case 34:
+                return "configs_fetch";
+            case C0424R.styleable.mapbox_MapView_mapbox_uiLogoMarginBottom /* 35 */:
+                return "has_taggable_products";
+            case 36:
+                return "intervals";
+            case C0424R.styleable.mapbox_MapView_mapbox_uiLogoMarginRight /* 37 */:
+                return "messaging.reactions.reactionsactionsdrawer.contextmenu.ReactionsContextMenuPresenter";
+            case C0424R.styleable.mapbox_MapView_mapbox_uiLogoMarginTop /* 38 */:
+                return "messaging.reactions.reactionsactionsdrawer.themed.ThemedReactionsActionDrawerPresenter";
+            case C0424R.styleable.mapbox_MapView_mapbox_uiQuickZoomGestures /* 39 */:
+                return "other_user_fbid";
+            case C0424R.styleable.mapbox_MapView_mapbox_uiRotateGestures /* 40 */:
+                return "playcore_version_code";
+            case C0424R.styleable.mapbox_MapView_mapbox_uiScrollGestures /* 41 */:
+                return "privacy_checkups_fragment";
+            case C0424R.styleable.mapbox_MapView_mapbox_uiTiltGestures /* 42 */:
+                return "question_id";
+            case C0424R.styleable.mapbox_MapView_mapbox_uiZoomGestures /* 43 */:
+                return "safe_website_browsing";
+            case 44:
+                return "search_in_conversation";
+            case 45:
+                return "template_name";
+            case 46:
+                return "thread_customization";
+            case 47:
+                return "title_with_entities";
+            case ReportFieldString.DEFAULT_STRING_FIELD_LENGTH /* 48 */:
+                return ", fontScale=";
+            case 49:
+                return ", fontWeight=";
+            case UnopenedContentPillController.PILL_APPEAR_ANIMATION_START_DIP /* 50 */:
+                return ", letterSpacing=";
+            case 51:
+                return ", scaleType=";
+            case 52:
+                return "Advanced_Crypto_Group";
+            case 53:
+                return "AggregatedEntitiesAtRange";
+            case 54:
+                return "BAN_AND_BLOCK";
+            case 55:
+                return "COMMUNITY_HOME";
+            case C0251MC.android_payment.__CONFIG__ /* 56 */:
+                return "Capacity must be a positive value.";
+            case 57:
+                return "ChatHeadWindowManager";
+            case 58:
+                return "ConnectionController";
+            case 59:
+                return "Couldn't find encoder for type ";
+            case 60:
+                return "DelightsAnimation";
+            case 61:
+                return "DirectMessageThreadBucket";
+            case 62:
+                return "FAILED_INSTALL";
+            case StringTreeSet.PAYLOAD_MASK /* 63 */:
+                return "FAILED_SERVICE_CONNECTION";
+            case 64:
+                return "FocusedPhoto";
+            case 65:
+                return "GroupCommerceProductItem";
+            case 66:
+                return "ImageAtRange";
+            case 67:
+                return "InspirationsCustomFont";
+            case 68:
+                return "Interop_Group";
+            case 69:
+                return "Interop_One_To_One";
+            case 70:
+                return "MCAMailboxAdvancedCryptoTransport";
+            case 71:
+                return "MCAMailboxGamesBotThread";
+            case 72:
+                return "MCAMailboxJewelNotification";
+            case 73:
+                return "MCAMailboxMagicalMessenger";
+            case 74:
+                return "MCAMailboxMessageList";
+            case 75:
+                return "MCAMailboxMessageRequest";
+            case 76:
+                return "MCAMailboxODDetectionPersistentStoreCQL";
+            case 77:
+                return "MCAMailboxPolls";
+            case 78:
+                return "MCAMailboxSharedAlbum";
+            case 79:
+                return "MCAMailboxTamReportingShim";
+            case 80:
+                return "MCAMailboxThreadBans";
+            case 81:
+                return "MCAMailboxTranslation";
+            case 82:
+                return "Missing required properties:";
+            case 83:
+                return "NativeTemplateView";
+            case 84:
+                return "NegativeFeedbackAction";
+            case 85:
+                return "ObjectionableContentInfo";
+            case 86:
+                return "ObjectionableContentWarningScreenText";
+            case 87:
+                return "RUNNING_DOWNLOAD";
+            case 88:
+                return TraceEventType.ReplaySafety;
+            case 89:
+                return TraceEventType.RetryingDnsResolution;
+            case Kaleidoscope.DANGEROUS_THREAT_SCORE /* 90 */:
+                return "StoryCardStoryInfo";
+            case 91:
+                return "TransportRuntime.";
+            case 92:
+                return "Unexpected null";
+            case 93:
+                return "VestaLoginClient";
+            case 94:
+                return "active_status";
+            case 95:
+                return "android.widget.TextView";
+            case 96:
+                return "androidx.compose.foundation.text.inlineContent";
+            case 97:
+                return "avatar_tab_id";
+            case 98:
+                return "background_image";
+            case 99:
+                return "bk.action.array.Filter";
+            case 100:
+                return "bk.action.array.FindIndex";
+            case 101:
+                return "bk.action.array.SortedArray";
+            case 102:
+                return "bk.action.bloks.OpenBottomSheetV2";
+            case 103:
+                return "bk.action.bool.Const";
+            case EncryptedBlob.ENCRYPTED_DEK_LENGTH_VERSION1 /* 104 */:
+                return "bk.action.component.GetHeight2";
+            case 105:
+                return "bk.action.component.GetWidth2";
+            case 106:
+                return "bk.action.f64.Const";
+            case 107:
+                return "bk.action.flipper.SendData";
+            case MinidumpReader.MODULE_FULL_SIZE /* 108 */:
+                return "bk.action.i32.Const";
+            case 109:
+                return "bk.action.media.LoadAlbums";
+            case 110:
+                return "bk.action.media.LoadMediaV3";
+            case 111:
+                return "bk.action.text.IsTruncated";
+            case 112:
+                return "bk.action.tooltip.Hide";
+            case 113:
+                return "bk.action.tooltip.Show";
+            case 114:
+                return "bk.action.zero.FosHeaderRefresh";
+            case 115:
+                return "bk.fx.action.UpdateClientServiceCache";
+            case 116:
+                return "broadcast_status";
+            case 117:
+                return TraceFieldType.CachedActiveSessions;
+            case 118:
+                return TraceFieldType.CachedFamily;
+            case 119:
+                return TraceFieldType.CachedFamilyStatus;
+            case HucClient.BODY_UPLOAD_TIMEOUT_SECONDS /* 120 */:
+                return TraceFieldType.CachedSessions;
+            case 121:
+                return "callToActionType";
+            case 122:
+                return TraceFieldType.CanonicalName;
+            case 123:
+                return "challenge_type";
+            case 124:
+                return "com.facebook.orca.ACTION_STICKER_SENT_FROM_STAR_TAB";
+            case AuthFragmentLogoViewGroup.LOGIN_GROUP_ANIM_DURATION_MS /* 125 */:
+                return TraceFieldType.ConnectionAcquisitionEnd;
+            case 126:
+                return TraceFieldType.ConnRoutingStale;
+            case StringTreeSet.OFFSET_BASE_ENCODING /* 127 */:
+                return "contacts_upload_snapshot";
+            case 128:
+                return TraceFieldType.CurrentTransactions;
+            case 129:
+                return "deduplication_id";
+            case 130:
+                return "deferredDataTTLSec";
+            case 131:
+                return "deferredHeadwindProgram";
+            case 132:
+                return "deferredHeadwindStorage";
+            case 133:
+                return "deferredPingURL";
+            case 134:
+                return "delta_processed";
+            case 135:
+                return "disable_draft_options";
+            case 136:
+                return TraceFieldType.DNSCacheAgeSecs;
+            case 137:
+                return TraceFieldType.DNSCacheHit;
+            case 138:
+                return TraceFieldType.DNSCacheStale;
+            case 139:
+                return TraceFieldType.EgressBuffered;
+            case 140:
+                return TraceFieldType.DirectionError;
+            case 141:
+                return TraceFieldType.EvbAvgLoopTime;
+            case 142:
+                return "exit_background_job";
+            case 143:
+                return "facebook_group";
+            case 144:
+                return "failure_type";
+            case 145:
+                return TraceFieldType.FirstBodyByteFlushed;
+            case 146:
+                return TraceFieldType.FirstBodyByteFlushedRatio;
+            case 147:
+                return TraceFieldType.FizzEarlyDataType;
+            case 148:
+                return TraceFieldType.FizzECHConfigId;
+            case 149:
+                return TraceFieldType.FizzECHDisposition;
+            case MapboxConstants.ANIMATION_DURATION_SHORT /* 150 */:
+                return TraceFieldType.FizzECHSNI;
+            case 151:
+                return TraceFieldType.FizzHandshakeSuccess;
+            case 152:
+                return TraceFieldType.FizzNamedGroup;
+            case 153:
+                return TraceFieldType.FizzProtocolVersion;
+            case 154:
+                return TraceFieldType.FizzPskType;
+            case 155:
+                return TraceFieldType.FlowControlPauses;
+            case 156:
+                return TraceFieldType.RecvToAck;
+            case 157:
+                return "has_next_page";
+            case 158:
+                return TraceFieldType.HistoricalMaximumTransactions;
+            case 159:
+                return TraceFieldType.HTTPStreamId;
+            case 160:
+                return "in order to access nested coroutine scope you need to attach dispatcher to the `Modifier.nestedScroll` first.";
+            case 161:
+                return TraceFieldType.InFlightConns;
+            case 162:
+                return TraceFieldType.InflightQuicConns;
+            case 163:
+                return "is_available";
+            case 164:
+                return "is_community_thread";
+            case 165:
+                return "is_polls_v2_enabled";
+            case 166:
+                return TraceFieldType.IsPushRequest;
+            case 167:
+                return "is_viewer_subscribed";
+            case 168:
+                return "jewel_session_id";
+            case 169:
+                return TraceFieldType.LastBodyByteFlushed;
+            case 170:
+                return TraceFieldType.LastBodyByteFlushedRatio;
+            case 171:
+                return TraceFieldType.LoadBalancing;
+            case 172:
+                return "local_last_negative_feedback_action_type";
+            case 173:
+                return "local_story_visibility";
+            case 174:
+                return "messaging.communitymessaging.channelorganization.manageinboxitemactions.deletechannelmanageitem.DeleteChannelManageItemImplementation";
+            case 175:
+                return "messaging.communitymessaging.channelorganization.manageinboxitemactions.editchannelmanageitem.EditChannelManageItemImplementation";
+            case 176:
+                return "messaging.communitymessaging.threadedreplies.titlebaroptionsmenu.deleteitem.ThreadedRepliesTitleBarDeleteThreadMenuItemImpl";
+            case 177:
+                return "messaging.communitymessaging.threadedreplies.titlebaroptionsmenu.reporttoadmins.ReportToAdminsMenuImplementation";
+            case 178:
+                return "messaging.communitymessaging.threadedreplies.titlebaroptionsmenu.reporttofacebook.ReportToFacebookMenuImplementation";
+            case 179:
+                return "messaging_floating_notifications";
+            case 180:
+                return "native_template_view";
+            case 181:
+                return "navigate_to_pinned_message";
+            case 182:
+                return TraceEventType.NetworkChange;
+            case 183:
+                return TraceFieldType.NewConnTimeout;
+            case 184:
+                return TraceFieldType.NewConnectionType;
+            case 185:
+                return TraceFieldType.NewConnection;
+            case 186:
+                return "null cannot be cast to non-null type androidx.compose.ui.Modifier.Node";
+            case 187:
+                return "num_of_retries";
+            case 188:
+                return TraceFieldType.NumberAnswers;
+            case 189:
+                return TraceFieldType.NumberDNSRetries;
+            case 190:
+                return TraceFieldType.NumberTransactionsServed;
+            case 191:
+                return "open_existing_poll";
+            case 192:
+                return TraceFieldType.PerDomainLimit;
+            case 193:
+                return "phonebook_size";
+            case 194:
+                return "poll_draft_options";
+            case 195:
+                return TraceFieldType.PreviousNetworkType;
+            case 196:
+                return TraceEventType.ProxyConnect;
+            case 197:
+                return TraceFieldType.ProxygenError;
+            case 198:
+                return TraceFieldType.QuicDNSAddrs;
+            case 199:
+                return TraceFieldType.QuicEarlyDataEnabled;
+            case 200:
+                return TraceFieldType.QuicEnabled;
+            case 201:
+                return TraceFieldType.QuicTransportRecvd;
+            case 202:
+                return TraceFieldType.QuicTransportSent;
+            case 203:
+                return "reaction_count";
+            case 204:
+                return TraceFieldType.RedirectLocation;
+            case 205:
+                return "remote_setting_migration";
+            case 206:
+                return TraceFieldType.RequestFamily;
+            case 207:
+                return TraceFieldType.RequestsWaited;
+            case 208:
+                return TraceFieldType.ResolvedSuccess;
+            case 209:
+                return TraceFieldType.RspBodyDecompressionTime;
+            case 210:
+                return TraceFieldType.RspIntvlAvg;
+            case 211:
+                return TraceFieldType.RspIntvlStdDev;
+            case 212:
+                return TraceFieldType.RspNumOnBody;
+            case 213:
+                return "security_alerts";
+            case 214:
+                return TraceFieldType.SecurityProtocol;
+            case 215:
+                return "setting_not_on";
+            case 216:
+                return "sourceScreen";
+            case 217:
+                return TraceFieldType.StartedExtraTcp;
+            case 218:
+                return TraceFieldType.StartedQuicAsync;
+            case 219:
+                return TraceFieldType.StatusMessage;
+            case 220:
+                return TraceFieldType.TLSCacheHit;
+            case 221:
+                return TraceFieldType.TLSCachePersistence;
+            case 222:
+                return TraceFieldType.TotalConnsStarted;
+            case 223:
+                return TraceFieldType.TotalRequestsWaited;
+            case 224:
+                return TraceFieldType.TotalRTOCount;
+            case 225:
+                return TraceFieldType.TraceStringId;
+            case 226:
+                return TraceFieldType.TransportReplaySafe;
+            case 227:
+                return "useHeadwindStorageKey";
+            case 228:
+                return TraceFieldType.UsingManualProxy;
+            case 229:
+                return "values cannot be null";
+            case 230:
+                return TraceFieldType.VerificationImpl;
+            case 231:
+                return "verification_status";
+            case 232:
+                return TraceFieldType.VerifiedProxyAddress;
+            case 233:
+                return TraceFieldType.VerifiedServerAddress;
+            case 234:
+                return "view_listing";
+            case 235:
+                return "viewer_join_state";
+            case 236:
+                return TraceFieldType.IsWaitingForNewConn;
+            default:
+                return "zero_rating_status";
+        }
+    }
+}

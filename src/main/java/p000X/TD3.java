@@ -1,0 +1,15 @@
+package p000X;
+
+import redex.C$StoreFenceHelper;
+
+/* loaded from: classes11.dex */
+public final class TD3 {
+    public Number A01 = null;
+    public Number A00 = null;
+    public Number A03 = null;
+    public Number A02 = null;
+
+    public TD3() {
+        C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+    }
+}

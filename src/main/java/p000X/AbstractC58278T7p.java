@@ -1,0 +1,19 @@
+package p000X;
+
+import com.facebook.msys.mci.Execution;
+
+/* renamed from: X.T7p, reason: case insensitive filesystem */
+/* loaded from: classes11.dex */
+public abstract class AbstractC58278T7p {
+    public static boolean A00;
+
+    public static void A00() {
+        if (A00) {
+            return;
+        }
+        Execution.initialize();
+        C20050pB.loadLibrary("jniperflogger");
+        C20050pB.loadLibrary("rsysappdrivenaudiojni");
+        A00 = true;
+    }
+}

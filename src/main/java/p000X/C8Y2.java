@@ -1,0 +1,31 @@
+package p000X;
+
+/* renamed from: X.8Y2, reason: invalid class name */
+/* loaded from: classes5.dex */
+public enum C8Y2 {
+    TEXT("TEXT"),
+    OPEN_NATIVE("OPEN_NATIVE"),
+    RECORD_AUDIO("RECORD_AUDIO"),
+    STICKER("STICKER"),
+    ADD_STICKER("ADD_STICKER"),
+    USER_PHONE_NUMBER("USER_PHONE_NUMBER"),
+    USER_EMAIL("USER_EMAIL"),
+    MONTAGE_CONSUMER_PILL("MONTAGE_CONSUMER_PILL"),
+    USER_BIRTHDAY("USER_BIRTHDAY"),
+    USER_STATE("USER_STATE"),
+    USER_ZIP_CODE("USER_ZIP_CODE"),
+    AD("AD"),
+    BUSINESS_LEAD_FORM("BUSINESS_LEAD_FORM"),
+    BIC_OPT_IN("BIC_OPT_IN"),
+    DISPLAY_PERSISTENT_MENU("DISPLAY_PERSISTENT_MENU"),
+    FANDOM("FANDOM"),
+    POLL("POLL"),
+    PROMPT("PROMPT"),
+    UNSET_OR_UNRECOGNIZED_QUICK_REPLY_TYPE("UNSET_OR_UNRECOGNIZED_QUICK_REPLY_TYPE");
+
+    public final String dbValue;
+
+    C8Y2(String str) {
+        this.dbValue = str;
+    }
+}

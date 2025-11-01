@@ -1,0 +1,867 @@
+package com.facebook.video.engine.api;
+
+import android.os.Parcel;
+import android.os.ParcelFormatException;
+import android.os.Parcelable;
+import androidx.media.AudioAttributesCompat;
+import androidx.versionedparcelable.ParcelImpl;
+import com.facebook.spherical.video.model.SphericalVideoParams;
+import com.facebook.video.heroplayer.ipc.AudioFocusLossSettings;
+import com.google.common.collect.ImmutableMap;
+import java.io.IOException;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
+import kotlin.Deprecated;
+import p000X.AbstractC10760Rg;
+import p000X.AbstractC38141kx;
+import p000X.AbstractC93744aC;
+import p000X.AbstractC93754aD;
+import p000X.AnonymousClass001;
+import p000X.C0RG;
+import p000X.C186178pZ;
+import p000X.C18N;
+import p000X.C18O;
+import p000X.C24750yX;
+import p000X.C37991kY;
+import p000X.C6G2;
+import p000X.C6J1;
+import p000X.C6J2;
+import p000X.C6J3;
+import p000X.C6J4;
+import p000X.C77173i9;
+import p000X.EnumC51013OiX;
+import p000X.InterfaceC162907ja;
+import p000X.InterfaceC55596RlJ;
+import redex.C$StoreFenceHelper;
+
+/* loaded from: classes4.dex */
+public final class VideoPlayerParams implements Parcelable, InterfaceC162907ja {
+    public static final Parcelable.Creator CREATOR = new C186178pZ(99);
+    public boolean A00;
+    public final double A01;
+    public final double A02;
+    public final double A03;
+    public final float A04;
+    public final int A05;
+    public final int A06;
+    public final int A07;
+    public final int A08;
+    public final int A09;
+    public final int A0A;
+    public final int A0B;
+    public final int A0C;
+    public final int A0D;
+    public final int A0E;
+    public final int A0F;
+    public final int A0G;
+    public final int A0H;
+    public final int A0I;
+    public final int A0J;
+    public final int A0K;
+    public final int A0L;
+    public final int A0M;
+    public final int A0N;
+    public final int A0O;
+    public final int A0P;
+    public final int A0Q;
+    public final long A0R;
+    public final long A0S;
+    public final long A0T;
+    public final long A0U;
+    public final AudioAttributesCompat A0V;
+    public final InterfaceC55596RlJ A0W;
+    public final C6J4 A0X;
+    public final C6J2 A0Y;
+    public final SphericalVideoParams A0Z;
+    public final VideoDataSource A0a;
+    public final C6J3 A0b;
+    public final AudioFocusLossSettings A0c;
+    public final C77173i9 A0d;
+    public final ImmutableMap A0e;
+    public final Boolean A0f;
+    public final Float A0g;
+    public final Float A0h;
+    public final Integer A0i;
+    public final String A0j;
+    public final String A0k;
+    public final String A0l;
+    public final String A0m;
+    public final String A0n;
+    public final String A0o;
+    public final String A0p;
+    public final String A0q;
+    public final String A0r;
+    public final String A0s;
+    public final String A0t;
+    public final String A0u;
+    public final List A0v;
+    public final List A0w;
+    public final boolean A0x;
+    public final boolean A0y;
+    public final boolean A0z;
+    public final boolean A10;
+    public final boolean A11;
+    public final boolean A12;
+    public final boolean A13;
+    public final boolean A14;
+    public final boolean A15;
+    public final boolean A16;
+    public final boolean A17;
+    public final boolean A18;
+    public final boolean A19;
+    public final boolean A1A;
+    public final boolean A1B;
+    public final boolean A1C;
+    public final boolean A1D;
+    public final boolean A1E;
+    public final boolean A1F;
+    public final boolean A1G;
+    public final boolean A1H;
+    public final boolean A1I;
+    public final boolean A1J;
+    public final boolean A1K;
+    public final boolean A1L;
+    public final boolean A1M;
+    public final boolean A1N;
+    public final boolean A1O;
+    public final boolean A1P;
+    public final boolean A1Q;
+    public final boolean A1R;
+    public final boolean A1S;
+    public final boolean A1T;
+    public final boolean A1U;
+    public final boolean A1V;
+    public final boolean A1W;
+    public final boolean A1X;
+    public final boolean A1Y;
+    public final boolean A1Z;
+    public final boolean A1a;
+    public final boolean A1b;
+    public final boolean A1c;
+    public final boolean A1d;
+    public final boolean A1e;
+    public final boolean A1f;
+    public final boolean A1g;
+    public final boolean A1h;
+    public final boolean A1i;
+    public final boolean A1j;
+    public final boolean A1k;
+    public final boolean A1l;
+    public final boolean A1m;
+    public final boolean A1n;
+    public final boolean A1o;
+    public final boolean A1p;
+    public final boolean A1q;
+    public final boolean A1r;
+    public final boolean A1s;
+    public final boolean A1t;
+    public final boolean A1u;
+    public final boolean A1v;
+    public final boolean A1w;
+    public final boolean A1x;
+    public final boolean A1y;
+    public final boolean A1z;
+    public final boolean A20;
+    public final boolean A21;
+    public final boolean A22;
+    public final boolean A23;
+    public final boolean A24;
+    public final boolean A25;
+    public final boolean A26;
+    public final boolean A27;
+    public final boolean A28;
+    public final boolean A29;
+    public final boolean A2A;
+    public final boolean A2B;
+    public final boolean A2C;
+    public final boolean A2D;
+    public final boolean A2E;
+    public final boolean A2F;
+    public final boolean A2G;
+    public final boolean A2H;
+
+    public VideoPlayerParams(Parcel parcel) {
+        AudioAttributesCompat audioAttributesCompat;
+        try {
+            AbstractC38141kx abstractC38141kxA0F = C37991kY.A00().A0F(parcel.readString());
+            C24750yX.A0K(abstractC38141kxA0F, "null cannot be cast to non-null type com.fasterxml.jackson.databind.node.ArrayNode");
+            this.A0d = (C77173i9) abstractC38141kxA0F;
+            this.A0a = (VideoDataSource) C18O.A07(parcel, VideoDataSource.class);
+            String string = parcel.readString();
+            this.A0u = string == null ? "" : string;
+            this.A0O = parcel.readInt();
+            this.A04 = parcel.readFloat();
+            String string2 = parcel.readString();
+            this.A0t = string2 != null ? string2 : "";
+            this.A1i = AnonymousClass001.A1N(parcel.readByte());
+            this.A1a = AbstractC93754aD.A1V(parcel);
+            this.A1b = AbstractC93754aD.A1V(parcel);
+            this.A1U = AbstractC93754aD.A1V(parcel);
+            this.A1H = AbstractC93754aD.A1V(parcel);
+            this.A1Q = AbstractC93754aD.A1V(parcel);
+            this.A1d = AbstractC93754aD.A1V(parcel);
+            this.A0E = parcel.readInt();
+            this.A1Y = AbstractC93754aD.A1V(parcel);
+            this.A1k = AbstractC93754aD.A1V(parcel);
+            this.A1T = AbstractC93754aD.A1V(parcel);
+            this.A0S = parcel.readLong();
+            this.A0T = parcel.readLong();
+            String string3 = parcel.readString();
+            this.A0Y = string3 != null ? C6J2.valueOf(string3) : C6J2.UNSET_OR_UNRECOGNIZED_ENUM_VALUE;
+            this.A26 = AbstractC93754aD.A1V(parcel);
+            this.A29 = AbstractC93754aD.A1V(parcel);
+            this.A0L = parcel.readInt();
+            this.A0B = parcel.readInt();
+            this.A05 = parcel.readInt();
+            this.A0Z = (SphericalVideoParams) C18O.A07(parcel, SphericalVideoParams.class);
+            this.A1W = AbstractC93754aD.A1V(parcel);
+            this.A20 = AbstractC93754aD.A1V(parcel);
+            this.A1L = AbstractC93754aD.A1V(parcel);
+            this.A1K = AbstractC93754aD.A1V(parcel);
+            this.A0M = parcel.readInt();
+            this.A0A = parcel.readInt();
+            this.A09 = parcel.readInt();
+            this.A08 = parcel.readInt();
+            this.A0D = parcel.readInt();
+            this.A25 = AbstractC93754aD.A1V(parcel);
+            this.A1M = AbstractC93754aD.A1V(parcel);
+            this.A1J = AbstractC93754aD.A1V(parcel);
+            this.A1e = AbstractC93754aD.A1V(parcel);
+            this.A0l = parcel.readString();
+            this.A0f = parcel.readByte() != 0 ? Boolean.valueOf(AbstractC93754aD.A1V(parcel)) : null;
+            this.A1I = AbstractC93754aD.A1V(parcel);
+            this.A1l = AbstractC93754aD.A1V(parcel);
+            this.A2A = AbstractC93754aD.A1V(parcel);
+            this.A2C = AbstractC93754aD.A1V(parcel);
+            this.A1V = AbstractC93754aD.A1V(parcel);
+            this.A0N = parcel.readInt();
+            this.A1h = AbstractC93754aD.A1V(parcel);
+            this.A06 = parcel.readInt();
+            this.A0b = C6J3.values()[parcel.readInt()];
+            this.A1c = AbstractC93754aD.A1V(parcel);
+            this.A1N = AbstractC93754aD.A1V(parcel);
+            this.A1q = AbstractC93754aD.A1V(parcel);
+            this.A1g = AbstractC93754aD.A1V(parcel);
+            this.A21 = AbstractC93754aD.A1V(parcel);
+            this.A2E = AbstractC93754aD.A1V(parcel);
+            this.A2H = AbstractC93754aD.A1V(parcel);
+            this.A0K = parcel.readInt();
+            this.A0I = parcel.readInt();
+            this.A0H = parcel.readInt();
+            if (parcel.readByte() != 0) {
+                this.A0o = parcel.readString();
+            } else {
+                this.A0o = null;
+            }
+            this.A1y = AbstractC93754aD.A1V(parcel);
+            this.A0m = parcel.readString();
+            this.A0e = null;
+            this.A07 = parcel.readInt();
+            Parcelable parcelableA07 = C18O.A07(parcel, AudioAttributesCompat.class);
+            if (parcelableA07 == null) {
+                audioAttributesCompat = null;
+            } else {
+                if (!(parcelableA07 instanceof ParcelImpl)) {
+                    throw AnonymousClass001.A0L("Invalid parcel");
+                }
+                audioAttributesCompat = (AudioAttributesCompat) ((ParcelImpl) parcelableA07).A00;
+            }
+            this.A0V = audioAttributesCompat;
+            this.A00 = AbstractC93754aD.A1V(parcel);
+            this.A1m = AbstractC93754aD.A1V(parcel);
+            this.A1R = AbstractC93754aD.A1V(parcel);
+            this.A0n = parcel.readString();
+            this.A1f = AbstractC93754aD.A1V(parcel);
+            this.A24 = AbstractC93754aD.A1V(parcel);
+            String string4 = parcel.readString();
+            this.A0X = string4 != null ? C6J4.valueOf(string4) : C6J4.UNSET_OR_UNRECOGNIZED_ENUM_VALUE;
+            this.A03 = parcel.readDouble();
+            this.A0F = parcel.readInt();
+            this.A0G = parcel.readInt();
+            this.A1j = AbstractC93754aD.A1V(parcel);
+            AudioFocusLossSettings audioFocusLossSettings = (AudioFocusLossSettings) C18O.A07(parcel, AudioFocusLossSettings.class);
+            this.A0c = audioFocusLossSettings == null ? new AudioFocusLossSettings() : audioFocusLossSettings;
+            this.A1z = AbstractC93754aD.A1V(parcel);
+            this.A1P = AbstractC93754aD.A1V(parcel);
+            this.A0C = parcel.readInt();
+            this.A1O = AbstractC93754aD.A1V(parcel);
+            this.A22 = AbstractC93754aD.A1V(parcel);
+            this.A28 = AbstractC93754aD.A1V(parcel);
+            this.A1Z = AbstractC93754aD.A1V(parcel);
+            this.A0Q = parcel.readInt();
+            this.A0P = parcel.readInt();
+            this.A0r = parcel.readString();
+            this.A1t = AbstractC93754aD.A1V(parcel);
+            this.A0y = AbstractC93754aD.A1V(parcel);
+            this.A1u = AbstractC93754aD.A1V(parcel);
+            this.A1v = AbstractC93754aD.A1V(parcel);
+            this.A1x = AbstractC93754aD.A1V(parcel);
+            this.A1s = AbstractC93754aD.A1V(parcel);
+            this.A0p = parcel.readString();
+            this.A18 = AbstractC93754aD.A1V(parcel);
+            this.A0z = AbstractC93754aD.A1V(parcel);
+            this.A17 = AbstractC93754aD.A1V(parcel);
+            this.A0W = null;
+            this.A0v = Collections.emptyList();
+            this.A27 = AbstractC93754aD.A1V(parcel);
+            this.A2F = AbstractC93754aD.A1V(parcel);
+            this.A1G = AbstractC93754aD.A1V(parcel);
+            this.A0s = parcel.readString();
+            this.A2G = AbstractC93754aD.A1V(parcel);
+            this.A01 = parcel.readDouble();
+            this.A02 = parcel.readDouble();
+            this.A13 = AbstractC93754aD.A1V(parcel);
+            this.A10 = AbstractC93754aD.A1V(parcel);
+            this.A16 = AbstractC93754aD.A1V(parcel);
+            this.A1A = AbstractC93754aD.A1V(parcel);
+            this.A1C = AbstractC93754aD.A1V(parcel);
+            this.A19 = AbstractC93754aD.A1V(parcel);
+            this.A15 = AbstractC93754aD.A1V(parcel);
+            this.A1S = AbstractC93754aD.A1V(parcel);
+            this.A1p = AbstractC93754aD.A1V(parcel);
+            this.A1w = AbstractC93754aD.A1V(parcel);
+            this.A1o = AbstractC93754aD.A1V(parcel);
+            this.A0k = parcel.readString();
+            this.A0q = parcel.readString();
+            this.A0w = parcel.createStringArrayList();
+            this.A0J = parcel.readInt();
+            this.A1n = AbstractC93754aD.A1V(parcel);
+            this.A1r = AbstractC93754aD.A1V(parcel);
+            this.A1F = AbstractC93754aD.A1V(parcel);
+            this.A11 = AbstractC93754aD.A1V(parcel);
+            this.A1B = AbstractC93754aD.A1V(parcel);
+            this.A0i = AbstractC93744aC.A0W(parcel);
+            this.A0h = Float.valueOf(parcel.readFloat());
+            this.A0g = Float.valueOf(parcel.readFloat());
+            this.A23 = AbstractC93754aD.A1V(parcel);
+            this.A0R = parcel.readLong();
+            this.A0j = parcel.readString();
+            this.A2B = AbstractC93754aD.A1V(parcel);
+            this.A2D = AbstractC93754aD.A1V(parcel);
+            this.A14 = AbstractC93754aD.A1V(parcel);
+            this.A1X = AbstractC93754aD.A1V(parcel);
+            this.A1E = AbstractC93754aD.A1V(parcel);
+            this.A1D = AbstractC93754aD.A1V(parcel);
+            this.A0x = AbstractC93754aD.A1V(parcel);
+            this.A0U = parcel.readLong();
+            this.A12 = parcel.readByte() != 0;
+        } catch (IOException e) {
+            throw new ParcelFormatException(AnonymousClass001.A0Z(e, "Failed to process event ", AnonymousClass001.A0k()));
+        }
+    }
+
+    public EnumC51013OiX A00() {
+        SphericalVideoParams sphericalVideoParams = this.A0Z;
+        if (sphericalVideoParams != null) {
+            return sphericalVideoParams.A09;
+        }
+        return null;
+    }
+
+    @Deprecated(message = "")
+    public final boolean A01(VideoPlayerParams videoPlayerParams) {
+        C24750yX.A0G(videoPlayerParams, 0);
+        return C24750yX.areEqual(this.A0u, videoPlayerParams.A0u) && this.A0O == videoPlayerParams.A0O && this.A04 == videoPlayerParams.A04 && C24750yX.areEqual(this.A0t, videoPlayerParams.A0t) && C24750yX.areEqual(this.A0d, videoPlayerParams.A0d) && this.A1i == videoPlayerParams.A1i && this.A26 == videoPlayerParams.A26 && this.A29 == videoPlayerParams.A29 && C24750yX.areEqual(this.A0Z, videoPlayerParams.A0Z) && this.A0M == videoPlayerParams.A0M && this.A0A == videoPlayerParams.A0A && this.A09 == videoPlayerParams.A09 && this.A08 == videoPlayerParams.A08 && this.A0D == videoPlayerParams.A0D && this.A25 == videoPlayerParams.A25 && this.A1I == videoPlayerParams.A1I && this.A1l == videoPlayerParams.A1l && this.A2A == videoPlayerParams.A2A && this.A1h == videoPlayerParams.A1h && this.A06 == videoPlayerParams.A06 && this.A0K == videoPlayerParams.A0K && this.A0I == videoPlayerParams.A0I;
+    }
+
+    @Override // p000X.InterfaceC162907ja
+    public void Cqg(C6G2 c6g2) {
+        C24750yX.A0G(c6g2, 0);
+        VideoDataSource videoDataSource = this.A0a;
+        if (videoDataSource == null) {
+            c6g2.A05("VideoPlayerParams", "videoDataSourceNull", "");
+            c6g2.A03("videoDataSourceNull", C0RG.A00);
+        } else {
+            videoDataSource.Cqg(c6g2);
+        }
+        c6g2.A02(C0RG.A14, String.valueOf(this.A1J));
+        c6g2.A05("VideoPlayerParams", "videoId", this.A0u);
+        c6g2.A05("VideoPlayerParams", "videoDurationMs", String.valueOf(this.A0O));
+        c6g2.A05("VideoPlayerParams", "vEncode", this.A0t);
+        C77173i9 c77173i9 = this.A0d;
+        if (c77173i9 != null) {
+            c6g2.A05("VideoPlayerParams", "trackingCodes", c77173i9.toString());
+        }
+        c6g2.A05("VideoPlayerParams", "isSponsored", String.valueOf(this.A1i));
+        c6g2.A05("VideoPlayerParams", "adId", this.A0j);
+        c6g2.A05("VideoPlayerParams", "isBroadcast", String.valueOf(this.A1M));
+        c6g2.A05("VideoPlayerParams", "isLiveNow", String.valueOf(this.A1a));
+        c6g2.A05("VideoPlayerParams", "isLiveRewindEnabled", String.valueOf(this.A1b));
+        c6g2.A05("VideoPlayerParams", "isGamingVideo", String.valueOf(this.A1U));
+        c6g2.A05("VideoPlayerParams", "HasStreamerTray", String.valueOf(this.A1H));
+        c6g2.A05("VideoPlayerParams", "isDarkModeSneakPeekEnabled", String.valueOf(this.A1Q));
+        c6g2.A05("VideoPlayerParams", "isLowLatencyOptInEnabled", String.valueOf(this.A1d));
+        c6g2.A05("VideoPlayerParams", "lowLatencyApplicability", String.valueOf(this.A0E));
+        c6g2.A05("VideoPlayerParams", "isLatencySensitiveBroadcast", String.valueOf(this.A1Y));
+        c6g2.A05("VideoPlayerParams", "isUltraLowLatencyBroadcast", String.valueOf(this.A1k));
+        c6g2.A05("VideoPlayerParams", "isGamingEsportsVideo", String.valueOf(this.A1T));
+        c6g2.A05("VideoPlayerParams", "liveLatency", String.valueOf(this.A0S));
+        c6g2.A05("VideoPlayerParams", "liveLatencyTolerance", String.valueOf(this.A0T));
+        C6J2 c6j2 = this.A0Y;
+        if (c6j2 != null) {
+            c6g2.A05("VideoPlayerParams", "videoBroadcastStatus", c6j2.toString());
+        }
+        C6J4 c6j4 = this.A0X;
+        if (c6j4 != null) {
+            c6g2.A05("VideoPlayerParams", "videoBroadcastInfraType", c6j4.toString());
+        }
+        c6g2.A05("VideoPlayerParams", "isAnimatedGifVideo", String.valueOf(this.A1I));
+        c6g2.A05("VideoPlayerParams", "shouldLoopVideo", String.valueOf(this.A26));
+        c6g2.A05("VideoPlayerParams", "shouldSeekToStartPositionOnLoop", String.valueOf(this.A29));
+        c6g2.A05("VideoPlayerParams", "isHdUriPreferred", String.valueOf(this.A1W));
+        c6g2.A05("VideoPlayerParams", "shouldAutoPlay", String.valueOf(this.A20));
+        c6g2.A05("VideoPlayerParams", "shouldShowQualitySelector", String.valueOf(this.A2A));
+        c6g2.A05("VideoPlayerParams", "shouldUseGroot", String.valueOf(this.A2C));
+        c6g2.A05("VideoPlayerParams", "isGrootEligible", String.valueOf(this.A1V));
+        c6g2.A05("VideoPlayerParams", "isXMASharedVideo", String.valueOf(this.A1l));
+        c6g2.A05("VideoPlayerParams", "startPositionMs", String.valueOf(this.A0M));
+        c6g2.A05("VideoPlayerParams", "endPositionMs", String.valueOf(this.A0A));
+        c6g2.A05("VideoPlayerParams", "clippingStartPositionMs", String.valueOf(this.A09));
+        c6g2.A05("VideoPlayerParams", "clippingEndPositionMs", String.valueOf(this.A08));
+        c6g2.A05("VideoPlayerParams", "loopCount", String.valueOf(this.A0D));
+        c6g2.A05("VideoPlayerParams", "storyPosition", String.valueOf(this.A0N));
+        c6g2.A05("VideoPlayerParams", "audioFocusType", String.valueOf(this.A06));
+        C6J3 c6j3 = this.A0b;
+        if (c6j3 != null) {
+            c6g2.A05("VideoPlayerParams", "renderMode", c6j3.toString());
+        }
+        c6g2.A05("VideoPlayerParams", "isAutoAdvanced", String.valueOf(this.A1L));
+        c6g2.A05("VideoPlayerParams", "isAudioOnly", String.valueOf(this.A1K));
+        c6g2.A05("VideoPlayerParams", "preparePlayerUponPrepare", String.valueOf(this.A1q));
+        c6g2.A05("VideoPlayerParams", "isServableViaFbms", String.valueOf(this.A1g));
+        c6g2.A05("VideoPlayerParams", "livingRoomSessionId", String.valueOf(this.A0o));
+        c6g2.A05("VideoPlayerParams", "fanFundingRFCreatorVertical", String.valueOf(this.A0m));
+        c6g2.A05("VideoPlayerParams", "shouldKeepPlayerOnCompletion", String.valueOf(this.A25));
+        c6g2.A05("VideoPlayerParams", "sqBitrate", String.valueOf(this.A0L));
+        c6g2.A05("VideoPlayerParams", "hqBitrate", String.valueOf(this.A0B));
+        c6g2.A05("VideoPlayerParams", "atomSize", String.valueOf(this.A05));
+        c6g2.A05("VideoPlayerParams", "overridingWatermarkMsBeforePlayed", String.valueOf(this.A0K));
+        c6g2.A05("VideoPlayerParams", "overridingWarmupWatermarkMs", String.valueOf(this.A0I));
+        c6g2.A05("videoPlayerParams", "overridingTargetAudioRefLvl", String.valueOf(this.A0H));
+        c6g2.A05("VideoPlayerParams", "overridingWarmupWatermarkMsAfterReload", String.valueOf(this.A0J));
+        c6g2.A05("VideoPlayerParams", "audioUsage", String.valueOf(this.A07));
+        c6g2.A05("VideoPlayerParams", "audioAttributes", String.valueOf(this.A0V));
+        c6g2.A05("VideoPlayerParams", "isBackGroundEligible", String.valueOf(this.A00));
+        c6g2.A05("VideoPlayerParams", "shouldUseVideoEffectsPlugin", String.valueOf(this.A2E));
+        c6g2.A05("VideoPlayerParams", "useFullGrootOutputDimensions", String.valueOf(this.A2H));
+        c6g2.A05("VideoPlayerParams", "optinVideoProtocolUse", String.valueOf(this.A1m));
+        c6g2.A05("VideoPlayerParams", "isFbShorts", String.valueOf(this.A1R));
+        c6g2.A05("VideoPlayerParams", "fbShortsViewerSessionId", String.valueOf(this.A0n));
+        c6g2.A05("VideoPlayerParams", "watchTimePredictionSeconds", String.valueOf(this.A03));
+        c6g2.A05("VideoPlayerParams", "overrideBufferWatermarkMs", String.valueOf(this.A0F));
+        c6g2.A05("VideoPlayerParams", "overrideEndPositionMs", String.valueOf(this.A0G));
+        c6g2.A05("VideoPlayerParams", "audioFocusLossSettings", this.A0c.toString());
+        c6g2.A05("VideoPlayerParams", "servicePlayerReuseEnabled", String.valueOf(this.A1z));
+        c6g2.A05("VideoPlayerParams", "isConcurrentPlaybackPermitted", String.valueOf(this.A1P));
+        c6g2.A05("VideoPlayerParams", "liveViewerCount", String.valueOf(this.A0C));
+        c6g2.A05("VideoPlayerParams", "isClipPreview", String.valueOf(this.A1O));
+        c6g2.A05("VideoPlayerParams", "shouldDisableDownload", String.valueOf(this.A22));
+        c6g2.A05("VideoPlayerParams", "shouldResumePlayUponForeground", String.valueOf(this.A28));
+        c6g2.A05("VideoPlayerParams", "isLiveAudioRoomV2Broadcast", String.valueOf(this.A1Z));
+        c6g2.A05("VideoPlayerParams", "isClientTriggeredTraceEnabled", String.valueOf(this.A1N));
+        c6g2.A05("VideoPlayerParams", "preselectedVideoQualityLabel", this.A0r);
+        c6g2.A05("VideoPlayerParams", "resizeGrootContainerOnAttach", String.valueOf(this.A1t));
+        c6g2.A05("VideoPlayerParams", "checkLoadSpinnerPlayingState", String.valueOf(this.A0y));
+        c6g2.A05("VideoPlayerParams", "resizeGrootContainerOnAttachForTextureView", String.valueOf(this.A1u));
+        c6g2.A05("VideoPlayerParams", "restoreExoThreadPriorityOnPlayRequest", String.valueOf(this.A1v));
+        c6g2.A05("VideoPlayerParams", "restoreLoaderThreadPriorityOnPlayRequest", String.valueOf(this.A1x));
+        c6g2.A05("VideoPlayerParams", "skipForeGroundPlayerCleanUp", String.valueOf(this.A2F));
+        c6g2.A05("VideoPlayerParams", "handleForcedPlayerRelease", String.valueOf(this.A1G));
+        c6g2.A05("VideoPlayerParams", "useCropToFitOnSurfaceView", String.valueOf(this.A2G));
+        c6g2.A05("VideoPlayerParams", "enableResetPlayerParamsForReusedPlayer", String.valueOf(this.A18));
+        c6g2.A05("VideoPlayerParams", "disableBlackScreenDetectorForReusedPlayer", String.valueOf(this.A0z));
+        c6g2.A05("VideoPlayerParams", "enableResetAspectRatioForReusedPlayer", String.valueOf(this.A17));
+        c6g2.A05("VideoPlayerParams", "customDataSourceFactory", String.valueOf(this.A0W));
+        c6g2.A05("VideoPlayerParams", "shouldPreventExcessiveLooping", String.valueOf(this.A27));
+        String str = this.A0s;
+        if (str != null) {
+            c6g2.A05("VideoPlayerParams", "qplJoinId", str);
+        }
+        double d = this.A01;
+        if (d > 0.0d) {
+            c6g2.A05("VideoPlayerParams", "focusX", String.valueOf(d));
+        }
+        double d2 = this.A02;
+        if (d2 > 0.0d) {
+            c6g2.A05("VideoPlayerParams", "focusY", String.valueOf(d2));
+        }
+        c6g2.A05("VideoPlayerParams", "enableE2EEStreamingDownload", String.valueOf(this.A13));
+        c6g2.A05("VideoPlayerParams", "disablePreloadDataForVod", String.valueOf(this.A10));
+        c6g2.A05("VideoPlayerParams", "enableMinBufferOverride", String.valueOf(this.A16));
+        c6g2.A05("VideoPlayerParams", "enableVitoOverride", String.valueOf(this.A1A));
+        c6g2.A05("VideoPlayerParams", "forceCoverImageOnPausing", String.valueOf(this.A1C));
+        c6g2.A05("VideoPlayerParams", "enableResetSeekPositionOverride", String.valueOf(this.A19));
+        c6g2.A05("VideoPlayerParams", "enableLazyAudioOverride", String.valueOf(this.A15));
+        c6g2.A05("VideoPlayerParams", "overridePrioritizeTimeOverThreshold", String.valueOf(this.A1n));
+        c6g2.A05("VideoPlayerParams", "prioritizeFallbackCodec", String.valueOf(this.A1r));
+        c6g2.A05("VideoPlayerParams", "eagerRecoverSetVolume", String.valueOf(this.A11));
+        c6g2.A05("videoPlayerParams", "isForegroundCleanUpEligible", String.valueOf(this.A1S));
+        c6g2.A05("videoPlayerParams", "playLowestQuality", String.valueOf(this.A1p));
+        c6g2.A05("videoPlayerParams", "restoreInitVolume", String.valueOf(this.A1w));
+        c6g2.A05("videoPlayerParams", "playLowestAudioQuality", String.valueOf(this.A1o));
+        c6g2.A05("videoPlayerParams", "audioTrackLanguage", String.valueOf(this.A0k));
+        c6g2.A05("videoPlayerParams", "originalAudioLanguageOfVideo", String.valueOf(this.A0q));
+        c6g2.A05("videoPlayerParams", "listOfAvailableDubbingLanguages", String.valueOf(this.A0w));
+        c6g2.A05("VideoPlayerParams", "forceUseLastPauseTimeForSeek", String.valueOf(this.A1F));
+        c6g2.A05("VideoPlayerParams", "failPlaybackIfSingleLaneExceedsCapabilities", String.valueOf(this.A1B));
+        c6g2.A05("VideoPlayerParams", "ifuTileIndex", String.valueOf(this.A0i));
+        c6g2.A05("VideoPlayerParams", "viewPortWidth", String.valueOf(this.A0h));
+        c6g2.A05("VideoPlayerParams", "viewPortHeight", String.valueOf(this.A0g));
+        c6g2.A05("VideoPlayerParams", "shouldEnableBufferingCapping", String.valueOf(this.A23));
+        c6g2.A05("VideoPlayerParams", "bufferingCappingMs", String.valueOf(this.A0R));
+        c6g2.A05("VideoPlayerParams", "shouldSkipMemoryLimitation", String.valueOf(this.A2B));
+        c6g2.A05("VideoPlayerParams", "shouldUseIncreasedDav1dBufferSizeAfterError", String.valueOf(this.A2D));
+        c6g2.A05("VideoPlayerParams", "enableFramePerfectSeekByUser", String.valueOf(this.A14));
+        c6g2.A05("VideoPlayerParams", "isInContentAdsVideoPlayer", String.valueOf(this.A1X));
+        c6g2.A05("VideoPlayerParams", "forceProgressive", String.valueOf(this.A1E));
+        c6g2.A05("VideoPlayerParams", "forcePlatformSWAV1", String.valueOf(this.A1D));
+        c6g2.A05("VideoPlayerParams", "allowHeroPlayerReuse", String.valueOf(this.A0x));
+        c6g2.A05("VideoPlayerParams", "reusePlayerTTL", String.valueOf(this.A0U));
+        c6g2.A05("VideoPlayerParams", "eligibleAsPlayerReuseDest", String.valueOf(this.A12));
+    }
+
+    @Override // android.os.Parcelable
+    public int describeContents() {
+        return 0;
+    }
+
+    public boolean equals(Object obj) {
+        if (obj != this) {
+            if (obj instanceof VideoPlayerParams) {
+                VideoPlayerParams videoPlayerParams = (VideoPlayerParams) obj;
+                if (!A01(videoPlayerParams) || this.A1M != videoPlayerParams.A1M || this.A1a != videoPlayerParams.A1a || this.A1b != videoPlayerParams.A1b || this.A1U != videoPlayerParams.A1U || this.A1Q != videoPlayerParams.A1Q || this.A1d != videoPlayerParams.A1d || this.A0E != videoPlayerParams.A0E || this.A1Y != videoPlayerParams.A1Y || this.A1k != videoPlayerParams.A1k || this.A1T != videoPlayerParams.A1T || this.A0S != videoPlayerParams.A0S || this.A0T != videoPlayerParams.A0T || this.A0Y != videoPlayerParams.A0Y || this.A0X != videoPlayerParams.A0X || this.A20 != videoPlayerParams.A20 || this.A1L != videoPlayerParams.A1L || this.A1K != videoPlayerParams.A1K || this.A1c != videoPlayerParams.A1c || this.A1N != videoPlayerParams.A1N || this.A1q != videoPlayerParams.A1q || !C24750yX.areEqual(this.A0a, videoPlayerParams.A0a) || this.A2C != videoPlayerParams.A2C || this.A1V != videoPlayerParams.A1V || this.A0b != videoPlayerParams.A0b || !C24750yX.areEqual(this.A0e, videoPlayerParams.A0e) || !C24750yX.areEqual(this.A0o, videoPlayerParams.A0o) || this.A1y != videoPlayerParams.A1y || this.A07 != videoPlayerParams.A07 || !C24750yX.areEqual(this.A0V, videoPlayerParams.A0V) || this.A1H != videoPlayerParams.A1H || !C24750yX.areEqual(this.A0c, videoPlayerParams.A0c) || this.A0F != videoPlayerParams.A0F || this.A0G != videoPlayerParams.A0G || this.A22 != videoPlayerParams.A22 || this.A28 != videoPlayerParams.A28 || this.A0Q != videoPlayerParams.A0Q || this.A0P != videoPlayerParams.A0P || this.A1B != videoPlayerParams.A1B || !C24750yX.areEqual(this.A0i, videoPlayerParams.A0i) || !C24750yX.A0S(this.A0g, videoPlayerParams.A0g) || !C24750yX.A0S(this.A0h, videoPlayerParams.A0h) || this.A23 != videoPlayerParams.A23 || this.A0R != videoPlayerParams.A0R) {
+                }
+            }
+            return false;
+        }
+        return true;
+    }
+
+    public int hashCode() {
+        Object[] objArr = new Object[82];
+        System.arraycopy(new Object[]{this.A0a, this.A0u, Integer.valueOf(this.A0O), Float.valueOf(this.A04), this.A0t, this.A0d, Boolean.valueOf(this.A1i), Boolean.valueOf(this.A26), Boolean.valueOf(this.A29), this.A0Z, Boolean.valueOf(this.A1W), Boolean.valueOf(this.A20), Boolean.valueOf(this.A1L), Boolean.valueOf(this.A1K), Integer.valueOf(this.A0M), Integer.valueOf(this.A0A), Integer.valueOf(this.A09), Integer.valueOf(this.A08), Integer.valueOf(this.A0D), Boolean.valueOf(this.A25), Boolean.valueOf(this.A1M), Boolean.valueOf(this.A1J), Boolean.valueOf(this.A1e), this.A0l, Boolean.valueOf(this.A1a), Boolean.valueOf(this.A1b), Boolean.valueOf(this.A1U)}, 0, objArr, 0, 27);
+        System.arraycopy(new Object[]{Boolean.valueOf(this.A1H), Boolean.valueOf(this.A1Q), Boolean.valueOf(this.A1d), Integer.valueOf(this.A0E), Boolean.valueOf(this.A1Y), Boolean.valueOf(this.A1k), Boolean.valueOf(this.A1T), Long.valueOf(this.A0S), Long.valueOf(this.A0T), this.A0Y, Boolean.valueOf(this.A1I), Boolean.valueOf(this.A1l), Boolean.valueOf(this.A2A), Boolean.valueOf(this.A2C), Boolean.valueOf(this.A1V), Integer.valueOf(this.A0N), Boolean.valueOf(this.A1h), Integer.valueOf(this.A06), this.A0b, Boolean.valueOf(this.A1c), Boolean.valueOf(this.A1N), Boolean.valueOf(this.A1q), this.A0e, this.A0o, Integer.valueOf(this.A0K), Integer.valueOf(this.A0I), Integer.valueOf(this.A0H)}, 0, objArr, 27, 27);
+        System.arraycopy(new Object[]{Boolean.valueOf(this.A1y), Integer.valueOf(this.A07), this.A0V, Boolean.valueOf(this.A1m), Boolean.valueOf(this.A1R), Boolean.valueOf(this.A1f), Boolean.valueOf(this.A24), this.A0X, Integer.valueOf(this.A0F), Integer.valueOf(this.A0G), this.A0c, Boolean.valueOf(this.A1z), Boolean.valueOf(this.A1P), Integer.valueOf(this.A0C), Boolean.valueOf(this.A1O), Boolean.valueOf(this.A22), Boolean.valueOf(this.A28), Boolean.valueOf(this.A1Z), this.A0n, this.A0p, Boolean.valueOf(this.A27), Integer.valueOf(this.A0J), Boolean.valueOf(this.A1B), this.A0i, this.A0h, this.A0g, Boolean.valueOf(this.A23)}, 0, objArr, 54, 27);
+        System.arraycopy(new Object[]{Long.valueOf(this.A0R)}, 0, objArr, 81, 1);
+        return Arrays.hashCode(objArr);
+    }
+
+    public String toString() {
+        return AbstractC10760Rg.A0Z("VideoId: ", this.A0u);
+    }
+
+    @Override // android.os.Parcelable
+    public void writeToParcel(Parcel parcel, int i) {
+        C24750yX.A0G(parcel, 0);
+        parcel.writeString(this.A0d.toString());
+        parcel.writeParcelable(this.A0a, i);
+        parcel.writeString(this.A0u);
+        parcel.writeInt(this.A0O);
+        parcel.writeFloat(this.A04);
+        parcel.writeString(this.A0t);
+        parcel.writeByte(this.A1i ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1a ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1b ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1U ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1H ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1Q ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1d ? (byte) 1 : (byte) 0);
+        parcel.writeInt(this.A0E);
+        parcel.writeByte(this.A1Y ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1k ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1T ? (byte) 1 : (byte) 0);
+        parcel.writeLong(this.A0S);
+        parcel.writeLong(this.A0T);
+        C18N.A1D(parcel, this.A0Y);
+        parcel.writeByte(this.A26 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A29 ? (byte) 1 : (byte) 0);
+        parcel.writeInt(this.A0L);
+        parcel.writeInt(this.A0B);
+        parcel.writeInt(this.A05);
+        parcel.writeParcelable(this.A0Z, i);
+        parcel.writeByte(this.A1W ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A20 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1L ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1K ? (byte) 1 : (byte) 0);
+        parcel.writeInt(this.A0M);
+        parcel.writeInt(this.A0A);
+        parcel.writeInt(this.A09);
+        parcel.writeInt(this.A08);
+        parcel.writeInt(this.A0D);
+        parcel.writeByte(this.A25 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1M ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1J ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1e ? (byte) 1 : (byte) 0);
+        parcel.writeString(this.A0l);
+        Boolean bool = this.A0f;
+        parcel.writeByte(AnonymousClass001.A1S(bool) ? (byte) 1 : (byte) 0);
+        if (bool != null) {
+            parcel.writeByte(bool.booleanValue() ? (byte) 1 : (byte) 0);
+        }
+        parcel.writeByte(this.A1I ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1l ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A2A ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A2C ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1V ? (byte) 1 : (byte) 0);
+        parcel.writeInt(this.A0N);
+        parcel.writeByte(this.A1h ? (byte) 1 : (byte) 0);
+        parcel.writeInt(this.A06);
+        parcel.writeInt(this.A0b.mValue);
+        parcel.writeByte(this.A1c ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1N ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1q ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1g ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A21 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A2E ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A2H ? (byte) 1 : (byte) 0);
+        parcel.writeInt(this.A0K);
+        parcel.writeInt(this.A0I);
+        parcel.writeInt(this.A0H);
+        String str = this.A0o;
+        parcel.writeByte(str == null ? (byte) 0 : (byte) 1);
+        if (str != null) {
+            parcel.writeString(str);
+        }
+        parcel.writeByte(this.A1y ? (byte) 1 : (byte) 0);
+        parcel.writeString(this.A0m);
+        parcel.writeInt(this.A07);
+        AudioAttributesCompat audioAttributesCompat = this.A0V;
+        ParcelImpl parcelImpl = new ParcelImpl();
+        parcelImpl.A00 = audioAttributesCompat;
+        C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+        parcel.writeParcelable(parcelImpl, 0);
+        parcel.writeByte(this.A00 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1m ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1R ? (byte) 1 : (byte) 0);
+        parcel.writeString(this.A0n);
+        parcel.writeByte(this.A1f ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A24 ? (byte) 1 : (byte) 0);
+        C18N.A1D(parcel, this.A0X);
+        parcel.writeDouble(this.A03);
+        parcel.writeInt(this.A0F);
+        parcel.writeInt(this.A0G);
+        parcel.writeByte(this.A1j ? (byte) 1 : (byte) 0);
+        parcel.writeParcelable(this.A0c, i);
+        parcel.writeByte(this.A1z ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1P ? (byte) 1 : (byte) 0);
+        parcel.writeInt(this.A0C);
+        parcel.writeByte(this.A1O ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A22 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A28 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1Z ? (byte) 1 : (byte) 0);
+        parcel.writeInt(this.A0Q);
+        parcel.writeInt(this.A0P);
+        parcel.writeString(this.A0r);
+        parcel.writeByte(this.A1t ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A0y ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1u ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1v ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1x ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1s ? (byte) 1 : (byte) 0);
+        parcel.writeString(this.A0p);
+        parcel.writeByte(this.A18 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A0z ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A17 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A27 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A2F ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1G ? (byte) 1 : (byte) 0);
+        parcel.writeString(this.A0s);
+        parcel.writeByte(this.A2G ? (byte) 1 : (byte) 0);
+        parcel.writeDouble(this.A01);
+        parcel.writeDouble(this.A02);
+        parcel.writeByte(this.A13 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A10 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A16 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1A ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1C ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A19 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A15 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1S ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1p ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1w ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1o ? (byte) 1 : (byte) 0);
+        parcel.writeString(this.A0k);
+        parcel.writeString(this.A0q);
+        parcel.writeStringList(this.A0w);
+        parcel.writeInt(this.A0J);
+        parcel.writeByte(this.A1n ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1r ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A11 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1F ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1B ? (byte) 1 : (byte) 0);
+        Integer num = this.A0i;
+        if (num != null) {
+            parcel.writeInt(num.intValue());
+        }
+        Float f = this.A0g;
+        if (f != null) {
+            parcel.writeFloat(f.floatValue());
+        }
+        Float f2 = this.A0h;
+        if (f2 != null) {
+            parcel.writeFloat(f2.floatValue());
+        }
+        parcel.writeByte(this.A23 ? (byte) 1 : (byte) 0);
+        parcel.writeLong(this.A0R);
+        parcel.writeString(this.A0j);
+        parcel.writeByte(this.A2B ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A2D ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A14 ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1X ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1E ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A1D ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.A0x ? (byte) 1 : (byte) 0);
+        parcel.writeLong(this.A0U);
+        parcel.writeByte(this.A12 ? (byte) 1 : (byte) 0);
+    }
+
+    public VideoPlayerParams(C6J1 c6j1) {
+        this.A0a = c6j1.A0Z;
+        this.A0u = c6j1.A0s;
+        int i = c6j1.A0N;
+        this.A0O = i;
+        this.A04 = c6j1.A03;
+        this.A0t = c6j1.A0r;
+        this.A0d = c6j1.A0c;
+        this.A1i = c6j1.A1m;
+        this.A0j = c6j1.A0h;
+        this.A26 = c6j1.A27;
+        this.A29 = c6j1.A29;
+        this.A0L = c6j1.A0K;
+        this.A0B = c6j1.A0A;
+        this.A1M = c6j1.A1H;
+        this.A1J = c6j1.A1E;
+        this.A1e = c6j1.A1g;
+        this.A0l = c6j1.A0j;
+        this.A0f = c6j1.A0d;
+        this.A1a = c6j1.A1c;
+        this.A1b = c6j1.A1d;
+        this.A1U = c6j1.A1V;
+        this.A1Q = c6j1.A1L;
+        this.A1d = c6j1.A1f;
+        this.A0E = c6j1.A0D;
+        this.A1Y = c6j1.A1Z;
+        this.A1k = c6j1.A1o;
+        this.A1T = c6j1.A1U;
+        this.A0S = c6j1.A0R;
+        this.A0T = c6j1.A0S;
+        this.A0Y = c6j1.A0X;
+        this.A05 = c6j1.A05;
+        this.A0Z = c6j1.A0Y;
+        this.A1W = c6j1.A1X;
+        this.A20 = c6j1.A0v;
+        this.A0M = c6j1.A0L;
+        int i2 = c6j1.A04;
+        this.A0A = i2 <= 0 ? i : i2;
+        this.A09 = c6j1.A09;
+        this.A08 = c6j1.A08;
+        this.A0D = c6j1.A0C;
+        this.A25 = c6j1.A26;
+        this.A1I = c6j1.A1D;
+        this.A1l = c6j1.A1q;
+        this.A2A = c6j1.A2A;
+        this.A2C = c6j1.A2C;
+        this.A1V = c6j1.A1W;
+        this.A0N = c6j1.A0M;
+        this.A1h = c6j1.A1l;
+        this.A06 = c6j1.A06;
+        this.A0b = c6j1.A0a;
+        ImmutableMap immutableMapCopyOf = ImmutableMap.copyOf(c6j1.A2G);
+        C24750yX.A0C(immutableMapCopyOf);
+        this.A0e = immutableMapCopyOf;
+        this.A1L = c6j1.A1G;
+        this.A1K = c6j1.A1F;
+        this.A1c = c6j1.A1e;
+        this.A1N = c6j1.A1I;
+        this.A1q = c6j1.A1h;
+        this.A1g = c6j1.A1j;
+        this.A21 = c6j1.A0w;
+        this.A2E = c6j1.A0y;
+        this.A2H = c6j1.A0z;
+        this.A0o = c6j1.A0m;
+        this.A0K = c6j1.A0J;
+        this.A0I = c6j1.A0H;
+        this.A0H = c6j1.A0G;
+        this.A0J = c6j1.A0I;
+        this.A1y = c6j1.A22;
+        this.A0m = c6j1.A0k;
+        this.A07 = c6j1.A07;
+        this.A0V = c6j1.A0U;
+        this.A00 = c6j1.A11;
+        this.A1m = c6j1.A1r;
+        this.A1R = c6j1.A1S;
+        this.A0n = c6j1.A0l;
+        this.A1f = false;
+        this.A1H = c6j1.A1C;
+        this.A24 = c6j1.A25;
+        this.A0X = c6j1.A0W;
+        this.A03 = c6j1.A02;
+        this.A0F = c6j1.A0E;
+        this.A0G = c6j1.A0F;
+        this.A1j = c6j1.A1n;
+        this.A0c = c6j1.A0b;
+        this.A1z = c6j1.A1k;
+        this.A1P = c6j1.A1K;
+        this.A0C = c6j1.A0B;
+        this.A1O = c6j1.A1J;
+        this.A22 = c6j1.A23;
+        this.A28 = c6j1.A28;
+        this.A1Z = c6j1.A1b;
+        this.A0P = c6j1.A0O;
+        this.A0Q = c6j1.A0P;
+        this.A0r = c6j1.A0p;
+        this.A1t = c6j1.A1x;
+        this.A0y = c6j1.A12;
+        this.A1u = c6j1.A1y;
+        this.A1v = c6j1.A1z;
+        this.A1x = c6j1.A21;
+        this.A2F = c6j1.A2E;
+        this.A1G = c6j1.A1B;
+        this.A2G = c6j1.A2F;
+        this.A1s = c6j1.A1w;
+        this.A0p = c6j1.A0n;
+        this.A18 = c6j1.A1R;
+        this.A0z = c6j1.A1M;
+        this.A17 = c6j1.A1Q;
+        this.A0W = c6j1.A0V;
+        this.A27 = c6j1.A0x;
+        this.A0s = c6j1.A0q;
+        this.A01 = c6j1.A00;
+        this.A02 = c6j1.A01;
+        this.A13 = c6j1.A1O;
+        this.A10 = c6j1.A1N;
+        this.A16 = c6j1.A1P;
+        this.A1A = c6j1.A1p;
+        this.A1C = c6j1.A17;
+        this.A0v = c6j1.A0t;
+        this.A19 = c6j1.A1i;
+        this.A1S = c6j1.A1T;
+        this.A1w = c6j1.A20;
+        this.A15 = c6j1.A1a;
+        this.A1p = c6j1.A1u;
+        this.A1o = c6j1.A1t;
+        this.A0k = c6j1.A0i;
+        this.A0q = c6j1.A0o;
+        this.A0w = c6j1.A0u;
+        this.A1n = c6j1.A1s;
+        this.A1r = c6j1.A1v;
+        this.A11 = c6j1.A13;
+        this.A1F = c6j1.A1A;
+        this.A1B = c6j1.A16;
+        this.A0i = c6j1.A0g;
+        this.A0h = c6j1.A0f;
+        this.A0g = c6j1.A0e;
+        this.A23 = c6j1.A24;
+        this.A0R = c6j1.A0Q;
+        this.A2B = c6j1.A2B;
+        this.A2D = c6j1.A2D;
+        this.A14 = c6j1.A15;
+        this.A1X = c6j1.A1Y;
+        this.A1E = c6j1.A19;
+        this.A1D = c6j1.A18;
+        this.A0x = c6j1.A10;
+        this.A0U = c6j1.A0T;
+        this.A12 = c6j1.A14;
+    }
+}

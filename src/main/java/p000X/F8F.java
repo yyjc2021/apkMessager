@@ -1,0 +1,27 @@
+package p000X;
+
+import com.facebook.msys.mca.MailboxFeature;
+import com.facebook.msys.mca.MailboxFutureImpl;
+
+/* loaded from: classes7.dex */
+public final class F8F extends AbstractC89134Dp implements InterfaceC90664Ky {
+    public final /* synthetic */ C119675ka A00;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public F8F(C119675ka c119675ka, InterfaceExecutorC879147r interfaceExecutorC879147r) {
+        super(interfaceExecutorC879147r);
+        this.A00 = c119675ka;
+    }
+
+    @Override // p000X.AbstractC89134Dp
+    public C4AO A00() {
+        C119675ka c119675ka = this.A00;
+        MailboxFeature mailboxFeature = MailboxFeature.$redex_init_class;
+        InterfaceExecutorC879147r interfaceExecutorC879147rARm = c119675ka.mMailboxApiHandleMetaProvider.ARm(0);
+        MailboxFutureImpl mailboxFutureImplA04 = AbstractC62092re.A04(interfaceExecutorC879147rARm);
+        if (!interfaceExecutorC879147rARm.CtE(new EDN(this, c119675ka, mailboxFutureImplA04, 16))) {
+            mailboxFutureImplA04.cancel(false);
+        }
+        return mailboxFutureImplA04;
+    }
+}

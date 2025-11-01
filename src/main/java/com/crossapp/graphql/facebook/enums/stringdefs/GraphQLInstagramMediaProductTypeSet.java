@@ -1,0 +1,19 @@
+package com.crossapp.graphql.facebook.enums.stringdefs;
+
+import java.util.Set;
+import p000X.AbstractC50865Og0;
+import p000X.C18O;
+
+/* loaded from: classes11.dex */
+public final class GraphQLInstagramMediaProductTypeSet {
+    public static final Set A00;
+
+    static {
+        String[] strArr = new String[50];
+        A00 = AbstractC50865Og0.A16(new String[]{"LIVE_ARCHIVE", "MEDIA_KIT", "NAMETAG", "NOTE_AUDIO", "NOTE_POG_VIDEO", "PENDING_CAROUSEL_ITEM", "PROFILE_PIC", "QUICK_SNAP", "RATINGS_AND_REVIEWS", "REPOST_MEDIA_FACADE", "REUSABLE_TEMPLATE_ASSETS", "ROLLS", "SCHEDULED_LIVE", "SELFIE_STICKER", "STORY", "STORY_INTERACTION_RESPONSE", "STORY_TEMPLATE_ASSET", "STREAM", "SUPERLATIVES", "TEXT_POST", "UNDERLYING_SPINNABLE_CLIP_VIDEO", "UNDERLYING_STORY_AD", "WALL_MEDIA"}, strArr, C18O.A1X(new String[]{"AD", "AR_EFFECT_PREVIEW", "BASEL_CUTOUT", "BIO_LINK", "CAROUSEL_CONTAINER", "CAROUSEL_CONTRIBUTED_ITEM", "CAROUSEL_ITEM", "CLIPS", "CLIPS_PREVIEW", "CLIPS_SPIN", "COMMENT", "CONTAINER", "CONTAINER_ITEM", "CUSTOM_STICKER", "DEFAULT_DO_NOT_USE", "DIRECT", "DIRECT_AUDIO", "DIRECT_HEADMOJI", "DIRECT_MESSAGE_COMMENT_FACADE", "DIRECT_PERMANENT", "DIRECT_THREAD", "FEED", "FUNDRAISER_COVER", "GUIDE_MEDIA_FACADE", "HIGHLIGHT_POST_FACADE", "IGTV", "LIVE"}, strArr) ? 1 : 0, 27, 23);
+    }
+
+    public static final Set getSet() {
+        return A00;
+    }
+}

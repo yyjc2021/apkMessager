@@ -1,0 +1,100 @@
+package p000X;
+
+import android.content.ContentResolver;
+import android.content.Context;
+import android.widget.FrameLayout;
+import androidx.fragment.app.Fragment;
+import com.facebook.auth.usersession.FbUserSession;
+import com.facebook.litho.LithoView;
+import com.facebook.messaging.model.threadkey.ThreadKey;
+import com.facebook.messaging.montage.composer.model.MontageComposerFragmentParams;
+import com.facebook.mig.scheme.interfaces.MigColorScheme;
+import com.facebook.xapp.messaging.capability.vector.Capabilities;
+import redex.C$StoreFenceHelper;
+
+/* renamed from: X.CvS */
+/* loaded from: classes6.dex */
+public final class C27458CvS {
+    public InterfaceC146816tC A00;
+
+    public final void A00(FrameLayout frameLayout, Fragment fragment, FbUserSession fbUserSession, C41681s6 c41681s6, LithoView lithoView, InterfaceC78153k7 interfaceC78153k7, C866641o c866641o, ThreadKey threadKey, MontageComposerFragmentParams montageComposerFragmentParams, InterfaceC30079E7q interfaceC30079E7q, InterfaceC30114E9a interfaceC30114E9a, EnumC143056mU enumC143056mU, Capabilities capabilities, C137236bs c137236bs, String str) {
+        AbstractC22363AkO.A0u(1, c137236bs, fbUserSession, str, lithoView);
+        AbstractC22362AkN.A1U(frameLayout, c866641o, enumC143056mU);
+        C24750yX.A0G(interfaceC30114E9a, 12);
+        AbstractC22360AkL.A1R(interfaceC78153k7, capabilities);
+        AbstractC272018e.A05(163848);
+        Context contextA00 = C41681s6.A00(c41681s6);
+        C146836tE c146836tEA0p = AbstractC22354AkF.A0p(c137236bs);
+        AbstractC272018e.A05(164097);
+        DXG dxg = new DXG();
+        dxg.A07 = c41681s6;
+        dxg.A03 = fragment;
+        dxg.A0B = threadKey;
+        dxg.A04 = fbUserSession;
+        dxg.A0S = str;
+        dxg.A08 = lithoView;
+        dxg.A02 = frameLayout;
+        dxg.A0A = c866641o;
+        dxg.A0F = enumC143056mU;
+        dxg.A0C = montageComposerFragmentParams;
+        dxg.A0D = interfaceC30079E7q;
+        dxg.A0E = interfaceC30114E9a;
+        dxg.A09 = interfaceC78153k7;
+        dxg.A0I = capabilities;
+        dxg.A00 = contextA00;
+        dxg.A06 = AbstractC165607oQ.A0M();
+        dxg.A0L = (C148316vo) AbstractC272018e.A07(contextA00, 82801);
+        C51p c51p = (C51p) AbstractC272018e.A07(contextA00, 49243);
+        dxg.A0H = c51p;
+        dxg.A05 = C273318u.A01(contextA00, 83007);
+        C146356sR c146356sR = new C146356sR(c41681s6);
+        dxg.A0Q = c146356sR;
+        C52052Sj c52052SjNewEventTrigger = C1GB.newEventTrigger(c41681s6, "AudioComposer", 1399940525);
+        C52052Sj c52052SjNewEventTrigger2 = C1GB.newEventTrigger(c41681s6, "AudioComposer", -1629033042);
+        C21357AIn c21357AIn = new C21357AIn();
+        c21357AIn.A00 = c52052SjNewEventTrigger;
+        c21357AIn.A01 = c52052SjNewEventTrigger2;
+        C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+        dxg.A0K = c21357AIn;
+        dxg.A0J = new C137926d9(threadKey.A15());
+        dxg.A0P = new C149666y5();
+        dxg.A0O = new C22423AlN(C5va.A00);
+        C33331bj c33331bj = C5NW.A01;
+        MigColorScheme migColorScheme = c866641o.A00.A06.A0E;
+        C24750yX.A0C(migColorScheme);
+        C147186tn c147186tn = new C147186tn(new C5NW(migColorScheme), null, c866641o.Art(EnumC84603wV.A02), c866641o.AfW(), c866641o.A00.A06.A0E.Ask());
+        dxg.A0R = c147186tn;
+        dxg.A0M = new C148706wT(threadKey);
+        dxg.A01 = AbstractC165617oR.A0D(dxg.A06).A0A(EnumC34131dQ.A4h, c147186tn.A00);
+        dxg.A0G = c51p.A01(fragment);
+        DXJ dxj = new DXJ();
+        dxj.A01 = lithoView;
+        dxj.A00 = c41681s6;
+        dxj.A04 = c146356sR;
+        dxj.A03 = c21357AIn;
+        dxj.A02 = interfaceC78153k7;
+        C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+        AnonymousClass469 anonymousClass469 = (AnonymousClass469) C272118f.A01(16433);
+        C273418w c273418wA00 = C273518x.A00(16709);
+        ContentResolver contentResolver = dxg.A00.getContentResolver();
+        C24750yX.A0C(contentResolver);
+        C142506lZ c142506lZ = new C142506lZ(contentResolver, anonymousClass469, true);
+        C71B c71b = new C71B(false, false, false, false, false);
+        C142546ld c142546ld = C142546ld.A00;
+        C146196s9 c146196s9 = new C146196s9();
+        C41681s6 c41681s62 = dxg.A07;
+        C24750yX.A0G(c41681s62, 0);
+        Fragment fragment2 = dxg.A03;
+        C24750yX.A0G(fragment2, 0);
+        C22423AlN c22423AlN = dxg.A0O;
+        C24750yX.A0G(c22423AlN, 0);
+        C149666y5 c149666y5 = dxg.A0P;
+        C24750yX.A0G(c149666y5, 0);
+        FrameLayout frameLayout2 = dxg.A02;
+        C24750yX.A0G(frameLayout2, 0);
+        dxg.A0N = AbstractC1510371b.A00(dxj, new C71I(AbstractC165617oR.A0D(dxg.A06).A0A(EnumC34131dQ.A5e, dxg.A0R.A00), frameLayout2, null, fragment2, c41681s62, null, c146196s9, new C146416sX(), null, c22423AlN, null, c149666y5, null, c71b, null, c142546ld, c142546ld, c142506lZ, null, null, null, new C28919Diu(dxg, c273418wA00, 6), null, false, false, false, false, false, false, false));
+        C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+        c146836tEA0p.A02 = dxg;
+        this.A00 = c146836tEA0p.A00(contextA00);
+    }
+}

@@ -1,0 +1,53 @@
+package p000X;
+
+/* loaded from: classes7.dex */
+public final class EWV extends HG7 {
+    public int A00;
+    public int A01;
+    public int A02;
+    public int A03;
+    public int A04;
+    public int A05;
+    public int A06;
+    public int A07;
+    public int A08;
+    public int A09;
+    public int A0A;
+    public int A0B;
+    public int A0C;
+    public int A0D;
+    public int A0E;
+    public int A0F;
+    public int A0G;
+    public int A0H;
+    public int A0I;
+    public int A0J;
+    public int A0K;
+    public int A0L;
+    public int A0M;
+    public int A0N;
+    public int A0O;
+    public int A0P;
+    public int A0Q;
+    public int A0R;
+    public int A0S;
+    public int A0T;
+    public int A0U;
+    public int A0V;
+    public int A0W;
+    public int A0X;
+    public int A0Y;
+    public int A0Z;
+    public int A0a;
+    public int A0b;
+    public int A0c;
+    public int A0d;
+    public int A0e;
+    public int A0f;
+    public int A0g;
+    public int A0h;
+    public int A0i;
+    public int A0j;
+    public int A0k;
+    public GDs A0l;
+}

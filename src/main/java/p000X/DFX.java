@@ -1,0 +1,14 @@
+package p000X;
+
+import android.view.MotionEvent;
+import android.view.View;
+
+/* loaded from: classes6.dex */
+public final class DFX implements View.OnTouchListener {
+    public static final DFX A00 = new DFX();
+
+    @Override // android.view.View.OnTouchListener
+    public final boolean onTouch(View view, MotionEvent motionEvent) {
+        return true;
+    }
+}

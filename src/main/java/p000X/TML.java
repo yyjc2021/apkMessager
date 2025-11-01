@@ -1,0 +1,128 @@
+package p000X;
+
+/* loaded from: classes11.dex */
+public final class TML {
+    public static final TV1 A0N = new TV1();
+    public int A00;
+    public TML A01;
+    public int[] A0G = new int[0];
+    public int[] A07 = new int[0];
+    public int[] A0F = new int[0];
+    public int[] A0M = new int[0];
+    public int[] A0K = new int[0];
+    public int[] A0L = new int[0];
+    public int[] A0H = new int[0];
+    public int[] A0D = new int[0];
+    public int[] A0I = new int[0];
+    public int[] A0E = new int[0];
+    public int[] A0A = new int[0];
+    public int[] A06 = new int[0];
+    public int[] A0J = new int[0];
+    public int[] A0B = new int[0];
+    public int[] A08 = new int[0];
+    public int[] A09 = new int[0];
+    public int[] A0C = new int[0];
+    public TEm A03 = new TEm();
+    public TEm A02 = new TEm();
+    public TEm A04 = new TEm();
+    public TEm A05 = new TEm();
+
+    public final void A00(InterfaceC09780Mr interfaceC09780Mr, TML tml) {
+        if (interfaceC09780Mr.Akm() >= this.A00) {
+            if (this.A01 == null) {
+                this.A01 = tml;
+                TLU.A00(this.A0G, tml.A0G);
+                TLU.A00(this.A07, tml.A07);
+                TLU.A00(this.A0F, tml.A0F);
+                TLU.A00(this.A0M, tml.A0M);
+                TLU.A00(this.A0K, tml.A0K);
+                TLU.A00(this.A0L, tml.A0L);
+                TLU.A00(this.A0H, tml.A0H);
+                TLU.A00(this.A0D, tml.A0D);
+                TLU.A00(this.A0I, tml.A0I);
+                TLU.A00(this.A0A, tml.A0A);
+                TLU.A00(this.A0E, tml.A0E);
+                TLU.A00(this.A06, tml.A06);
+                TLU.A00(this.A0J, tml.A0J);
+                TLU.A00(this.A0B, tml.A0B);
+                TLU.A00(this.A08, tml.A08);
+                TLU.A00(this.A09, tml.A09);
+                TLU.A00(this.A0C, tml.A0C);
+                this.A03.A00(tml.A03);
+                this.A02.A00(tml.A02);
+                this.A04.A00(tml.A04);
+                this.A05.A00(tml.A05);
+            }
+            String[] strArr = T9L.A03;
+            String[] strArr2 = T9L.A02;
+            TV1 tv1 = A0N;
+            tv1.A06(interfaceC09780Mr, "st", this.A0G, strArr);
+            tv1.A06(interfaceC09780Mr, "st_anim", this.A07, strArr);
+            tv1.A06(interfaceC09780Mr, "st_scroll", this.A0F, strArr);
+            tv1.A06(interfaceC09780Mr, "st_vid", this.A0M, strArr);
+            tv1.A06(interfaceC09780Mr, "st_typing", this.A0K, strArr);
+            tv1.A06(interfaceC09780Mr, "st_typingext", this.A0L, strArr);
+            tv1.A06(interfaceC09780Mr, "st_touchd", this.A0H, strArr);
+            tv1.A06(interfaceC09780Mr, "st_touchd_nav_caused", this.A0D, strArr);
+            tv1.A06(interfaceC09780Mr, "st_touchu", this.A0I, strArr);
+            tv1.A06(interfaceC09780Mr, "st_touchu_nav_caused", this.A0E, strArr);
+            tv1.A06(interfaceC09780Mr, "st_touch_deduped", this.A0A, strArr);
+            tv1.A06(interfaceC09780Mr, "st_actff", this.A06, strArr);
+            tv1.A06(interfaceC09780Mr, "st_ttrc", this.A0J, strArr2);
+            tv1.A06(interfaceC09780Mr, "st_ttff", this.A0B, strArr2);
+            tv1.A06(interfaceC09780Mr, "st_cu", this.A08, strArr);
+            tv1.A06(interfaceC09780Mr, "st_cuff", this.A09, strArr);
+            tv1.A06(interfaceC09780Mr, "st_frame", this.A0C, strArr);
+            C0EF c0efB04 = interfaceC09780Mr.B04();
+            TLU tlu = TN0.A02;
+            c0efB04.A02("frames", tlu.A01(this.A0C));
+            TV1.A05(interfaceC09780Mr, "frameMs", TV1.A04(this.A0C));
+            TV1.A05(interfaceC09780Mr, "cus", this.A03.A00);
+            TV1.A05(interfaceC09780Mr, "cuMs", this.A03.A01);
+            TV1.A05(interfaceC09780Mr, "anims", this.A02.A00);
+            TV1.A05(interfaceC09780Mr, "animMs", this.A02.A01);
+            TV1.A05(interfaceC09780Mr, "videos", this.A05.A00);
+            TV1.A05(interfaceC09780Mr, "videoMs", this.A05.A01);
+            TV1.A05(interfaceC09780Mr, "scrolls", this.A04.A00);
+            TV1.A05(interfaceC09780Mr, "scrollMs", this.A04.A01);
+            TV1.A05(interfaceC09780Mr, "ttrcs", tlu.A01(this.A0J));
+            TV1.A05(interfaceC09780Mr, "ttffs", tlu.A01(this.A0B));
+            TV1.A05(interfaceC09780Mr, "typing", tlu.A01(this.A0K));
+            TV1.A05(interfaceC09780Mr, "touchD", tlu.A01(this.A0H));
+            TV1.A05(interfaceC09780Mr, "touchD_nav_caused", tlu.A01(this.A0D));
+            TV1.A05(interfaceC09780Mr, "touchU", tlu.A01(this.A0I));
+            TV1.A05(interfaceC09780Mr, "touchU_nav_caused", tlu.A01(this.A0E));
+            TV1.A05(interfaceC09780Mr, "touch_deduped", tlu.A01(this.A0A));
+            TV1.A05(interfaceC09780Mr, "typingMs", TV1.A04(this.A0K));
+            TV1.A05(interfaceC09780Mr, "typingExtMs", TV1.A04(this.A0L));
+            TV1.A05(interfaceC09780Mr, "touchDMs", TV1.A04(this.A0H));
+            TV1.A05(interfaceC09780Mr, "touchDMs_nav_caused", TV1.A04(this.A0D));
+            TV1.A05(interfaceC09780Mr, "touchUMs", TV1.A04(this.A0I));
+            TV1.A05(interfaceC09780Mr, "touchUMs_nav_caused", TV1.A04(this.A0E));
+            TV1.A05(interfaceC09780Mr, "touchMs_deduped", TV1.A04(this.A0A));
+            TV1.A05(interfaceC09780Mr, "st500Ms", TV1.A02(this.A0G));
+            TV1.A05(interfaceC09780Mr, "st500Ms_typing", TV1.A02(this.A0K));
+            TV1.A05(interfaceC09780Mr, "st500Ms_typingext", TV1.A02(this.A0L));
+            TV1.A05(interfaceC09780Mr, "st200Ms_touchD", TV1.A01(this.A0H));
+            TV1.A05(interfaceC09780Mr, "st200Ms_touchD_nav_caused", TV1.A01(this.A0D));
+            TV1.A05(interfaceC09780Mr, "st200Ms_touchU", TV1.A01(this.A0I));
+            TV1.A05(interfaceC09780Mr, "st200Ms_touchU_nav_caused", TV1.A01(this.A0E));
+            TV1.A05(interfaceC09780Mr, "st200Ms_touch_deduped", TV1.A01(this.A0A));
+            TV1.A05(interfaceC09780Mr, "st500Ms_touchD", TV1.A02(this.A0H));
+            TV1.A05(interfaceC09780Mr, "st500Ms_touchD_nav_caused", TV1.A02(this.A0D));
+            TV1.A05(interfaceC09780Mr, "st500Ms_touchU", TV1.A02(this.A0I));
+            TV1.A05(interfaceC09780Mr, "st500Ms_touchU_nav_caused", TV1.A02(this.A0E));
+            TV1.A05(interfaceC09780Mr, "st500Ms_touch_deduped", TV1.A02(this.A0A));
+            TV1.A05(interfaceC09780Mr, "st1000Ms_touchD", TV1.A00(this.A0H));
+            TV1.A05(interfaceC09780Mr, "st1000Ms_touchD_nav_caused", TV1.A00(this.A0D));
+            TV1.A05(interfaceC09780Mr, "st1000Ms_touchU", TV1.A00(this.A0I));
+            TV1.A05(interfaceC09780Mr, "st1000Ms_touchU_nav_caused", TV1.A00(this.A0E));
+            TV1.A05(interfaceC09780Mr, "st1000Ms_touch_deduped", TV1.A00(this.A0A));
+            TV1.A05(interfaceC09780Mr, "st66Ms_anim", TV1.A03(this.A07));
+            TV1.A05(interfaceC09780Mr, "st66Ms_cu", TV1.A03(this.A08));
+            TV1.A05(interfaceC09780Mr, "st66Ms_cuff", TV1.A03(this.A09));
+            TV1.A05(interfaceC09780Mr, "st66Ms_scroll", TV1.A03(this.A0F));
+            TV1.A05(interfaceC09780Mr, "st66Ms_video", TV1.A03(this.A0M));
+        }
+    }
+}

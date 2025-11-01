@@ -1,0 +1,9 @@
+package p000X;
+
+import java.io.Serializable;
+
+/* renamed from: X.1mz, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes2.dex */
+public abstract class AbstractC39151mz implements Serializable {
+    public static final long serialVersionUID = 1;
+}

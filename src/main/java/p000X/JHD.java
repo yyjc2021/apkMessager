@@ -1,0 +1,30 @@
+package p000X;
+
+import android.content.Context;
+import android.transition.Fade;
+import android.transition.Transition;
+import com.facebook.dsp.core.ColorData;
+import com.meta.foa.cds.CdsBottomSheetDimmingBehaviour;
+import com.meta.foa.cds.CdsOpenScreenConfig$BottomSheetMargins;
+import com.meta.metaai.imagine.video.model.ImagineVideoParams;
+import kotlin.jvm.functions.Function1;
+
+/* loaded from: classes8.dex */
+public abstract class JHD {
+    public static void A00(Context context, AnonymousClass473 anonymousClass473, InterfaceC44183KsR interfaceC44183KsR, ImagineVideoParams imagineVideoParams, Function1 function1) {
+        int iAGo = new KPS(context).AGo(EnumC40033Iyx.A1i, true);
+        LE0 le0 = LE0.A00;
+        CdsOpenScreenConfig$BottomSheetMargins cdsOpenScreenConfig$BottomSheetMargins = new CdsOpenScreenConfig$BottomSheetMargins(0, 0, 0, 0);
+        LEA lea = LEA.A04;
+        Integer num = C0RG.A00;
+        ColorData colorData = new ColorData(iAGo, iAGo);
+        Transition transition = C48627NDb.A05;
+        Fade fade = new Fade();
+        Fade fade2 = new Fade();
+        Transition transition2 = C48627NDb.A05;
+        C48627NDb c48627NDb = new C48627NDb(fade, fade2, transition2, transition2);
+        EnumC39955Ixc enumC39955Ixc = EnumC39955Ixc.A02;
+        LFq lFq = LG4.A0b;
+        AbstractC47449MiJ.A00(context, AbstractC44828L7k.A00(null, colorData, null, CdsBottomSheetDimmingBehaviour.Default.A00, null, LG4.A0Y, cdsOpenScreenConfig$BottomSheetMargins, lea, LG4.A0a, lFq, le0, null, enumC39955Ixc, null, c48627NDb, null, null, null, num, true, true, true), imagineVideoParams, anonymousClass473, new C22687Apn(45, interfaceC44183KsR, imagineVideoParams, anonymousClass473, function1));
+    }
+}

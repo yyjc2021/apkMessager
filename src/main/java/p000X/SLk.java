@@ -1,0 +1,80 @@
+package p000X;
+
+import java.util.Map;
+import redex.C$StoreFenceHelper;
+
+/* loaded from: classes11.dex */
+public final class SLk extends H08 {
+    public static final C58942lE A01 = ECF.A0z("share_media", (byte) 12, 1);
+    public static final Map A00 = AnonymousClass001.A0w();
+
+    @Override // p000X.H08
+    public Object A07(C58942lE c58942lE, AbstractC30253EFc abstractC30253EFc) {
+        if (c58942lE.A03 != 1 || c58942lE.A00 != A01.A00) {
+            TIF.A00(abstractC30253EFc, c58942lE.A00);
+            return null;
+        }
+        abstractC30253EFc.A0o();
+        String strA0l = null;
+        String strA0l2 = null;
+        String strA0l3 = null;
+        while (true) {
+            C58942lE c58942lEA0h = abstractC30253EFc.A0h();
+            byte b = c58942lEA0h.A00;
+            if (b == 0) {
+                abstractC30253EFc.A0p();
+                Tk6 tk6 = new Tk6();
+                tk6.share_content = strA0l;
+                tk6.open_graph_url = strA0l2;
+                tk6.target_description = strA0l3;
+                C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+                return tk6;
+            }
+            short s = c58942lEA0h.A03;
+            if (s != 1) {
+                if (s != 2) {
+                    if (s == 3 && b == 11) {
+                        strA0l3 = abstractC30253EFc.A0l();
+                    } else {
+                        TIF.A00(abstractC30253EFc, b);
+                    }
+                } else if (b == 11) {
+                    strA0l2 = abstractC30253EFc.A0l();
+                } else {
+                    TIF.A00(abstractC30253EFc, b);
+                }
+            } else if (b == 11) {
+                strA0l = abstractC30253EFc.A0l();
+            } else {
+                TIF.A00(abstractC30253EFc, b);
+            }
+        }
+    }
+
+    @Override // p000X.H08
+    public void A09(AbstractC30253EFc abstractC30253EFc, short s) {
+        if (s != 1) {
+            throw C18O.A0V("Cannot write union with unknown field ", s);
+        }
+        ((Tk6) this.value_).DM3(abstractC30253EFc);
+    }
+
+    public boolean equals(Object obj) {
+        if (obj instanceof SLk) {
+            return A0A((H08) obj);
+        }
+        return false;
+    }
+
+    @Override // p000X.H08
+    public C58942lE getFieldDesc(int i) {
+        if (i == 1) {
+            return A01;
+        }
+        throw AbstractC10760Rg.A03("Unknown field id ", i);
+    }
+
+    public int hashCode() {
+        return H08.A03(this);
+    }
+}

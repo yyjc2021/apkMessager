@@ -1,0 +1,103 @@
+package p000X;
+
+import java.io.Serializable;
+import java.util.Map;
+
+/* renamed from: X.5bj, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes4.dex */
+public final class C115365bj implements Serializable {
+    public final double badNetworkQualityHighConfScaleFactor;
+    public final long badNetworkQualityScaleFactorThresholdBps;
+    public final boolean cacheUnscaledBweApiFromTasos;
+    public final int delayBytesInterval;
+    public final long delayFirstChunkMs;
+    public final boolean enableBandwidthMeterDynamicInjection;
+    public final boolean enableFactoryReturnsAlternateBandwidthmeter;
+    public final boolean enableFactoryReturnsClientTransfermonitor;
+    public final boolean enableReturnAlternateVideoBandwidthEstimate;
+    public final boolean enableReturnWrappedVideoBandwidthEstimate;
+    public final boolean enableSSBweScaleFactorVodWifi;
+    public final boolean enableSsBweForLive = false;
+    public final boolean enableStackTraceLogging;
+    public final boolean enableTasosBwe;
+    public final boolean enableTasosBweComputation;
+    public final boolean enableTasosClientBweAppLayerLogging;
+    public final boolean enableTasosClientBweDifferenceLogging;
+    public final boolean forwardTasosUnsupportedApisToClient;
+    public final boolean forwardTasosUnsupportedConfidenceValuesToClient;
+    public final String highConfidenceBweKeyForLive;
+    public final String highConfidenceBweKeyForVod;
+    public final int highConfidenceBwePercentileForLive;
+    public final int highConfidenceBwePercentileForVod;
+    public final String lowConfidenceBweKeyForLive;
+    public final String lowConfidenceBweKeyForVod;
+    public final int lowConfidenceBwePercentileForLive;
+    public final int lowConfidenceBwePercentileForVod;
+    public final int maxBandwidthConfidencePctRationalGambler;
+    public final int minBandwidthConfidencePctRationalGambler;
+    public final long minBufferToDelayMs;
+    public final String regularConfidenceBweKeyForLive;
+    public final String regularConfidenceBweKeyForVod;
+    public final String ssBweHeaderToUseForLive;
+    public final String ssBweHeaderToUseForVod;
+    public final double ssBweMaxScaleFactorVodWifi;
+    public final double ssBweMinScaleFactorVodWifi;
+    public final double ssbweScaleCoefficient;
+    public final int stackTraceLoggingFrequency;
+    public final String tasosBweReqHeadersToSend;
+    public final Map tasosMiscHeadersMap;
+    public final double unscaledBweMaxScaleFactor;
+    public final double unscaledBweMinScaleFactor;
+    public final boolean useClientEstimate;
+    public final boolean useMCInitializedBandwidthSettings;
+    public final boolean useSimplifiedTasosBandwidthEstimate;
+    public final boolean useUnscaledBweApiFromTasos;
+
+    public C115365bj(C115355bi c115355bi) {
+        this.delayFirstChunkMs = c115355bi.A0F;
+        this.ssBweHeaderToUseForLive = c115355bi.A0N;
+        this.ssBweHeaderToUseForVod = c115355bi.A0O;
+        this.lowConfidenceBwePercentileForLive = c115355bi.A09;
+        this.lowConfidenceBwePercentileForVod = c115355bi.A0A;
+        this.highConfidenceBwePercentileForLive = c115355bi.A07;
+        this.highConfidenceBwePercentileForVod = c115355bi.A08;
+        this.highConfidenceBweKeyForLive = c115355bi.A0H;
+        this.highConfidenceBweKeyForVod = c115355bi.A0I;
+        this.regularConfidenceBweKeyForLive = c115355bi.A0L;
+        this.regularConfidenceBweKeyForVod = c115355bi.A0M;
+        this.lowConfidenceBweKeyForLive = c115355bi.A0J;
+        this.lowConfidenceBweKeyForVod = c115355bi.A0K;
+        this.delayBytesInterval = c115355bi.A06;
+        this.minBufferToDelayMs = c115355bi.A0G;
+        this.ssbweScaleCoefficient = c115355bi.A03;
+        this.enableTasosBwe = c115355bi.A0Z;
+        this.enableBandwidthMeterDynamicInjection = c115355bi.A0S;
+        this.tasosBweReqHeadersToSend = c115355bi.A0P;
+        this.tasosMiscHeadersMap = c115355bi.A0Q;
+        this.enableStackTraceLogging = c115355bi.A0Y;
+        this.forwardTasosUnsupportedApisToClient = c115355bi.A0d;
+        this.forwardTasosUnsupportedConfidenceValuesToClient = c115355bi.A0e;
+        this.stackTraceLoggingFrequency = c115355bi.A0D;
+        this.enableTasosClientBweDifferenceLogging = c115355bi.A0c;
+        this.enableTasosClientBweAppLayerLogging = c115355bi.A0b;
+        this.useClientEstimate = c115355bi.A0f;
+        this.enableTasosBweComputation = c115355bi.A0a;
+        this.enableReturnWrappedVideoBandwidthEstimate = c115355bi.A0W;
+        this.enableReturnAlternateVideoBandwidthEstimate = c115355bi.A0V;
+        this.enableFactoryReturnsAlternateBandwidthmeter = c115355bi.A0T;
+        this.enableFactoryReturnsClientTransfermonitor = c115355bi.A0U;
+        this.useMCInitializedBandwidthSettings = c115355bi.A0g;
+        this.useSimplifiedTasosBandwidthEstimate = c115355bi.A0h;
+        this.useUnscaledBweApiFromTasos = c115355bi.A0i;
+        this.unscaledBweMinScaleFactor = c115355bi.A05;
+        this.unscaledBweMaxScaleFactor = c115355bi.A04;
+        this.minBandwidthConfidencePctRationalGambler = c115355bi.A0C;
+        this.maxBandwidthConfidencePctRationalGambler = c115355bi.A0B;
+        this.cacheUnscaledBweApiFromTasos = c115355bi.A0R;
+        this.enableSSBweScaleFactorVodWifi = c115355bi.A0X;
+        this.ssBweMinScaleFactorVodWifi = c115355bi.A02;
+        this.ssBweMaxScaleFactorVodWifi = c115355bi.A01;
+        this.badNetworkQualityScaleFactorThresholdBps = c115355bi.A0E;
+        this.badNetworkQualityHighConfScaleFactor = c115355bi.A00;
+    }
+}

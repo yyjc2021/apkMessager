@@ -1,0 +1,32 @@
+package p000X;
+
+import dalvik.annotation.optimization.NeverInline;
+
+/* renamed from: X.2eQ, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes2.dex */
+public final class C55772eQ implements InterfaceC873144l {
+    public final long A00;
+    public final String A01;
+    public final String A02;
+    public final String A03;
+    public final String A04;
+
+    @NeverInline
+    public C55772eQ(String str, String str2, String str3, long j) {
+        this.A03 = str;
+        this.A02 = str2;
+        this.A01 = str3;
+        this.A00 = j;
+        this.A04 = str == null ? "" : str;
+    }
+
+    @Override // p000X.InterfaceC873144l
+    public String Aif() {
+        return "nav_chain";
+    }
+
+    @Override // p000X.InterfaceC873144l
+    public String Aug() {
+        return this.A04;
+    }
+}

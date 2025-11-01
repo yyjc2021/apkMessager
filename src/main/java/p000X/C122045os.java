@@ -1,0 +1,146 @@
+package p000X;
+
+import android.app.Person;
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.Intent;
+import android.content.pm.ShortcutInfo;
+import android.os.Build;
+import android.os.PersistableBundle;
+import android.os.UserHandle;
+import android.text.TextUtils;
+import androidx.core.graphics.drawable.IconCompat;
+import com.facebook.proxygen.TraceFieldType;
+import java.util.Set;
+
+/* renamed from: X.5os, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes4.dex */
+public final class C122045os {
+    public int A00;
+    public int A01;
+    public int A02;
+    public long A03;
+    public ComponentName A04;
+    public Context A05;
+    public PersistableBundle A06;
+    public UserHandle A07;
+    public C127135yu A08;
+    public IconCompat A09;
+    public CharSequence A0A;
+    public CharSequence A0B;
+    public CharSequence A0C;
+    public String A0D;
+    public String A0E;
+    public Set A0F;
+    public boolean A0G;
+    public boolean A0H;
+    public boolean A0I;
+    public boolean A0J;
+    public boolean A0K;
+    public boolean A0L = true;
+    public boolean A0M;
+    public boolean A0N;
+    public boolean A0O;
+    public Intent[] A0P;
+    public C125715vs[] A0Q;
+
+    public static C127135yu A00(ShortcutInfo shortcutInfo) {
+        String string;
+        if (Build.VERSION.SDK_INT >= 29) {
+            if (shortcutInfo.getLocusId() == null) {
+                return null;
+            }
+            return C127135yu.A00(shortcutInfo.getLocusId());
+        }
+        PersistableBundle extras = shortcutInfo.getExtras();
+        if (extras == null || (string = extras.getString("extraLocusId")) == null) {
+            return null;
+        }
+        return new C127135yu(string);
+    }
+
+    public ShortcutInfo A01() {
+        int length;
+        int length2;
+        ShortcutInfo.Builder intents = new ShortcutInfo.Builder(this.A05, this.A0D).setShortLabel(this.A0B).setIntents(this.A0P);
+        IconCompat iconCompat = this.A09;
+        if (iconCompat != null) {
+            intents.setIcon(AbstractC122055ou.A00(this.A05, iconCompat));
+        }
+        if (!TextUtils.isEmpty(this.A0C)) {
+            intents.setLongLabel(this.A0C);
+        }
+        if (!TextUtils.isEmpty(this.A0A)) {
+            intents.setDisabledMessage(this.A0A);
+        }
+        ComponentName componentName = this.A04;
+        if (componentName != null) {
+            intents.setActivity(componentName);
+        }
+        Set<String> set = this.A0F;
+        if (set != null) {
+            intents.setCategories(set);
+        }
+        intents.setRank(this.A02);
+        PersistableBundle persistableBundle = this.A06;
+        if (persistableBundle != null) {
+            intents.setExtras(persistableBundle);
+        }
+        int i = Build.VERSION.SDK_INT;
+        if (i >= 29) {
+            C125715vs[] c125715vsArr = this.A0Q;
+            if (c125715vsArr != null && (length2 = c125715vsArr.length) > 0) {
+                Person[] personArr = new Person[length2];
+                for (int i2 = 0; i2 < personArr.length; i2++) {
+                    personArr[i2] = AbstractC125775vy.A00(this.A0Q[i2]);
+                }
+                intents.setPersons(personArr);
+            }
+            C127135yu c127135yu = this.A08;
+            if (c127135yu != null) {
+                intents.setLocusId(c127135yu.A01());
+            }
+            intents.setLongLived(this.A0N);
+            if (i >= 33) {
+                AbstractC122065ov.A00(intents, this.A01);
+            }
+        } else {
+            PersistableBundle persistableBundle2 = this.A06;
+            if (persistableBundle2 == null) {
+                persistableBundle2 = new PersistableBundle();
+                this.A06 = persistableBundle2;
+            }
+            C125715vs[] c125715vsArr2 = this.A0Q;
+            if (c125715vsArr2 != null && (length = c125715vsArr2.length) > 0) {
+                persistableBundle2.putInt("extraPersonCount", length);
+                int i3 = 0;
+                while (true) {
+                    C125715vs[] c125715vsArr3 = this.A0Q;
+                    if (i3 >= c125715vsArr3.length) {
+                        break;
+                    }
+                    PersistableBundle persistableBundle3 = this.A06;
+                    int i4 = i3 + 1;
+                    String strA0V = AbstractC10760Rg.A0V("extraPerson_", i4);
+                    C125715vs c125715vs = c125715vsArr3[i3];
+                    PersistableBundle persistableBundle4 = new PersistableBundle();
+                    CharSequence charSequence = c125715vs.A01;
+                    persistableBundle4.putString("name", charSequence != null ? charSequence.toString() : null);
+                    persistableBundle4.putString(TraceFieldType.Uri, c125715vs.A03);
+                    persistableBundle4.putString("key", c125715vs.A02);
+                    persistableBundle4.putBoolean("isBot", c125715vs.A04);
+                    persistableBundle4.putBoolean("isImportant", c125715vs.A05);
+                    persistableBundle3.putPersistableBundle(strA0V, persistableBundle4);
+                    i3 = i4;
+                }
+            }
+            C127135yu c127135yu2 = this.A08;
+            if (c127135yu2 != null) {
+                this.A06.putString("extraLocusId", c127135yu2.A00);
+            }
+            this.A06.putBoolean("extraLongLived", this.A0N);
+            intents.setExtras(this.A06);
+        }
+        return intents.build();
+    }
+}

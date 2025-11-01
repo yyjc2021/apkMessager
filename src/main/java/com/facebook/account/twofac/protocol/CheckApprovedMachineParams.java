@@ -1,0 +1,23 @@
+package com.facebook.account.twofac.protocol;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import p000X.C48760NRu;
+
+/* loaded from: classes9.dex */
+public final class CheckApprovedMachineParams implements Parcelable {
+    public static final Parcelable.Creator CREATOR = C48760NRu.A00(81);
+    public long A00;
+    public String A01;
+
+    @Override // android.os.Parcelable
+    public int describeContents() {
+        return 0;
+    }
+
+    @Override // android.os.Parcelable
+    public void writeToParcel(Parcel parcel, int i) {
+        parcel.writeLong(this.A00);
+        parcel.writeString(this.A01);
+    }
+}

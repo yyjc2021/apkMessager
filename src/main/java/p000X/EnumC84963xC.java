@@ -1,0 +1,216 @@
+package p000X;
+
+import kotlin.enums.EnumEntries;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.3xC, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes3.dex */
+public final class EnumC84963xC {
+    public static final /* synthetic */ EnumEntries A00;
+    public static final /* synthetic */ EnumC84963xC[] A01;
+    public static final EnumC84963xC A02;
+    public static final EnumC84963xC A03;
+    public static final EnumC84963xC A04;
+    public static final EnumC84963xC A05;
+    public static final EnumC84963xC A06;
+    public static final EnumC84963xC A07;
+    public static final EnumC84963xC A08;
+    public static final EnumC84963xC A09;
+    public static final EnumC84963xC A0A;
+    public static final EnumC84963xC A0B;
+    public static final EnumC84963xC A0C;
+    public static final EnumC84963xC A0D;
+    public static final EnumC84963xC A0E;
+    public static final EnumC84963xC A0F;
+    public static final EnumC84963xC A0G;
+    public static final EnumC84963xC A0H;
+    public static final EnumC84963xC A0I;
+    public static final EnumC84963xC A0J;
+    public static final EnumC84963xC A0K;
+    public static final EnumC84963xC A0L;
+    public static final EnumC84963xC A0M;
+    public static final EnumC84963xC A0N;
+    public static final EnumC84963xC A0O;
+    public static final EnumC84963xC A0P;
+    public static final EnumC84963xC A0Q;
+    public static final EnumC84963xC A0R;
+    public static final EnumC84963xC A0S;
+    public static final EnumC84963xC A0T;
+    public static final EnumC84963xC A0U;
+    public static final EnumC84963xC A0V;
+    public static final EnumC84963xC A0W;
+    public static final EnumC84963xC A0X;
+    public static final EnumC84963xC A0Y;
+    public static final EnumC84963xC A0Z;
+    public static final EnumC84963xC A0a;
+    public static final EnumC84963xC A0b;
+    public static final EnumC84963xC A0c;
+    public static final EnumC84963xC A0d;
+    public static final EnumC84963xC A0e;
+    public static final EnumC84963xC A0f;
+    public static final EnumC84963xC A0g;
+    public static final EnumC84963xC A0h;
+    public static final EnumC84963xC A0i;
+    public static final EnumC84963xC A0j;
+    public static final EnumC84963xC A0k;
+    public static final EnumC84963xC A0l;
+    public static final EnumC84963xC A0m;
+    public static final EnumC84963xC A0n;
+    public static final EnumC84963xC A0o;
+    public static final EnumC84963xC A0p;
+    public static final EnumC84963xC A0q;
+    public static final EnumC84963xC A0r;
+    public static final EnumC84963xC A0s;
+    public static final EnumC84963xC A0t;
+    public static final EnumC84963xC A0u;
+    public static final EnumC84963xC A0v;
+    public static final EnumC84963xC A0w;
+    public static final EnumC84963xC A0x;
+    public static final EnumC84963xC A0y;
+    public static final EnumC84963xC A0z;
+    public static final EnumC84963xC A10;
+
+    static {
+        EnumC84963xC enumC84963xC = new EnumC84963xC("AGIOS_GREENHOUSE", 0);
+        A02 = enumC84963xC;
+        EnumC84963xC enumC84963xC2 = new EnumC84963xC("APP_WIDE_TEST", 1);
+        A03 = enumC84963xC2;
+        EnumC84963xC enumC84963xC3 = new EnumC84963xC("BLUEPRINT_359", 2);
+        A04 = enumC84963xC3;
+        EnumC84963xC enumC84963xC4 = new EnumC84963xC("BLUEPRINT_QA_ROUNDED_CORNERS", 3);
+        A05 = enumC84963xC4;
+        EnumC84963xC enumC84963xC5 = new EnumC84963xC("BLUEPRINT_ROOT", 4);
+        A06 = enumC84963xC5;
+        EnumC84963xC enumC84963xC6 = new EnumC84963xC("BLUEPRINT_SHAPES_WEB", 5);
+        A07 = enumC84963xC6;
+        EnumC84963xC enumC84963xC7 = new EnumC84963xC("BLUEPRINT_TEST_COMMENT_BUBBLE_CORNER_RADIUS", 6);
+        A08 = enumC84963xC7;
+        EnumC84963xC enumC84963xC8 = new EnumC84963xC("BLUEPRINT_TEST_COMMENT_BUBBLE_PADDING", 7);
+        A09 = enumC84963xC8;
+        EnumC84963xC enumC84963xC9 = new EnumC84963xC("BLUEPRINT_TEST_GUTTER", 8);
+        A0A = enumC84963xC9;
+        EnumC84963xC enumC84963xC10 = new EnumC84963xC("BLUEPRINT_TEST_IOS_NO_LETTER_SPACING", 9);
+        A0B = enumC84963xC10;
+        EnumC84963xC enumC84963xC11 = new EnumC84963xC("BLUEPRINT_TEST_ROUNDED_CORNERS", 10);
+        A0C = enumC84963xC11;
+        EnumC84963xC enumC84963xC12 = new EnumC84963xC("BLUEPRINT_WEB", 11);
+        A0D = enumC84963xC12;
+        EnumC84963xC enumC84963xC13 = new EnumC84963xC("BUTTON_LARGE_44X12_TEST", 12);
+        A0E = enumC84963xC13;
+        EnumC84963xC enumC84963xC14 = new EnumC84963xC("BUTTON_LARGE_48X12_TEST", 13);
+        A0F = enumC84963xC14;
+        EnumC84963xC enumC84963xC15 = new EnumC84963xC("DARKER_COMMENTING_BACKGROUND", 14);
+        A0G = enumC84963xC15;
+        EnumC84963xC enumC84963xC16 = new EnumC84963xC("DARKER_DARK_MODE", 15);
+        A0H = enumC84963xC16;
+        EnumC84963xC enumC84963xC17 = new EnumC84963xC("DARKER_PLACEHOLDER_TEXT", 16);
+        A0I = enumC84963xC17;
+        EnumC84963xC enumC84963xC18 = new EnumC84963xC("DARKER_PRIMARY_DEEMPHASIZED_BUTTON_BACKGROUND_TEST", 17);
+        A0J = enumC84963xC18;
+        EnumC84963xC enumC84963xC19 = new EnumC84963xC("DARKEST_DARK_MODE", 18);
+        A0K = enumC84963xC19;
+        EnumC84963xC enumC84963xC20 = new EnumC84963xC("DATING", 19);
+        A0L = enumC84963xC20;
+        EnumC84963xC enumC84963xC21 = new EnumC84963xC("DATING_VIOLET", 20);
+        A0M = enumC84963xC21;
+        EnumC84963xC enumC84963xC22 = new EnumC84963xC("DEBUG_COLOR", 21);
+        A0N = enumC84963xC22;
+        EnumC84963xC enumC84963xC23 = new EnumC84963xC("DEBUG_CORNER_RADIUS", 22);
+        A0O = enumC84963xC23;
+        EnumC84963xC enumC84963xC24 = new EnumC84963xC("DEBUG_SHADOW", 23);
+        A0P = enumC84963xC24;
+        EnumC84963xC enumC84963xC25 = new EnumC84963xC("DEBUG_TYPOGRAPHY", 24);
+        A0Q = enumC84963xC25;
+        EnumC84963xC enumC84963xC26 = new EnumC84963xC("DEFAULT", 25);
+        A0R = enumC84963xC26;
+        EnumC84963xC enumC84963xC27 = new EnumC84963xC("FBLITE_TYPOGRAPHY_V2", 26);
+        A0S = enumC84963xC27;
+        EnumC84963xC enumC84963xC28 = new EnumC84963xC("FBSANS_NAVBAR", 27);
+        A0T = enumC84963xC28;
+        EnumC84963xC enumC84963xC29 = new EnumC84963xC("FEED_BASE", 28);
+        A0U = enumC84963xC29;
+        EnumC84963xC enumC84963xC30 = new EnumC84963xC("FEED_COMMENT", 29);
+        A0V = enumC84963xC30;
+        EnumC84963xC enumC84963xC31 = new EnumC84963xC("GRAY_75_WASH", 30);
+        A0W = enumC84963xC31;
+        EnumC84963xC enumC84963xC32 = new EnumC84963xC("GRAY_80_WASH", 31);
+        A0X = enumC84963xC32;
+        EnumC84963xC enumC84963xC33 = new EnumC84963xC("LIVE_COMMENT", 32);
+        A0Y = enumC84963xC33;
+        EnumC84963xC enumC84963xC34 = new EnumC84963xC("MARKETPLACE", 33);
+        A0Z = enumC84963xC34;
+        EnumC84963xC enumC84963xC35 = new EnumC84963xC("MARKETPLACE_BLUEPRINT", 34);
+        A0a = enumC84963xC35;
+        EnumC84963xC enumC84963xC36 = new EnumC84963xC("MARKETPLACE_CLASSIC", 35);
+        A0b = enumC84963xC36;
+        EnumC84963xC enumC84963xC37 = new EnumC84963xC("MARKETPLACE_EXTRA", 36);
+        A0c = enumC84963xC37;
+        EnumC84963xC enumC84963xC38 = new EnumC84963xC("MARKETPLACE_PRODUCT_TILE_SECTION_ADS_HSCROLL_BLUEPRINT", 37);
+        A0d = enumC84963xC38;
+        EnumC84963xC enumC84963xC39 = new EnumC84963xC("MARKETPLACE_PRODUCT_TILE_SECTION_BLUEPRINT", 38);
+        A0e = enumC84963xC39;
+        EnumC84963xC enumC84963xC40 = new EnumC84963xC("MARKETPLACE_PRODUCT_TILE_SECTION_BLUEPRINT_FULL_BLEED_MEDIA", 39);
+        A0f = enumC84963xC40;
+        EnumC84963xC enumC84963xC41 = new EnumC84963xC("MARKETPLACE_PRODUCT_TILE_SECTION_BLUEPRINT_FULL_BLEED_MEDIA_NO_TEXT_BLUEPRINT_GUTTER", 40);
+        A0g = enumC84963xC41;
+        EnumC84963xC enumC84963xC42 = new EnumC84963xC("MARKETPLACE_PRODUCT_TILE_SECTION_BLUEPRINT_NO_CORNER_RADIUS", 41);
+        A0h = enumC84963xC42;
+        EnumC84963xC enumC84963xC43 = new EnumC84963xC("MARKETPLACE_PRODUCT_TILE_SECTION_BLUEPRINT_SMALL_CORNER_RADIUS", 42);
+        A0i = enumC84963xC43;
+        EnumC84963xC enumC84963xC44 = new EnumC84963xC("MARKETPLACE_PRODUCT_TILE_SECTION_BLUEPRINT_SMALL_SPACING", 43);
+        A0j = enumC84963xC44;
+        EnumC84963xC enumC84963xC45 = new EnumC84963xC("MARKETPLACE_PRODUCT_TILE_SECTION_CLASSIC", 44);
+        A0k = enumC84963xC45;
+        EnumC84963xC enumC84963xC46 = new EnumC84963xC("MESSENGER_DESIGN_SYSTEM", 45);
+        A0l = enumC84963xC46;
+        EnumC84963xC enumC84963xC47 = new EnumC84963xC("ONE_DOT_O_GRAY_PALETTE", 46);
+        A0m = enumC84963xC47;
+        EnumC84963xC enumC84963xC48 = new EnumC84963xC("ONE_DOT_O_SUPPORTING_PALETTE", 47);
+        A0n = enumC84963xC48;
+        EnumC84963xC enumC84963xC49 = new EnumC84963xC("ON_MEDIA_GRAY_20_ALPHA_67_TEST", 48);
+        A0o = enumC84963xC49;
+        EnumC84963xC enumC84963xC50 = new EnumC84963xC("RLR_AGIOS_COMPANION", 49);
+        A0p = enumC84963xC50;
+        EnumC84963xC enumC84963xC51 = new EnumC84963xC("RLR_SOLARIS", 50);
+        A0q = enumC84963xC51;
+        EnumC84963xC enumC84963xC52 = new EnumC84963xC("TALL_WRITING_SYSTEM", 51);
+        A0r = enumC84963xC52;
+        EnumC84963xC enumC84963xC53 = new EnumC84963xC("TALL_WRITING_SYSTEM_WITH_HEADLINES", 52);
+        A0s = enumC84963xC53;
+        EnumC84963xC enumC84963xC54 = new EnumC84963xC("TEST", 53);
+        A0t = enumC84963xC54;
+        EnumC84963xC enumC84963xC55 = new EnumC84963xC("TEST_2", 54);
+        A0u = enumC84963xC55;
+        EnumC84963xC enumC84963xC56 = new EnumC84963xC("V1_DARK_MODE_WASH", 55);
+        A0v = enumC84963xC56;
+        EnumC84963xC enumC84963xC57 = new EnumC84963xC("V2_DARK_MODE_TEXT", 56);
+        A0w = enumC84963xC57;
+        EnumC84963xC enumC84963xC58 = new EnumC84963xC("V2_DARK_MODE_WASH", 57);
+        A0x = enumC84963xC58;
+        EnumC84963xC enumC84963xC59 = new EnumC84963xC("V3_DARK_MODE_TEXT", 58);
+        A0y = enumC84963xC59;
+        EnumC84963xC enumC84963xC60 = new EnumC84963xC("VR", 59);
+        A0z = enumC84963xC60;
+        EnumC84963xC enumC84963xC61 = new EnumC84963xC("WEB_DEPRECATED_VALUES", 60);
+        A10 = enumC84963xC61;
+        EnumC84963xC enumC84963xC62 = new EnumC84963xC("WORKDS", 61);
+        EnumC84963xC[] enumC84963xCArr = new EnumC84963xC[62];
+        System.arraycopy(new EnumC84963xC[]{enumC84963xC, enumC84963xC2, enumC84963xC3, enumC84963xC4, enumC84963xC5, enumC84963xC6, enumC84963xC7, enumC84963xC8, enumC84963xC9, enumC84963xC10, enumC84963xC11, enumC84963xC12, enumC84963xC13, enumC84963xC14, enumC84963xC15, enumC84963xC16, enumC84963xC17, enumC84963xC18, enumC84963xC19, enumC84963xC20, enumC84963xC21, enumC84963xC22, enumC84963xC23, enumC84963xC24, enumC84963xC25, enumC84963xC26, enumC84963xC27}, 0, enumC84963xCArr, 0, 27);
+        System.arraycopy(new EnumC84963xC[]{enumC84963xC28, enumC84963xC29, enumC84963xC30, enumC84963xC31, enumC84963xC32, enumC84963xC33, enumC84963xC34, enumC84963xC35, enumC84963xC36, enumC84963xC37, enumC84963xC38, enumC84963xC39, enumC84963xC40, enumC84963xC41, enumC84963xC42, enumC84963xC43, enumC84963xC44, enumC84963xC45, enumC84963xC46, enumC84963xC47, enumC84963xC48, enumC84963xC49, enumC84963xC50, enumC84963xC51, enumC84963xC52, enumC84963xC53, enumC84963xC54}, 0, enumC84963xCArr, 27, 27);
+        System.arraycopy(new EnumC84963xC[]{enumC84963xC55, enumC84963xC56, enumC84963xC57, enumC84963xC58, enumC84963xC59, enumC84963xC60, enumC84963xC61, enumC84963xC62}, 0, enumC84963xCArr, 54, 8);
+        A01 = enumC84963xCArr;
+        A00 = AbstractC269016z.A00(enumC84963xCArr);
+    }
+
+    public EnumC84963xC(String str, int i) {
+    }
+
+    public static EnumC84963xC valueOf(String str) {
+        return (EnumC84963xC) Enum.valueOf(EnumC84963xC.class, str);
+    }
+
+    public static EnumC84963xC[] values() {
+        return (EnumC84963xC[]) A01.clone();
+    }
+}

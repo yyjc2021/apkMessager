@@ -1,0 +1,16 @@
+package p000X;
+
+import com.google.android.gms.common.Feature;
+
+/* renamed from: X.Ml2, reason: case insensitive filesystem */
+/* loaded from: classes9.dex */
+public abstract class AbstractC47598Ml2 {
+    public static final Feature A00;
+    public static final Feature[] A01;
+
+    static {
+        Feature featureA0X = AbstractC44810L6p.A0X("moduleinstall", 7L);
+        A00 = featureA0X;
+        A01 = new Feature[]{featureA0X};
+    }
+}

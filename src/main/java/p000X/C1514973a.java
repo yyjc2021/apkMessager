@@ -1,0 +1,24 @@
+package p000X;
+
+import com.facebook.messaging.dataclasses.threadmetadata.ThreadMetadata;
+import com.facebook.xapp.messaging.capability.vector.Capabilities;
+
+/* renamed from: X.73a, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes4.dex */
+public final class C1514973a implements InterfaceC164047lU {
+    public static final C1514973a A00 = new C1514973a();
+    public static final AnonymousClass289 A01 = C1515073b.A01;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // p000X.InterfaceC164047lU
+    public /* bridge */ /* synthetic */ InterfaceC876546f A4l(ThreadMetadata threadMetadata, InterfaceC165077nI interfaceC165077nI, InterfaceC162797jO interfaceC162797jO, Capabilities capabilities, C5W0 c5w0) {
+        C24750yX.A0G(interfaceC162797jO, 0);
+        AnonymousClass289 anonymousClass289 = C1515073b.A01;
+        return new C1515073b(((ECS) interfaceC162797jO).mResultSet.getNullableLong(0, 5));
+    }
+
+    @Override // p000X.InterfaceC164047lU
+    public AnonymousClass289 Auy() {
+        return A01;
+    }
+}

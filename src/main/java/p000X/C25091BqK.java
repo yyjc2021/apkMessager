@@ -1,0 +1,118 @@
+package p000X;
+
+import android.content.res.Resources;
+import com.facebook.auth.usersession.FbUserSession;
+import com.facebook.messaging.rtc.links.p066ui.dialog.RoomDialogFragment;
+import com.facebook.mig.scheme.interfaces.MigColorScheme;
+import java.util.BitSet;
+
+/* renamed from: X.BqK, reason: case insensitive filesystem */
+/* loaded from: classes6.dex */
+public final class C25091BqK extends C1H4 {
+    public static final float A09 = AbstractC22353AkE.A02();
+    public int A00;
+    public int A01;
+    public int A02;
+    public int A03;
+    public int A04;
+    public FbUserSession A05;
+    public EnumC32453FKv A06;
+    public RoomDialogFragment A07;
+    public MigColorScheme A08;
+
+    @Override // p000X.C1H4
+    public C1GB render(C479229a c479229a) throws Resources.NotFoundException {
+        C24750yX.A0G(c479229a, 0);
+        Resources resources = AbstractC480329m.A00(c479229a).getResources();
+        C28u c28u = C28u.STRETCH;
+        C29Y c29y = C29X.A02;
+        Integer num = C0RG.A01;
+        C29X c29xA0d = AbstractC165607oQ.A0d(null, AbstractC165607oQ.A0q(num, 1.0f, 1));
+        C41681s6 c41681s6 = c479229a.A06;
+        C2H4 c2h4A0V = AbstractC165627oS.A0V(c41681s6);
+        C41681s6 c41681s62 = c2h4A0V.A00;
+        C6G4 c6g4A0O = AbstractC22355AkG.A0O(c41681s62, true);
+        MigColorScheme migColorScheme = this.A08;
+        AbstractC22355AkG.A1Q(c6g4A0O, migColorScheme);
+        C28u c28u2 = C28u.CENTER;
+        C29X c29xA00 = C61672qw.A00(null, num, 1.0f, 1);
+        Integer num2 = C0RG.A00;
+        C29X c29xA002 = C61672qw.A00(c29xA00, num2, 100.0f, 0);
+        float f = A09;
+        C29X c29xA0P = AbstractC22362AkN.A0P(c29xA002, f, 0);
+        C2H4 c2h4A0V2 = AbstractC165627oS.A0V(c41681s62);
+        FbUserSession fbUserSession = this.A05;
+        C41681s6 c41681s63 = c2h4A0V2.A00;
+        C79063lu c79063luA0f = AbstractC22354AkF.A0f(fbUserSession, c41681s63);
+        c79063luA0f.A2Y(migColorScheme);
+        c79063luA0f.A2S(EnumC34141dR.A14);
+        c79063luA0f.A2L("");
+        c79063luA0f.A2Q();
+        c79063luA0f.A0H();
+        AbstractC22356AkH.A1L(c79063luA0f, new C22538AnI(15, c2h4A0V2, this));
+        c79063luA0f.A1B(1);
+        AbstractC22353AkE.A1L(c2h4A0V2, c79063luA0f);
+        int i = this.A01;
+        int i2 = this.A02;
+        BYE byeA05 = C25450Bwo.A05(c41681s63);
+        byeA05.A01.A04 = fbUserSession;
+        byeA05.A02.set(0);
+        byeA05.A11(f);
+        byeA05.A0a(100.0f);
+        C25450Bwo c25450Bwo = byeA05.A01;
+        c25450Bwo.A03 = i;
+        BitSet bitSet = byeA05.A02;
+        bitSet.set(1);
+        c25450Bwo.A02 = i2;
+        c25450Bwo.A01 = i2;
+        AbstractC88894Cm.A00(bitSet, byeA05.A03);
+        byeA05.A0D();
+        C25450Bwo c25450Bwo2 = byeA05.A01;
+        C24750yX.A0C(c25450Bwo2);
+        c2h4A0V2.A00(c25450Bwo2);
+        CharSequence text = resources.getText(this.A04);
+        C24750yX.A0C(text);
+        C2HE c2heA0n = AbstractC165607oQ.A0n(c41681s63, migColorScheme, 0);
+        c2heA0n.A2v(false);
+        AbstractC22358AkJ.A1S(c2heA0n, text);
+        c2heA0n.A2Q();
+        c2heA0n.A0x(f);
+        AbstractC93744aC.A1H(c2h4A0V2, c2heA0n);
+        CharSequence text2 = resources.getText(this.A03);
+        C24750yX.A0C(text2);
+        C29X c29xA0N = AbstractC165637oT.A0N(null, AbstractC165607oQ.A0q(num, 1.0f, 1), num2, c28u2, 1);
+        long jA07 = AbstractC22359AkK.A07();
+        long jDoubleToRawLongBits = Double.doubleToRawLongBits(50.0d);
+        Integer num3 = C0RG.A0G;
+        C29X c29xA003 = C61682qx.A00(c29xA0N, num3, 0, jA07);
+        Integer num4 = C0RG.A0D;
+        C29X c29xA004 = C61682qx.A00(c29xA003, num4, 0, jDoubleToRawLongBits);
+        C2H4 c2h4A0V3 = AbstractC165627oS.A0V(c41681s63);
+        C2HE c2heA0n2 = AbstractC165607oQ.A0n(c2h4A0V3.A00, migColorScheme, 0);
+        c2heA0n2.A2v(false);
+        AbstractC22358AkJ.A1P(c2heA0n2, text2);
+        c2heA0n2.A2Q();
+        AbstractC93744aC.A1H(c2h4A0V3, c2heA0n2);
+        c2h4A0V2.A00(C2H5.A0i(c41681s63, c2h4A0V3, c29xA004, c28u2));
+        EnumC32453FKv enumC32453FKv = this.A06;
+        String strA08 = AbstractC480029j.A08(c2h4A0V2, this.A00);
+        EnumC45451zD enumC45451zD = EnumC45451zD.A07;
+        C29X c29xA005 = C61682qx.A00(C61682qx.A00(null, num3, 0, C18O.A05(enumC45451zD)), num4, 0, C18O.A05(enumC45451zD));
+        C2H4 c2h4A0V4 = AbstractC165627oS.A0V(c41681s63);
+        EnumC49622Gn enumC49622Gn = EnumC49622Gn.SPACE_EVENLY;
+        C29X c29xA006 = C61672qw.A00(AbstractC165637oT.A0J(C61672qw.A00(null, num, 1.0f, 1), 48.0d, 0), num2, 100.0f, 0);
+        C41681s6 c41681s64 = c2h4A0V4.A00;
+        C2H4 c2h4A0V5 = AbstractC165627oS.A0V(c41681s64);
+        C22824AsI c22824AsIA06 = C22824AsI.A06(c2h4A0V5.A00, migColorScheme);
+        c22824AsIA06.A2T(strA08);
+        AbstractC165617oR.A1L(c22824AsIA06, new C22667ApT(23, c2h4A0V5, this, enumC32453FKv));
+        c2h4A0V5.A00(c22824AsIA06.A2N());
+        AbstractC165627oS.A1H(C2H5.A0n(c41681s64, c2h4A0V5, c29xA006, enumC49622Gn), c41681s63, c2h4A0V4, c2h4A0V2, c29xA005);
+        c6g4A0O.A2d(C2H5.A0J(c41681s62, c2h4A0V2, c29xA0P, c28u2, c28u));
+        c6g4A0O.A2c(migColorScheme.Abf());
+        c6g4A0O.A2b(0);
+        AbstractC165617oR.A1J(c6g4A0O, EnumC45451zD.A05, AnonymousClass277.ALL);
+        c6g4A0O.A2S(26.0f);
+        return AbstractC22354AkF.A0c(c6g4A0O.A2N(), c41681s6, c2h4A0V, c29xA0d, c28u);
+    }
+}

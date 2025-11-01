@@ -1,0 +1,10 @@
+package p000X;
+
+import java.util.List;
+
+/* renamed from: X.2Mh, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes2.dex */
+public final class C50862Mh {
+    public static final List A00 = AbstractC16250gj.A1H(new C61662qv(0, 1, "_cached_participant_thread_info", "thread_key"), new C61662qv(0, 1, "admin_message_ctas", "thread_key"), new C61662qv(3, 1, "attachment_ctas", "thread_key"), new C61662qv(0, 1, "attachment_items", "thread_key"), new C61662qv(0, 1, "attachments", "thread_key"), new C61662qv(0, 1, "magic_words", "thread_key"), new C61662qv(0, 1, "messages", "thread_key"), new C61662qv(0, 1, "messages_ranges_v2__generated", "thread_key"), new C61662qv(1, 1, "mi_act_mapping_table", "thread_key"), new C61662qv(0, 1, "participants", "thread_key"), new C61662qv(0, 1, "reactions", "thread_key"), new C61662qv(0, 1, "reactions_v2", "thread_key"), new C61662qv(1, 1, "thread_content_subscriptions", "thread_key"), new C61662qv(0, 1, "thread_nullstate", "thread_key"), new C61662qv(1, 1, "thread_nullstate_ctas", "thread_key"), new C61662qv(0, 1, "thread_ui_state", "thread_key"), new C61662qv(0, 1, "threads", "thread_key"), new C61662qv(0, 1, "typing_indicator", "thread_key"));
+    public static final List A01 = AbstractC16250gj.A1H(new C61662qv(2, 1, "advanced_crypto_transport_messages", "thread_pk"), new C61662qv(1, 1, "advanced_crypto_transport_threads", "thread_pk"), new C61662qv(1, 1, "client_messages", "thread_pk"), new C61662qv(1, 1, "client_messages_extensions", "thread_pk"), new C61662qv(1, 1, "client_messages_ranges", "thread_pk"), new C61662qv(1, 1, "client_participants", "thread_pk"), new C61662qv(0, 1, "client_pinned_messages_v2", "thread_pk"), new C61662qv(0, 1, "client_reactions_v2", "thread_pk"), new C61662qv(0, 1, "client_threads", "thread_pk"), new C61662qv(0, 1, "client_threads_null_state", "thread_pk"), new C61662qv(0, 1, "client_typing_indicator", "thread_pk"), new C61662qv(0, 1, "cutover_migrations", "thread_pk"), new C61662qv(0, 1, "mi_act_mapping_table", "thread_pk"));
+}

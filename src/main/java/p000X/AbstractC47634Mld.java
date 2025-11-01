@@ -1,0 +1,102 @@
+package p000X;
+
+import java.util.List;
+
+/* renamed from: X.Mld, reason: case insensitive filesystem */
+/* loaded from: classes9.dex */
+public abstract class AbstractC47634Mld {
+    public static final List A00;
+    public static final List A01;
+    public static final List A02;
+    public static final List A03;
+    public static final C56n A04;
+    public static final C56n A05;
+    public static final C56n A06;
+    public static final C1082956o A07;
+    public static final C1082956o A08;
+    public static final C1082956o A09;
+    public static final C1082956o A0A;
+    public static final C1082956o A0B;
+    public static final C1082956o A0C;
+    public static final C1082956o A0D;
+    public static final C1082956o A0E;
+    public static final C1082956o A0F;
+    public static final C1082956o A0G;
+    public static final C1082956o A0H;
+    public static final C1082956o A0I;
+    public static final C1082956o A0J;
+    public static final C1082956o A0K;
+    public static final C1082956o A0L;
+    public static final C1082956o A0M;
+    public static final C1082956o A0N;
+    public static final C1082956o A0O;
+    public static final C1082956o A0P;
+    public static final C1082956o A0Q;
+    public static final C1082956o A0R;
+
+    static {
+        C56n c56n = new C56n("user_values", "name='active_session_info'", new String[]{"name", "value"});
+        A04 = c56n;
+        C56n c56n2 = new C56n("user_values", "name='saved_session_info'", new String[]{"name", "value"});
+        A06 = c56n2;
+        C56n c56n3 = new C56n("user_values", "name='all_session_info'", new String[]{"name", "value"});
+        A05 = c56n3;
+        C56Y c56y = C56Y.A02;
+        C061204t c061204t = AbstractC061304u.A0j;
+        C1082956o c1082956o = new C1082956o(c061204t, "content://com.facebook.katana.liteprovider.FirstPartyUserValuesLiteProvider/user_values", "com.facebook.katana", c56n, c56y);
+        A0E = c1082956o;
+        C56Y c56y2 = C56Y.A03;
+        C1082956o c1082956o2 = new C1082956o(c061204t, "content://com.facebook.wakizashi.liteprovider.FirstPartyUserValuesLiteProvider/user_values", "com.facebook.wakizashi", c56n, c56y2);
+        A0B = c1082956o2;
+        C1082956o c1082956o3 = new C1082956o(c061204t, "content://com.facebook.katana.liteprovider.FirstPartyUserValuesLiteProvider/user_values", "com.facebook.katana", c56n2, c56y);
+        A0G = c1082956o3;
+        C1082956o c1082956o4 = new C1082956o(c061204t, "content://com.facebook.wakizashi.liteprovider.FirstPartyUserValuesLiteProvider/user_values", "com.facebook.wakizashi", c56n2, c56y2);
+        A0D = c1082956o4;
+        C1082956o c1082956o5 = new C1082956o(c061204t, "content://com.facebook.katana.liteprovider.FirstPartyUserValuesLiteProvider/user_values", "com.facebook.katana", c56n3, c56y);
+        A0F = c1082956o5;
+        C1082956o c1082956o6 = new C1082956o(c061204t, "content://com.facebook.wakizashi.liteprovider.FirstPartyUserValuesLiteProvider/user_values", "com.facebook.wakizashi", c56n3, c56y2);
+        A0C = c1082956o6;
+        C56Y c56y3 = C56Y.A0A;
+        C1082956o c1082956o7 = new C1082956o(c061204t, "content://com.facebook.orca.liteprovider.FamilyAppsUserValuesLiteProvider/user_values", "com.facebook.orca", c56n, c56y3);
+        A0M = c1082956o7;
+        C56Y c56y4 = C56Y.A0B;
+        C1082956o c1082956o8 = new C1082956o(c061204t, "content://com.facebook.orca.liteprovider.FamilyAppsUserValuesLiteProvider/user_values", "com.facebook.orca", c56n, c56y4);
+        A0N = c1082956o8;
+        C1082956o c1082956o9 = new C1082956o(c061204t, "content://com.facebook.orca.liteprovider.FamilyAppsUserValuesLiteProvider/user_values", "com.facebook.orca", c56n2, c56y3);
+        A0Q = c1082956o9;
+        C1082956o c1082956o10 = new C1082956o(c061204t, "content://com.facebook.orca.liteprovider.FamilyAppsUserValuesLiteProvider/user_values", "com.facebook.orca", c56n2, c56y4);
+        A0R = c1082956o10;
+        C1082956o c1082956o11 = new C1082956o(c061204t, "content://com.facebook.orca.liteprovider.FamilyAppsUserValuesLiteProvider/user_values", "com.facebook.orca", c56n3, c56y3);
+        A0O = c1082956o11;
+        C1082956o c1082956o12 = new C1082956o(c061204t, "content://com.facebook.orca.liteprovider.FamilyAppsUserValuesLiteProvider/user_values", "com.facebook.orca", c56n3, c56y4);
+        A0P = c1082956o12;
+        C56n c56n4 = new C56n(null, null, new String[0]);
+        C56Y c56y5 = C56Y.A09;
+        C061204t c061204t2 = AbstractC061304u.A13;
+        C1082956o c1082956o13 = new C1082956o(c061204t2, "content://com.instagram.liteprovider.FirstPartyUserValuesLiteProviderV2", "com.instagram.android", c56n4, c56y5);
+        A0I = c1082956o13;
+        C1082956o c1082956o14 = new C1082956o(c061204t2, "content://com.instagram.liteprovider.FirstPartyUserValuesLiteProviderV2", "com.instagram.android", new C56n(null, "name='saved_session_info'", new String[0]), c56y5);
+        A0L = c1082956o14;
+        C1082956o c1082956o15 = new C1082956o(c061204t2, "content://com.instagram.liteprovider.FirstPartyUserValuesLiteProviderV2", "com.instagram.android", new C56n(null, "name='all_session_info'", new String[0]), c56y5);
+        A0J = c1082956o15;
+        C1082956o c1082956o16 = new C1082956o(c061204t2, "content://com.instagram.liteprovider.FirstPartyUserValuesLiteProviderV2", "com.instagram.android", new C56n(null, "name='mas_session_info'", new String[0]), c56y5);
+        A0K = c1082956o16;
+        C56n c56n5 = new C56n(null, null, new String[0]);
+        C56Y c56y6 = C56Y.A0H;
+        C061204t c061204t3 = AbstractC061304u.A14;
+        C1082956o c1082956o17 = new C1082956o(c061204t3, "content://com.instagram.barcelona.liteprovider.BarcelonaLiteContentProvider", "com.instagram.barcelona", c56n5, c56y6);
+        A07 = c1082956o17;
+        C1082956o c1082956o18 = new C1082956o(c061204t3, "content://com.instagram.barcelona.liteprovider.BarcelonaLiteContentProvider", "com.instagram.barcelona", new C56n(null, "name='saved_session_info'", new String[0]), c56y6);
+        A0A = c1082956o18;
+        C1082956o c1082956o19 = new C1082956o(c061204t3, "content://com.instagram.barcelona.liteprovider.BarcelonaLiteContentProvider", "com.instagram.barcelona", new C56n(null, "name='all_session_info'", new String[0]), c56y6);
+        A08 = c1082956o19;
+        C1082956o c1082956o20 = new C1082956o(c061204t3, "content://com.instagram.barcelona.liteprovider.BarcelonaLiteContentProvider", "com.instagram.barcelona", new C56n(null, "name='mas_session_info'", new String[0]), c56y6);
+        A09 = c1082956o20;
+        C1082956o c1082956o21 = new C1082956o(c061204t, "content://com.facebook.lite.provider.LiteUserValuesProvider/user_values", "com.facebook.lite", c56n, C56Y.A05);
+        A0H = c1082956o21;
+        A00 = AbstractC16250gj.A1H(c1082956o, c1082956o2, c1082956o7, c1082956o8, c1082956o13, c1082956o21, c1082956o17);
+        A03 = AbstractC16250gj.A1H(c1082956o3, c1082956o4, c1082956o9, c1082956o10, c1082956o14, c1082956o18);
+        A01 = AbstractC16250gj.A1H(c1082956o5, c1082956o6, c1082956o11, c1082956o12, c1082956o15, c1082956o19);
+        A02 = AbstractC16250gj.A1H(c1082956o16, c1082956o20);
+    }
+}

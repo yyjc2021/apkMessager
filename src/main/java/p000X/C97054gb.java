@@ -1,0 +1,13 @@
+package p000X;
+
+/* renamed from: X.4gb, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes4.dex */
+public final class C97054gb {
+    public final String A00;
+    public final String A01;
+
+    public C97054gb(String str, String str2) {
+        this.A00 = str;
+        this.A01 = str2;
+    }
+}

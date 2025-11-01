@@ -1,0 +1,140 @@
+package com.facebook.contacts.graphql;
+
+import com.fasterxml.jackson.databind.JsonSerializer;
+import p000X.AbstractC39481nm;
+import p000X.AbstractC90784Lo;
+import p000X.C4MK;
+import p000X.C90714Ld;
+
+/* loaded from: classes11.dex */
+public class FlatbufferContactSerializer extends JsonSerializer {
+    static {
+        C90714Ld.A02(new FlatbufferContactSerializer(), FlatbufferContact.class);
+    }
+
+    @Override // com.fasterxml.jackson.databind.JsonSerializer
+    public /* bridge */ /* synthetic */ void A0D(C4MK c4mk, AbstractC90784Lo abstractC90784Lo, Object obj) {
+        FlatbufferContact flatbufferContact = (FlatbufferContact) obj;
+        if (flatbufferContact == null) {
+            c4mk.A0k();
+        }
+        c4mk.A0m();
+        AbstractC39481nm.A0E(c4mk, "contactId", flatbufferContact.mContactId);
+        AbstractC39481nm.A0E(c4mk, "profileFbid", flatbufferContact.mProfileFbid);
+        AbstractC39481nm.A0E(c4mk, "graphApiWriteId", flatbufferContact.mGraphApiWriteId);
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mName, "name");
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mPhoneticName, "phoneticName");
+        AbstractC39481nm.A0E(c4mk, "smallPictureUrl", flatbufferContact.mSmallPictureUrl);
+        AbstractC39481nm.A0E(c4mk, "bigPictureUrl", flatbufferContact.mBigPictureUrl);
+        AbstractC39481nm.A0E(c4mk, "hugePictureUrl", flatbufferContact.mHugePictureUrl);
+        int i = flatbufferContact.mSmallPictureSize;
+        c4mk.A16("smallPictureSize");
+        c4mk.A0q(i);
+        int i2 = flatbufferContact.mBigPictureSize;
+        c4mk.A16("bigPictureSize");
+        c4mk.A0q(i2);
+        int i3 = flatbufferContact.mHugePictureSize;
+        c4mk.A16("hugePictureSize");
+        c4mk.A0q(i3);
+        float f = flatbufferContact.mCommunicationRank;
+        c4mk.A16("communicationRank");
+        c4mk.A0p(f);
+        float f2 = flatbufferContact.mWithTaggingRank;
+        c4mk.A16("withTaggingRank");
+        c4mk.A0p(f2);
+        AbstractC39481nm.A07(c4mk, abstractC90784Lo, "phones", flatbufferContact.mPhones);
+        AbstractC39481nm.A07(c4mk, abstractC90784Lo, "nameSearchTokens", flatbufferContact.mNameSearchTokens);
+        boolean z = flatbufferContact.mIsMessageBlockedByViewer;
+        c4mk.A16("isMessageBlockedByViewer");
+        c4mk.A1D(z);
+        boolean z2 = flatbufferContact.mCanMessage;
+        c4mk.A16("canMessage");
+        c4mk.A1D(z2);
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mIsMobilePushable, "isMobilePushable");
+        boolean z3 = flatbufferContact.mIsMessengerUser;
+        c4mk.A16("isMessengerUser");
+        c4mk.A1D(z3);
+        long j = flatbufferContact.mMessengerInstallTimeInMS;
+        c4mk.A16("messengerInstallTime");
+        c4mk.A0u(j);
+        boolean z4 = flatbufferContact.mIsMemorialized;
+        c4mk.A16("isMemorialized");
+        c4mk.A1D(z4);
+        boolean z5 = flatbufferContact.mIsBroadcastRecipientHoldout;
+        c4mk.A16("isBroadcastRecipientHoldout");
+        c4mk.A1D(z5);
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mContactRelationshipStatus, "contactRelationshipStatus");
+        long j2 = flatbufferContact.mAddedTimeInMS;
+        c4mk.A16("addedTime");
+        c4mk.A0u(j2);
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mFriendshipStatus, "friendshipStatus");
+        int i4 = flatbufferContact.mMutualFriendsCount;
+        c4mk.A16("mutualFriendsCount");
+        c4mk.A0q(i4);
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mContactProfileType, "contactType");
+        int i5 = flatbufferContact.mBirthdayDay;
+        c4mk.A16("birthdayDay");
+        c4mk.A0q(i5);
+        int i6 = flatbufferContact.mBirthdayMonth;
+        c4mk.A16("birthdayMonth");
+        c4mk.A0q(i6);
+        AbstractC39481nm.A0E(c4mk, "cityName", flatbufferContact.mCityName);
+        boolean z6 = flatbufferContact.mIsPartial;
+        c4mk.A16("isPartial");
+        c4mk.A1D(z6);
+        long j3 = flatbufferContact.mLastFetchTime;
+        c4mk.A16("lastFetchTime");
+        c4mk.A0u(j3);
+        long j4 = flatbufferContact.mMontageThreadFBID;
+        c4mk.A16("montageThreadFBID");
+        c4mk.A0u(j4);
+        float f3 = flatbufferContact.mPhatRank;
+        c4mk.A16("phatRank");
+        c4mk.A0p(f3);
+        AbstractC39481nm.A0E(c4mk, "username", flatbufferContact.mUsername);
+        float f4 = flatbufferContact.mMessengerInvitePriority;
+        c4mk.A16("messengerInvitePriority");
+        c4mk.A0p(f4);
+        boolean z7 = flatbufferContact.mCanViewerSendMoney;
+        c4mk.A16("canViewerSendMoney");
+        c4mk.A1D(z7);
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mViewerIGFollowStatus, "viewerIGFollowStatus");
+        boolean z8 = flatbufferContact.mIsIgCreatorAccount;
+        c4mk.A16("isIgCreatorAccount");
+        c4mk.A1D(z8);
+        boolean z9 = flatbufferContact.mIsIgBusinessAccount;
+        c4mk.A16("isIgBusinessAccount");
+        c4mk.A1D(z9);
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mUnifiedStoriesConnectionType, "unifiedStoriesConnectionType");
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mAddSource, "contactCreationSource");
+        boolean z10 = flatbufferContact.mIsAlohaProxyConfirmed;
+        c4mk.A16("isAlohaProxyConfirmed");
+        c4mk.A1D(z10);
+        AbstractC39481nm.A07(c4mk, abstractC90784Lo, "alohaProxyUserOwners", flatbufferContact.mAlohaProxyUserOwners);
+        AbstractC39481nm.A07(c4mk, abstractC90784Lo, "alohaProxyUsersOwned", flatbufferContact.mAlohaProxyUsersOwned);
+        boolean z11 = flatbufferContact.mIsMessageIgnoredByViewer;
+        c4mk.A16("isMessageIgnoredByViewer");
+        c4mk.A1D(z11);
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mAccountClaimStatus, "accountClaimStatus");
+        AbstractC39481nm.A0E(c4mk, "favoriteColor", flatbufferContact.mFavoriteColor);
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mWorkUserInfo, "workUserInfo");
+        boolean z12 = flatbufferContact.mIsViewerManagingParent;
+        c4mk.A16("isViewerManagingParent");
+        c4mk.A1D(z12);
+        boolean z13 = flatbufferContact.mIsManagingParentApprovedUser;
+        c4mk.A16("isManagingParentApprovedUser");
+        c4mk.A1D(z13);
+        boolean z14 = flatbufferContact.mIsFavoriteMessengerContact;
+        c4mk.A16("isFavoriteMessengerContact");
+        c4mk.A1D(z14);
+        boolean z15 = flatbufferContact.mIsInteropEligible;
+        c4mk.A16("isInteropEligible");
+        c4mk.A1D(z15);
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mReachabilityStatusType, "reachability_status_type");
+        AbstractC39481nm.A06(c4mk, abstractC90784Lo, flatbufferContact.mRestrictionType, "restriction_type");
+        float f5 = flatbufferContact.mMentionsMessengerSharingScore;
+        c4mk.A16("mentionsMessengerSharingScore");
+        c4mk.A0p(f5);
+        c4mk.A0j();
+    }
+}

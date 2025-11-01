@@ -1,0 +1,117 @@
+package p000X;
+
+import android.text.Layout;
+import com.facebook.auth.usersession.FbUserSession;
+import com.facebook.mig.scheme.interfaces.MigColorScheme;
+import com.facebook.user.model.UserKey;
+import java.util.List;
+
+/* renamed from: X.9MI */
+/* loaded from: classes5.dex */
+public final class C9MI extends C1H4 {
+    public FbUserSession A00;
+    public ADO A01;
+    public MigColorScheme A02;
+    public UserKey A03;
+    public CharSequence A04;
+    public CharSequence A05;
+    public CharSequence A06;
+    public CharSequence A07;
+    public CharSequence A08;
+
+    @Override // p000X.C1H4
+    public C1GB render(C479229a c479229a) {
+        C24750yX.A0G(c479229a, 0);
+        List listA07 = C24750yX.A07(this.A03);
+        C28u c28u = C28u.STRETCH;
+        C29Y c29y = C29X.A02;
+        MigColorScheme migColorScheme = this.A02;
+        int iAeB = migColorScheme.AeB();
+        Integer num = C0RG.A00;
+        C29X c29xA0d = AbstractC165607oQ.A0d(null, AbstractC165607oQ.A0t(num, AbstractC165607oQ.A0f(iAeB), 2));
+        C41681s6 c41681s6 = c479229a.A06;
+        C2H4 c2h4A0V = AbstractC165627oS.A0V(c41681s6);
+        C29X c29xA0P = AbstractC165637oT.A0P(null, num, 0);
+        EnumC45451zD enumC45451zD = EnumC45451zD.A06;
+        long jA05 = C18O.A05(enumC45451zD);
+        Integer num2 = C0RG.A1O;
+        C29X c29xA00 = C61682qx.A00(c29xA0P, num2, 0, jA05);
+        C41681s6 c41681s62 = c2h4A0V.A00;
+        C2H4 c2h4A0V2 = AbstractC165627oS.A0V(c41681s62);
+        FbUserSession fbUserSession = this.A00;
+        C41681s6 c41681s63 = c2h4A0V2.A00;
+        C56842ge c56842geA0m = AbstractC165607oQ.A0m(fbUserSession, c41681s63);
+        c56842geA0m.A2U(migColorScheme);
+        AbstractC186978qw.A03(c56842geA0m, listA07);
+        c56842geA0m.A2S(1);
+        c56842geA0m.A2R(56.0f);
+        c56842geA0m.A2P(3.0f);
+        EnumC45451zD enumC45451zD2 = EnumC45451zD.A03;
+        AbstractC165617oR.A1D(c56842geA0m, enumC45451zD2);
+        EnumC45451zD enumC45451zD3 = EnumC45451zD.A04;
+        AbstractC165617oR.A1B(c56842geA0m, enumC45451zD3);
+        c56842geA0m.A0G();
+        c56842geA0m.A2A("remove_user_interstitial_facepile");
+        c2h4A0V2.A00(c56842geA0m.A2N());
+        CharSequence charSequence = this.A07;
+        C2HE c2heA0o = AbstractC165607oQ.A0o(c41681s63, false);
+        c2heA0o.A2q(charSequence);
+        c2heA0o.A2X();
+        c2heA0o.A2U();
+        c2heA0o.A2Q();
+        AbstractC93744aC.A1D(c2heA0o, enumC45451zD);
+        AbstractC165617oR.A1B(c2heA0o, enumC45451zD3);
+        c2heA0o.A2p(migColorScheme);
+        c2heA0o.A2A("remove_user_interstitial_primary_text");
+        AbstractC93744aC.A1H(c2h4A0V2, c2heA0o);
+        CharSequence charSequence2 = this.A08;
+        C2HE c2heA0o2 = AbstractC165607oQ.A0o(c41681s63, false);
+        c2heA0o2.A2q(charSequence2);
+        c2heA0o2.A2Z();
+        c2heA0o2.A2V();
+        c2heA0o2.A2Q();
+        AbstractC93744aC.A1D(c2heA0o2, enumC45451zD);
+        c2heA0o2.A2p(migColorScheme);
+        c2heA0o2.A2A("remove_user_interstitial_secondary_text");
+        AbstractC93744aC.A1H(c2h4A0V2, c2heA0o2);
+        C28u c28u2 = C28u.FLEX_START;
+        C29X c29xA01 = C61692qy.A01(AbstractC165637oT.A0O(C61672qw.A00(null, C0RG.A0C, 0.0f, 1), num2, enumC45451zD.A00(), 0), C0RG.A08, "remove_user_interstitial_divider", 2);
+        C2H4 c2h4A0V3 = AbstractC165627oS.A0V(c41681s63);
+        C51762Ra c51762RaA05 = C2RZ.A05(c2h4A0V3.A00);
+        c51762RaA05.A0Z(0.0f);
+        c51762RaA05.A2P(migColorScheme.Aw9());
+        c51762RaA05.A0p(0.0f);
+        c51762RaA05.A19(1);
+        c51762RaA05.A0K();
+        c2h4A0V3.A00(c51762RaA05.A2N());
+        c2h4A0V2.A00(C2H5.A0i(c41681s63, c2h4A0V3, c29xA01, c28u2));
+        CharSequence charSequence3 = this.A05;
+        C2HE c2heA0n = AbstractC165607oQ.A0n(c41681s63, migColorScheme, 0);
+        c2heA0n.A2q(charSequence3);
+        c2heA0n.A2b();
+        c2heA0n.A2n(C29V.A06);
+        Layout.Alignment alignment = Layout.Alignment.ALIGN_OPPOSITE;
+        c2heA0n.A2O(alignment);
+        AbstractC93744aC.A1D(c2heA0n, enumC45451zD);
+        AbstractC165617oR.A1C(c2heA0n, enumC45451zD2);
+        c2heA0n.A28("android.widget.Button");
+        AbstractC165617oR.A1S(c2heA0n, new C22538AnI(12, c2h4A0V2, this));
+        c2heA0n.A0I();
+        c2heA0n.A2A("remove_user_interstitial_accept_button");
+        AbstractC93744aC.A1H(c2h4A0V2, c2heA0n);
+        CharSequence charSequence4 = this.A06;
+        C2HE c2heA0n2 = AbstractC165607oQ.A0n(c41681s63, migColorScheme, 0);
+        c2heA0n2.A2q(charSequence4);
+        c2heA0n2.A2b();
+        c2heA0n2.A2n(C29V.A07);
+        c2heA0n2.A2O(alignment);
+        AbstractC93744aC.A1D(c2heA0n2, enumC45451zD);
+        AbstractC165617oR.A1C(c2heA0n2, enumC45451zD2);
+        c2heA0n2.A28("android.widget.Button");
+        AbstractC165617oR.A1S(c2heA0n2, new C22538AnI(13, c2h4A0V2, this));
+        c2heA0n2.A0I();
+        c2heA0n2.A2A("remove_user_interstitial_cancel_button");
+        AbstractC165627oS.A1I(c2heA0n2.A2N(), c41681s62, c2h4A0V2, c2h4A0V, c29xA00);
+        return C2H5.A0j(c41681s6, c2h4A0V, c29xA0d, c28u);
+    }
+}

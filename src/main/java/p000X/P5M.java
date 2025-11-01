@@ -1,0 +1,55 @@
+package p000X;
+
+/* loaded from: classes10.dex */
+public final class P5M extends C50923Oh5 {
+    public static final long serialVersionUID = 8923168717515612829L;
+    public int bandwidthConfidencePct;
+    public long bandwidthEstimate;
+    public long bandwidthEstimateConfBased;
+    public long bufferDurationMs;
+    public long clientBandwidthBps;
+    public int constraintFormatBitrate;
+    public String constraintFormatQualityLabel;
+    public String constraintReasons;
+    public int constraintWidth;
+    public int currentBitrate;
+    public String currentFormatId;
+    public String currentQualityLabel;
+    public int currentWidth;
+    public String dataConnectionQuality;
+    public String decisionReasonDetails;
+    public String decisionReasons;
+    public String fbEncodingTag;
+    public String fbManifestExperiment;
+    public String fbManifestTimestamp;
+    public String fbTagsetUsed;
+    public String formatBandwidthEstimates;
+    public float formatMos;
+    public C6PD[] formats;
+    public String highestFormatQualityLabelFromManifest;
+    public boolean isAudioAbrDecision;
+    public boolean isBufferFalling;
+    public boolean isLatencySensitiveBroadcast;
+    public boolean isLive;
+    public boolean isPrefetch;
+    public boolean isWifi;
+    public int maxNextBitrate;
+    public int minViewportDimension;
+    public int nextBitrate;
+    public int nextEffectiveBitrate;
+    public String nextFormatId;
+    public String nextQualityLabel;
+    public int nextWidth;
+    public float playbackSpeed;
+    public long playerId;
+    public String playerOrigin;
+    public long segmentDurationMs;
+    public long segmentStartMs;
+    public long serverBandwidthBpsAggressive;
+    public long serverBandwidthBpsConservative;
+    public long serverBandwidthBpsMean;
+    public long timeMs;
+    public String videoId;
+    public long videoPositionMs;
+    public String vpSessionId;
+}

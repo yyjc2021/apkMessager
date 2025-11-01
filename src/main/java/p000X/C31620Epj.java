@@ -1,0 +1,9 @@
+package p000X;
+
+/* renamed from: X.Epj, reason: case insensitive filesystem */
+/* loaded from: classes7.dex */
+public final class C31620Epj extends HT4 implements InterfaceC39441nf {
+    public C31620Epj(int i, int[] iArr) {
+        super(i, iArr);
+    }
+}

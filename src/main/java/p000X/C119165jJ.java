@@ -1,0 +1,9 @@
+package p000X;
+
+/* renamed from: X.5jJ, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes4.dex */
+public final class C119165jJ extends HT4 implements InterfaceC39441nf {
+    public C119165jJ(int i, int[] iArr) {
+        super(i, iArr);
+    }
+}

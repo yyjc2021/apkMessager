@@ -1,0 +1,11 @@
+package p000X;
+
+import com.facebook.auth.credentials.NonceCredentials;
+
+/* loaded from: classes9.dex */
+public final class MTK {
+    public NonceCredentials A00;
+    public String A01;
+    public String A02;
+    public boolean A03;
+}

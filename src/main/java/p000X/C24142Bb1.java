@@ -1,0 +1,30 @@
+package p000X;
+
+import android.graphics.drawable.Drawable;
+
+/* renamed from: X.Bb1, reason: case insensitive filesystem */
+/* loaded from: classes6.dex */
+public final class C24142Bb1 extends C1H4 {
+    public int A00;
+    public C194999Ho A01;
+
+    @Override // p000X.C1H4
+    public C1GB render(C479229a c479229a) {
+        C24750yX.A0G(c479229a, 0);
+        EnumC78663l7 enumC78663l7 = (EnumC78663l7) this.A01.A01;
+        if (enumC78663l7 == null) {
+            return null;
+        }
+        Integer numValueOf = Integer.valueOf(this.A00);
+        Drawable drawableA00 = C22386Akm.A00(c479229a, this, new Object[]{numValueOf}, 24);
+        Drawable drawableA002 = C22386Akm.A00(c479229a, this, new Object[]{numValueOf}, 26);
+        Drawable drawableA003 = C22386Akm.A00(c479229a, this, new Object[0], 25);
+        C28u c28u = C28u.FLEX_END;
+        EnumC49622Gn enumC49622Gn = EnumC49622Gn.CENTER;
+        C41681s6 c41681s6 = c479229a.A06;
+        C2H4 c2h4A0V = AbstractC165627oS.A0V(c41681s6);
+        c2h4A0V.A00(new C196389Nh(null, drawableA002, null, C2GD.RELATIVE, 18.48f, 24.64f, 24.64f, -8.0f, 16.0f));
+        c2h4A0V.A00(new C196389Nh(drawableA003, drawableA00, enumC78663l7, C2GD.ABSOLUTE, 24.0f, 34.0f, 32.0f, 4.0f, 0.0f));
+        return C2H5.A0L(c41681s6, c2h4A0V, null, c28u, enumC49622Gn);
+    }
+}

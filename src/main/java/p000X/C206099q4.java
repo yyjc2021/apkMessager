@@ -1,0 +1,7 @@
+package p000X;
+
+/* renamed from: X.9q4, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes5.dex */
+public final class C206099q4 {
+    public int A00;
+}

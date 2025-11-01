@@ -1,0 +1,8 @@
+package p000X;
+
+/* renamed from: X.MPz, reason: case insensitive filesystem */
+/* loaded from: classes9.dex */
+public final class C46793MPz {
+    public String A00;
+    public String A01;
+}

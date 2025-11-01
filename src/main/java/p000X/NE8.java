@@ -1,0 +1,123 @@
+package p000X;
+
+import android.os.Bundle;
+import com.facebook.bugreporter.core.model.BugReportExtraData;
+import com.facebook.messaging.model.threadkey.ThreadKey;
+import com.google.common.base.Optional;
+import com.google.common.collect.ImmutableSet;
+import com.meta.flytrap.attachment.model.BugReportAttachment;
+import java.lang.ref.WeakReference;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+
+/* loaded from: classes9.dex */
+public final class NE8 {
+    public final long A00;
+    public final long A01;
+    public final Bundle A02;
+    public final OW4 A03;
+    public final BugReportExtraData A04;
+    public final FN1 A05;
+    public final ThreadKey A06;
+    public final C4H4 A07;
+    public final Optional A08;
+    public final ImmutableSet A09;
+    public final ImmutableSet A0A;
+    public final BugReportAttachment A0B;
+    public final Boolean A0C;
+    public final Boolean A0D;
+    public final Long A0E;
+    public final Long A0F;
+    public final String A0G;
+    public final String A0H;
+    public final String A0I;
+    public final String A0J;
+    public final String A0K;
+    public final String A0L;
+    public final String A0M;
+    public final WeakReference A0N;
+    public final WeakReference A0O;
+    public final ArrayList A0P;
+    public final List A0Q;
+    public final List A0R;
+    public final List A0S;
+    public final Map A0T;
+    public final boolean A0U;
+    public final boolean A0V;
+    public final boolean A0W;
+
+    public NE8(N3P n3p) {
+        this.A0N = n3p.A0N;
+        this.A05 = n3p.A05;
+        this.A09 = n3p.A09;
+        this.A0A = n3p.A0A;
+        this.A0R = n3p.A0R;
+        this.A08 = n3p.A08;
+        this.A0H = n3p.A0H;
+        this.A0B = n3p.A0B;
+        this.A0L = n3p.A0L;
+        this.A0W = n3p.A0W;
+        this.A0Q = n3p.A0Q;
+        this.A0S = n3p.A0S;
+        this.A0J = n3p.A0J;
+        this.A01 = n3p.A01;
+        this.A03 = n3p.A03;
+        this.A07 = n3p.A07;
+        this.A04 = n3p.A04;
+        this.A0T = n3p.A0T;
+        this.A0O = n3p.A0O;
+        this.A0K = n3p.A0K;
+        this.A0V = n3p.A0V;
+        this.A0M = n3p.A0M;
+        this.A0U = n3p.A0U;
+        this.A0F = n3p.A0F;
+        this.A0C = n3p.A0C;
+        this.A0P = n3p.A0P;
+        this.A0D = n3p.A0D;
+        this.A0E = n3p.A0E;
+        this.A0G = n3p.A0G;
+        this.A00 = n3p.A00;
+        this.A02 = n3p.A02;
+        this.A0I = n3p.A0I;
+        this.A06 = n3p.A06;
+    }
+
+    public static N3P A00(NE8 ne8) {
+        N3P n3p = new N3P();
+        n3p.A0N = ne8.A0N;
+        n3p.A05 = ne8.A05;
+        n3p.A09 = ne8.A09;
+        n3p.A0A = ne8.A0A;
+        n3p.A0R = ne8.A0R;
+        n3p.A08 = ne8.A08;
+        n3p.A0H = ne8.A0H;
+        n3p.A0B = ne8.A0B;
+        n3p.A0S = ne8.A0S;
+        n3p.A0L = ne8.A0L;
+        n3p.A0W = ne8.A0W;
+        n3p.A0Q = ne8.A0Q;
+        n3p.A0J = ne8.A0J;
+        n3p.A01 = ne8.A01;
+        n3p.A03 = ne8.A03;
+        n3p.A07 = ne8.A07;
+        n3p.A04 = ne8.A04;
+        n3p.A0T = ne8.A0T;
+        n3p.A0O = ne8.A0O;
+        n3p.A0K = ne8.A0K;
+        n3p.A0V = ne8.A0V;
+        n3p.A0M = ne8.A0M;
+        n3p.A0U = ne8.A0U;
+        n3p.A0F = ne8.A0F;
+        n3p.A0C = ne8.A0C;
+        n3p.A0P = ne8.A0P;
+        n3p.A0D = ne8.A0D;
+        n3p.A0E = ne8.A0E;
+        n3p.A0G = ne8.A0G;
+        n3p.A00 = ne8.A00;
+        n3p.A02 = ne8.A02;
+        n3p.A0I = ne8.A0I;
+        n3p.A06 = ne8.A06;
+        return n3p;
+    }
+}

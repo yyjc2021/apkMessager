@@ -1,0 +1,17 @@
+package com.facebook.xapp.messaging.aibot.threadview.events;
+
+import java.util.List;
+import p000X.InterfaceC872644c;
+
+/* loaded from: classes4.dex */
+public final class OnBotMessageStartedStreaming implements InterfaceC872644c {
+    @Override // p000X.InterfaceC89144Dq
+    public String A3X() {
+        return "com.facebook.xapp.messaging.aibot.threadview.events.OnBotMessageStartedStreaming";
+    }
+
+    @Override // p000X.InterfaceC872644c
+    public List B4S() {
+        return null;
+    }
+}

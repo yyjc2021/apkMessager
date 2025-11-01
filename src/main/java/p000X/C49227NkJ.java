@@ -1,0 +1,196 @@
+package p000X;
+
+import android.content.Context;
+import com.facebook.auth.usersession.FbUserSession;
+import com.facebook.messaging.customthreads.plugins.core.hotlike.threadsettingsrow.ThreadSettingsEmojiRow;
+import com.facebook.messaging.customthreads.plugins.core.theme.threadsettingsrow.ThreadSettingsChangeThemeRow;
+import com.facebook.messaging.model.threadkey.ThreadKey;
+import com.facebook.messaging.model.threads.ThreadSummary;
+import com.facebook.mig.scheme.interfaces.MigColorScheme;
+import com.facebook.systrace.Systrace;
+import com.facebook.user.model.User;
+import com.facebook.xapp.messaging.capability.vector.Capabilities;
+import com.google.common.collect.ImmutableList;
+import java.util.concurrent.atomic.AtomicInteger;
+
+/* renamed from: X.NkJ, reason: case insensitive filesystem */
+/* loaded from: classes9.dex */
+public final class C49227NkJ implements HQT {
+    public int A00;
+    public Context A01;
+    public C0X0 A02;
+    public FbUserSession A03;
+    public C4H2 A04;
+    public ThreadKey A05;
+    public ThreadSummary A06;
+    public C1YE A07;
+    public HRZ A08;
+    public InterfaceC30126E9m A09;
+    public HPU A0A;
+    public InterfaceC30127E9n A0B;
+    public MigColorScheme A0C;
+    public User A0D;
+    public Capabilities A0E;
+    public C33901cz A0F;
+    public C31759Es8 A0G;
+    public ImmutableList A0H;
+    public ThreadSettingsEmojiRow A0I;
+    public ThreadSettingsChangeThemeRow A0J;
+    public Object A0K;
+    public Object A0L;
+    public String[] A0M;
+
+    /* JADX WARN: Removed duplicated region for block: B:15:0x003f A[Catch: Exception -> 0x0044, all -> 0x004a, TryCatch #1 {Exception -> 0x0044, blocks: (B:5:0x0012, B:7:0x0016, B:9:0x001c, B:12:0x0027, B:14:0x0033, B:16:0x0041, B:15:0x003f, B:10:0x0021), top: B:28:0x0012, outer: #0 }] */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    private boolean A00() {
+        Object obj;
+        Boolean boolBZU;
+        if (this.A0K == null) {
+            AtomicInteger atomicIntegerA15 = C18N.A15();
+            C1YE c1ye = this.A07;
+            c1ye.A02("messaging.customthreads.core.hotlike.threadsettingsrow.ThreadSettingsEmojiRow");
+            try {
+                try {
+                    C4H2 c4h2 = this.A04;
+                    if ((c4h2 == null || (boolBZU = c4h2.BZU("com.facebook.messaging.customthreads.plugins.core.CustomthreadsCoreKillSwitch")) == null) ? AbstractC44813L6s.A1E(c1ye, atomicIntegerA15) : boolBZU.booleanValue()) {
+                        FbUserSession fbUserSession = this.A03;
+                        if (AbstractC47188Mdw.A00(fbUserSession, this.A05, this.A0E)) {
+                            this.A0I = new ThreadSettingsEmojiRow(fbUserSession, this.A01);
+                            obj = C1Y5.A02;
+                        } else {
+                            obj = C1Y5.A03;
+                        }
+                        this.A0K = obj;
+                    }
+                } catch (Exception e) {
+                    this.A0K = C1Y5.A03;
+                    throw e;
+                }
+            } finally {
+                C18P.A17(c1ye);
+            }
+        }
+        return this.A0K != C1Y5.A03;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:15:0x003d A[Catch: Exception -> 0x0042, all -> 0x0048, TryCatch #1 {Exception -> 0x0042, blocks: (B:5:0x0012, B:7:0x0016, B:9:0x001c, B:12:0x0027, B:14:0x0033, B:16:0x003f, B:15:0x003d, B:10:0x0021), top: B:28:0x0012, outer: #0 }] */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    private boolean A01() {
+        Object obj;
+        Boolean boolBZU;
+        if (this.A0L == null) {
+            AtomicInteger atomicIntegerA15 = C18N.A15();
+            C1YE c1ye = this.A07;
+            c1ye.A02("messaging.customthreads.core.theme.threadsettingsrow.ThreadSettingsChangeThemeRow");
+            try {
+                try {
+                    C4H2 c4h2 = this.A04;
+                    if ((c4h2 == null || (boolBZU = c4h2.BZU("com.facebook.messaging.customthreads.plugins.core.CustomthreadsCoreKillSwitch")) == null) ? AbstractC44813L6s.A1E(c1ye, atomicIntegerA15) : boolBZU.booleanValue()) {
+                        FbUserSession fbUserSession = this.A03;
+                        if (AbstractC47191Mdz.A00(fbUserSession, this.A05, this.A0E)) {
+                            this.A0J = new ThreadSettingsChangeThemeRow(fbUserSession);
+                            obj = C1Y5.A02;
+                        } else {
+                            obj = C1Y5.A03;
+                        }
+                        this.A0L = obj;
+                    }
+                } catch (Exception e) {
+                    this.A0L = C1Y5.A03;
+                    throw e;
+                }
+            } finally {
+                C18P.A17(c1ye);
+            }
+        }
+        return this.A0L != C1Y5.A03;
+    }
+
+    /* JADX WARN: Type inference failed for: r1v5, types: [boolean, int] */
+    @Override // p000X.HQT
+    public String[] B1f() {
+        String[] strArr = this.A0M;
+        if (strArr != null) {
+            return strArr;
+        }
+        int i = this.A00;
+        int i2 = i;
+        if (i == -1) {
+            ?? A1N = AnonymousClass001.A1N(A01() ? 1 : 0);
+            int i3 = A1N;
+            if (A00()) {
+                i3 = A1N + 1;
+            }
+            this.A00 = i3;
+            i2 = i3;
+        }
+        String[] strArr2 = new String[i2];
+        char c = 0;
+        if (A01()) {
+            strArr2[0] = "change_theme_row";
+            c = 1;
+        }
+        if (A00()) {
+            strArr2[c] = "change_emoji_row";
+        }
+        this.A0M = strArr2;
+        return strArr2;
+    }
+
+    @Override // p000X.HQT
+    public HO0 BBK(String str) {
+        C35533Gtw c35533GtwA00;
+        long j;
+        AtomicInteger atomicIntegerA15 = C18N.A15();
+        C1YE c1ye = this.A07;
+        String strA0Y = AbstractC44811L6q.A0Y(c1ye);
+        try {
+            try {
+                try {
+                    if (str.equals("change_theme_row") && A01()) {
+                        AbstractC44811L6q.A1B(c1ye, strA0Y, atomicIntegerA15);
+                        c35533GtwA00 = this.A0J.A01(this.A01, this.A06, this.A09, this.A0C, this.A0G);
+                        j = c1ye.A00;
+                        if (Systrace.A0F(j)) {
+                            C0CT.A00(j, 820237276);
+                        }
+                    } else {
+                        if (!str.equals("change_emoji_row") || !A00()) {
+                            return null;
+                        }
+                        AbstractC44811L6q.A1C(c1ye, strA0Y, atomicIntegerA15);
+                        c35533GtwA00 = this.A0I.A00(this.A01, this.A03, this.A06, this.A09, this.A0C);
+                        j = c1ye.A00;
+                        if (Systrace.A0F(j)) {
+                            C0CT.A00(j, 820237276);
+                        }
+                    }
+                    return c35533GtwA00;
+                } catch (Exception e) {
+                    throw e;
+                }
+            } catch (Throwable th) {
+                C18P.A18(c1ye);
+                throw th;
+            }
+        } finally {
+            c1ye.A00();
+        }
+    }
+
+    @Override // p000X.HQT
+    public ImmutableList BBQ(String str) {
+        C18N.A19();
+        return ECK.A13(this.A07);
+    }
+
+    @Override // p000X.HQT
+    public C31788EtO BPD(String str) {
+        C18N.A19();
+        return ECI.A0g(this.A07);
+    }
+}

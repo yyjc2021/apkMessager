@@ -1,0 +1,102 @@
+package p000X;
+
+import com.google.android.gms.common.Feature;
+
+/* renamed from: X.Mle */
+/* loaded from: classes9.dex */
+public abstract class AbstractC47635Mle {
+    public static final Feature A00;
+    public static final Feature A01;
+    public static final Feature A02;
+    public static final Feature A03;
+    public static final Feature A04;
+    public static final Feature A05;
+    public static final Feature A06;
+    public static final Feature A07;
+    public static final Feature A08;
+    public static final Feature A09;
+    public static final Feature A0A;
+    public static final Feature A0B;
+    public static final Feature A0C;
+    public static final Feature A0D;
+    public static final Feature A0E;
+    public static final Feature A0F;
+    public static final Feature A0G;
+    public static final Feature A0H;
+    public static final Feature A0I;
+    public static final Feature A0J;
+    public static final Feature A0K;
+    public static final Feature A0L;
+    public static final Feature A0M;
+    public static final Feature A0N;
+    public static final Feature A0O;
+    public static final Feature A0P;
+    public static final Feature A0Q;
+    public static final Feature A0R;
+    public static final Feature A0S;
+    public static final Feature[] A0T;
+
+    static {
+        Feature featureA0X = AbstractC44810L6p.A0X("cancel_target_direct_transfer", 1L);
+        A03 = featureA0X;
+        Feature featureA0X2 = AbstractC44810L6p.A0X("delete_credential", 1L);
+        A04 = featureA0X2;
+        Feature featureA0X3 = AbstractC44810L6p.A0X("delete_device_public_key", 1L);
+        A05 = featureA0X3;
+        Feature featureA0X4 = AbstractC44810L6p.A0X("get_or_generate_device_public_key", 1L);
+        A06 = featureA0X4;
+        Feature featureA0X5 = AbstractC44810L6p.A0X("get_passkeys", 1L);
+        A07 = featureA0X5;
+        Feature featureA0X6 = AbstractC44810L6p.A0X("update_passkey", 1L);
+        A08 = featureA0X6;
+        Feature featureA0X7 = AbstractC44810L6p.A0X("is_user_verifying_platform_authenticator_available_for_credential", 1L);
+        A09 = featureA0X7;
+        Feature featureA0X8 = AbstractC44810L6p.A0X("is_user_verifying_platform_authenticator_available", 1L);
+        A0A = featureA0X8;
+        Feature featureA0X9 = AbstractC44810L6p.A0X("privileged_api_list_credentials", 2L);
+        A0B = featureA0X9;
+        Feature featureA0X10 = AbstractC44810L6p.A0X("start_target_direct_transfer", 1L);
+        A0C = featureA0X10;
+        Feature featureA0X11 = AbstractC44810L6p.A0X("first_party_api_get_link_info", 1L);
+        A0D = featureA0X11;
+        Feature featureA0X12 = AbstractC44810L6p.A0X("zero_party_api_register", 3L);
+        A0E = featureA0X12;
+        Feature featureA0X13 = AbstractC44810L6p.A0X("zero_party_api_sign", 3L);
+        A0F = featureA0X13;
+        Feature featureA0X14 = AbstractC44810L6p.A0X("zero_party_api_list_discoverable_credentials", 2L);
+        A0G = featureA0X14;
+        Feature featureA0X15 = AbstractC44810L6p.A0X("zero_party_api_authenticate_passkey", 3L);
+        A0H = featureA0X15;
+        Feature featureA0X16 = AbstractC44810L6p.A0X("zero_party_api_register_passkey", 1L);
+        A0I = featureA0X16;
+        Feature featureA0X17 = AbstractC44810L6p.A0X("zero_party_api_register_passkey_with_sync_account", 1L);
+        A0J = featureA0X17;
+        Feature featureA0X18 = AbstractC44810L6p.A0X("zero_party_api_get_hybrid_client_registration_pending_intent", 1L);
+        A0K = featureA0X18;
+        Feature featureA0X19 = AbstractC44810L6p.A0X("zero_party_api_get_hybrid_client_sign_pending_intent", 1L);
+        A0L = featureA0X19;
+        Feature featureA0X20 = AbstractC44810L6p.A0X("get_browser_hybrid_client_sign_pending_intent", 1L);
+        A0M = featureA0X20;
+        Feature featureA0X21 = AbstractC44810L6p.A0X("get_browser_hybrid_client_registration_pending_intent", 1L);
+        A0N = featureA0X21;
+        Feature featureA0X22 = AbstractC44810L6p.A0X("privileged_authenticate_passkey", 2L);
+        A0O = featureA0X22;
+        Feature featureA0X23 = AbstractC44810L6p.A0X("privileged_register_passkey_with_sync_account", 1L);
+        A0P = featureA0X23;
+        Feature featureA0X24 = AbstractC44810L6p.A0X("zero_party_api_get_privileged_hybrid_client_registration_pending_intent", 1L);
+        A0Q = featureA0X24;
+        Feature featureA0X25 = AbstractC44810L6p.A0X("zero_party_api_get_privileged_hybrid_client_sign_pending_intent", 1L);
+        A0R = featureA0X25;
+        Feature featureA0X26 = AbstractC44810L6p.A0X("zero_party_api_get_fido_security_key_only_sign_pending_intent", 1L);
+        A0S = featureA0X26;
+        Feature featureA0X27 = AbstractC44810L6p.A0X("zero_party_api_get_fido_security_key_only_registration_pending_intent", 1L);
+        A00 = featureA0X27;
+        Feature featureA0X28 = AbstractC44810L6p.A0X("zero_party_api_get_privileged_fido_security_key_only_sign_pending_intent", 1L);
+        A01 = featureA0X28;
+        Feature featureA0X29 = AbstractC44810L6p.A0X("zero_party_api_get_privileged_fido_security_key_only_registration_pending_intent", 1L);
+        A02 = featureA0X29;
+        Feature[] featureArr = new Feature[29];
+        System.arraycopy(new Feature[]{featureA0X28, featureA0X29}, C18O.A1X(new Feature[]{featureA0X, featureA0X2, featureA0X3, featureA0X4, featureA0X5, featureA0X6, featureA0X7, featureA0X8, featureA0X9, featureA0X10, featureA0X11, featureA0X12, featureA0X13, featureA0X14, featureA0X15, featureA0X16, featureA0X17, featureA0X18, featureA0X19, featureA0X20, featureA0X21, featureA0X22, featureA0X23, featureA0X24, featureA0X25, featureA0X26, featureA0X27}, featureArr) ? 1 : 0, featureArr, 27, 2);
+        A0T = featureArr;
+    }
+}

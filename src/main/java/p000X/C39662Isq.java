@@ -1,0 +1,31 @@
+package p000X;
+
+/* renamed from: X.Isq, reason: case insensitive filesystem */
+/* loaded from: classes8.dex */
+public final class C39662Isq extends KL1 {
+    public AnonymousClass473 A00;
+    public C40321J9q A01;
+
+    public boolean equals(Object obj) {
+        if (this != obj) {
+            if (obj instanceof C39662Isq) {
+                C39662Isq c39662Isq = (C39662Isq) obj;
+                if (!C24750yX.areEqual(this.A00, c39662Isq.A00) || !C24750yX.areEqual(this.A01, c39662Isq.A01)) {
+                }
+            }
+            return false;
+        }
+        return true;
+    }
+
+    public int hashCode() {
+        return C18N.A07(this.A01, C18N.A06(this.A00));
+    }
+
+    public String toString() {
+        StringBuilder sbA0k = AnonymousClass001.A0k();
+        sbA0k.append("PersistentPromptSheetArgs(foaUserSession=");
+        AbstractC36440HSv.A1E(sbA0k, this.A00);
+        return AnonymousClass001.A0a(this.A01, sbA0k);
+    }
+}

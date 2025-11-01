@@ -1,0 +1,16 @@
+package p000X;
+
+/* renamed from: X.MlA, reason: case insensitive filesystem */
+/* loaded from: classes9.dex */
+public abstract class AbstractC47605MlA {
+    public static final C28051Cd A00;
+    public static final C28051Cd A01;
+    public static final C28051Cd A02;
+
+    static {
+        C28051Cd c28051CdA0S = C18N.A0S(AbstractC28041Cc.A00, "sessionlessqe/");
+        A02 = c28051CdA0S;
+        A01 = C18N.A0S(c28051CdA0S, "last_fetch_time_ms");
+        A00 = C18N.A0S(c28051CdA0S, "last_fetch_locale");
+    }
+}

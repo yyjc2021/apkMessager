@@ -1,0 +1,23 @@
+package p000X;
+
+/* renamed from: X.8Ci, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes5.dex */
+public final class C174418Ci {
+    public int A00;
+    public long A01;
+    public long A02;
+    public long A04;
+    public long A05;
+    public String A07 = "";
+    public String A06 = "";
+    public long A03 = -1;
+
+    public final synchronized String A00() {
+        return this.A07;
+    }
+
+    public final synchronized void A01(String str) {
+        C24750yX.A0G(str, 0);
+        this.A07 = str;
+    }
+}

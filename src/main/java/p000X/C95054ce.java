@@ -1,0 +1,6 @@
+package p000X;
+
+/* renamed from: X.4ce, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes4.dex */
+public final class C95054ce {
+}

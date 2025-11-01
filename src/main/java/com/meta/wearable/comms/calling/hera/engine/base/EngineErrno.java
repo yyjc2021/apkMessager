@@ -1,0 +1,107 @@
+package com.meta.wearable.comms.calling.hera.engine.base;
+
+import com.facebook.acra.util.minidump.MinidumpReader;
+import com.facebook.privacy.e2ee.EncryptedBlob;
+import com.facebook.tigon.tigonhuc.HucClient;
+import p000X.AbstractC50863Ofy;
+import p000X.C53276QAd;
+import p000X.InterfaceC55761Ro5;
+
+/* loaded from: classes10.dex */
+public enum EngineErrno implements InterfaceC55761Ro5 {
+    ENGINE_ERR_OK(0),
+    ENGINE_ERR_FAILURE(1),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_MICROPHONE_PERMISSION_DENIED(102),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_MICROPHONE_PERMISSION_REQUESTED(103),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_MISSING_CALL_PERMISSION(EncryptedBlob.ENCRYPTED_DEK_LENGTH_VERSION1),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_CONTACT_BLOCKED(105),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_NETWORK(106),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_VOIP_DISABLED(107),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_WHILE_CALL_IN_PROGRESS(MinidumpReader.MODULE_FULL_SIZE),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_PHONE_CAMERA_PERMISSION_DENIED(109),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_FOA_NOT_LINKED(110),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_FOA_NO_RESPONSE(111),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_UNKNOWN(112),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_COMPANION_NO_RESPONSE(113),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_THERMAL_THROTTLING(114),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_ACCOUNT_NOT_MATCH(115),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_INVALID_WHATSAPP_ID(116),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_BLUETOOTH_PERMISSION_DENIED(117),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_ENGINE_NOT_FOUND(118),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_NO_HFP(119),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_NO_VALID_PARTICIPANTS(HucClient.BODY_UPLOAD_TIMEOUT_SECONDS),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_PROTOCOL(121),
+    ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_EMPTY_RESPONSE(122),
+    UNRECOGNIZED(-1);
+
+    public static final C53276QAd internalValueMap = new Object() { // from class: X.QAd
+    };
+    public final int value;
+
+    EngineErrno(int i) {
+        this.value = i;
+    }
+
+    public static EngineErrno forNumber(int i) {
+        if (i == 0) {
+            return ENGINE_ERR_OK;
+        }
+        if (i == 1) {
+            return ENGINE_ERR_FAILURE;
+        }
+        switch (i) {
+            case 102:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_MICROPHONE_PERMISSION_DENIED;
+            case 103:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_MICROPHONE_PERMISSION_REQUESTED;
+            case EncryptedBlob.ENCRYPTED_DEK_LENGTH_VERSION1 /* 104 */:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_MISSING_CALL_PERMISSION;
+            case 105:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_CONTACT_BLOCKED;
+            case 106:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_NETWORK;
+            case 107:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_VOIP_DISABLED;
+            case MinidumpReader.MODULE_FULL_SIZE /* 108 */:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_WHILE_CALL_IN_PROGRESS;
+            case 109:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_PHONE_CAMERA_PERMISSION_DENIED;
+            case 110:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_FOA_NOT_LINKED;
+            case 111:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_FOA_NO_RESPONSE;
+            case 112:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_UNKNOWN;
+            case 113:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_COMPANION_NO_RESPONSE;
+            case 114:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_THERMAL_THROTTLING;
+            case 115:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_ACCOUNT_NOT_MATCH;
+            case 116:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_INVALID_WHATSAPP_ID;
+            case 117:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_BLUETOOTH_PERMISSION_DENIED;
+            case 118:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_ENGINE_NOT_FOUND;
+            case 119:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_NO_HFP;
+            case HucClient.BODY_UPLOAD_TIMEOUT_SECONDS /* 120 */:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_NO_VALID_PARTICIPANTS;
+            case 121:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_PROTOCOL;
+            case 122:
+                return ENGINE_ERR_OUTGOING_CALL_REQUEST_ERROR_EMPTY_RESPONSE;
+            default:
+                return null;
+        }
+    }
+
+    @Override // p000X.InterfaceC55761Ro5
+    public final int getNumber() {
+        if (this != UNRECOGNIZED) {
+            return this.value;
+        }
+        throw AbstractC50863Ofy.A0e();
+    }
+}

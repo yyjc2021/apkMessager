@@ -1,0 +1,12 @@
+package p000X;
+
+/* loaded from: classes7.dex */
+public enum FL1 {
+    CONTACT_ROW,
+    SECTION_HEADER,
+    GROUP_ROW,
+    LOADING_MORE,
+    MESSAGE_SEARCH_THREAD_RESULT_ROW,
+    MESSAGE_SEARCH_MESSAGE_RESULT_ROW,
+    PLATFORM_SEARCH_ROW
+}

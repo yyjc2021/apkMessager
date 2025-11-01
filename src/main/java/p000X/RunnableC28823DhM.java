@@ -1,0 +1,26 @@
+package p000X;
+
+import com.facebook.messaging.model.threadkey.ThreadKey;
+import com.facebook.messaging.sharedalbum.repository.RepositoryHelperKt;
+
+/* renamed from: X.DhM, reason: case insensitive filesystem */
+/* loaded from: classes6.dex */
+public final class RunnableC28823DhM implements Runnable {
+    public static final String __redex_internal_original_name = "SharedAlbumActionsRepository$deleteAlbum$1";
+    public final /* synthetic */ long A00;
+    public final /* synthetic */ ThreadKey A01;
+    public final /* synthetic */ C26182CWq A02;
+
+    public RunnableC28823DhM(ThreadKey threadKey, C26182CWq c26182CWq, long j) {
+        this.A01 = threadKey;
+        this.A02 = c26182CWq;
+        this.A00 = j;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        ThreadKey threadKey = this.A01;
+        C26182CWq c26182CWq = this.A02;
+        RepositoryHelperKt.A07(threadKey, (C112715Pz) C273418w.A0D(c26182CWq.A02), new C29705Dwy(this.A00, c26182CWq, 9));
+    }
+}

@@ -1,0 +1,18 @@
+package p000X;
+
+/* loaded from: classes11.dex */
+public final class TlK implements E98 {
+    public final /* synthetic */ TLN A00;
+
+    public TlK(TLN tln) {
+        this.A00 = tln;
+    }
+
+    @Override // p000X.E98
+    public final void Bp5() {
+        C27575Cxt c27575Cxt = this.A00.A02;
+        if (c27575Cxt != null) {
+            c27575Cxt.A01();
+        }
+    }
+}

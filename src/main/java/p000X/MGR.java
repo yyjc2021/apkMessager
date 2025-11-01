@@ -1,0 +1,13 @@
+package p000X;
+
+/* loaded from: classes9.dex */
+public enum MGR {
+    AMOUNT_FORM_CONTROLLER,
+    COMMENT_FORM_CONTROLLER,
+    ITEM_FORM_CONTROLLER,
+    NOTE_FORM_CONTROLLER,
+    COUPON_CODE_FORM_CONTROLLER,
+    SHIPPING_METHOD_FORM_CONTROLLER,
+    /* JADX INFO: Fake field, exist only in values array */
+    TETRA_AMOUNT_FORM_CONTROLLER
+}

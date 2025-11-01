@@ -1,0 +1,30 @@
+package p000X;
+
+import kotlinx.serialization.descriptors.SerialDescriptor;
+import kotlinx.serialization.encoding.Decoder;
+import kotlinx.serialization.encoding.Encoder;
+
+/* renamed from: X.RZv, reason: case insensitive filesystem */
+/* loaded from: classes10.dex */
+public final class C55082RZv implements C47R {
+    public static final C55082RZv A00 = new C55082RZv();
+    public static final SerialDescriptor A01 = new C5IX("kotlin.Byte", C55412RhS.A00);
+
+    @Override // p000X.C4DL
+    public /* bridge */ /* synthetic */ Object deserialize(Decoder decoder) {
+        C24750yX.A0G(decoder, 0);
+        return Byte.valueOf(decoder.AMj());
+    }
+
+    @Override // p000X.C47R, p000X.InterfaceC874545e, p000X.C4DL
+    public SerialDescriptor getDescriptor() {
+        return A01;
+    }
+
+    @Override // p000X.InterfaceC874545e
+    public /* bridge */ /* synthetic */ void serialize(Encoder encoder, Object obj) {
+        byte bByteValue = ((Number) obj).byteValue();
+        C24750yX.A0G(encoder, 0);
+        encoder.AQt(bByteValue);
+    }
+}

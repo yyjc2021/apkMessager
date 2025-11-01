@@ -1,0 +1,237 @@
+package com.facebook.tigon.fbtigon;
+
+import android.content.Context;
+import com.facebook.common.dextricks.OdexSchemeArtXdex;
+import com.facebook.tigon.iface.TigonSamplingPolicy;
+import com.facebook.traffic.knob.InbandTelemetryBweEstimate;
+import p000X.AbstractC58842kn;
+import p000X.AbstractC58852ko;
+import p000X.C0M4;
+import p000X.C0RU;
+import p000X.C16320gt;
+import p000X.C16390h0;
+import p000X.C24750yX;
+import p000X.C272118f;
+import p000X.C58822kk;
+
+/* loaded from: classes2.dex */
+public final class FBTigonConfig {
+    public final boolean authHeaderValidationEnabled;
+    public final String[] authTokenAllowlistedDomains;
+    public final boolean bidirectionalStreamingEnabled;
+    public final String[] combinableResponseHeaders;
+    public final boolean disableBackgroundRetry;
+    public final boolean disableImmediateImageRepri;
+    public final boolean enableCrashReporter;
+    public final boolean enableCstiExp1;
+    public final boolean enableCstiExp2;
+    public final boolean enableCstiExp3;
+    public final boolean enableE2eTracingForMhrSampledRequests;
+    public final boolean enableHttpPriorityTrackingService;
+    public final boolean enableLoggingBackgroundRetry;
+    public final boolean enableMNS;
+    public final boolean enableRequestIdInterceptor;
+    public final boolean enableRtcQueue;
+    public final boolean enableTigonLigerServiceHolder;
+    public final boolean enableXplatMhrLogger;
+    public final boolean extendedUploadCallbacksEnabled;
+    public final String[] forwardableHeaders;
+    public final boolean headerValidationEnabled;
+    public final int headerValidationSampleWeight;
+    public final boolean httpPriorityIncrementalEnabled;
+    public final int imageDownloadNonTransientErrorRetryLimit;
+    public final boolean imageDownloadRetryOnTimeout;
+    public final boolean imageDownloadRetryOnTransient;
+    public final boolean imageDownloadRetryPolicyEnabled;
+    public final int imageDownloadTransientErrorRetryLimit;
+    public final boolean isHttpPriorityEnabled;
+    public final boolean logAdditionalQueueInfo;
+    public final int maxNumRedirectCount;
+    public final long maxStreamingCachedBufferSize;
+    public final int mnsEventLoopThreadPriority;
+    public final int mnsEventLoopThreadStartPriority;
+    public final boolean mnsLazyInit;
+    public final String[] mnsPreconnectHosts;
+    public final boolean mobileHttpRequestTriggerEnabled;
+    public final int nonTransientErrorRetryLimit;
+    public final boolean qplEnabled;
+    public final boolean quicRetryTransient;
+    public final int[] redirectErrorCodes;
+    public final boolean removeAuthTokenIfNotAllowlisted;
+    public final long requestExecutionClientSampleWeight;
+    public final int retryDelayMaxMs;
+    public final int retryDelayMinMs;
+    public final boolean retryErrorDNSgetaddrinfo;
+    public final double retryGrowthFactor;
+    public final boolean retryOnTimeout;
+    public final boolean retryOnTransient;
+    public final String retryStatusCodesStr;
+    public final int serverErrorRetryLimit;
+    public final long streamingBufferSize;
+    public final boolean thirdPartyRequestSanitizationInterceptorEnabled;
+    public final TigonSamplingPolicy tigonSamplingPolicy;
+    public final boolean trafficShapingEnableEventsLogging;
+    public final int transientErrorRetryLimit;
+    public final String triggeredLoggingAllowList;
+    public final boolean urlValidationEnabled;
+    public final int urlValidationSoftErrorSamplingFrequency;
+    public final String urlsServedRegex;
+    public final boolean useOnBodyExperimental;
+
+    /* JADX WARN: Removed duplicated region for block: B:29:0x0180  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public FBTigonConfig() {
+        C58822kk c58822kk = (C58822kk) C272118f.A01(98394);
+        this.tigonSamplingPolicy = (TigonSamplingPolicy) C272118f.A01(66251);
+        this.forwardableHeaders = AbstractC58842kn.A00;
+        C0M4 c0m4 = c58822kk.A00;
+        Context context = (Context) c0m4.get();
+        C24750yX.A0G(context, 0);
+        this.mobileHttpRequestTriggerEnabled = C16320gt.A01(context).A4f;
+        Context context2 = (Context) c0m4.get();
+        C24750yX.A0G(context2, 0);
+        String str = C16320gt.A01(context2).A33;
+        if (str != null) {
+            this.triggeredLoggingAllowList = str;
+            this.enableCstiExp1 = false;
+            this.enableCstiExp2 = false;
+            this.enableCstiExp3 = false;
+            this.enableE2eTracingForMhrSampledRequests = false;
+            Context context3 = (Context) c0m4.get();
+            C24750yX.A0G(context3, 0);
+            C16390h0 c16390h0A01 = C16320gt.A01(context3);
+            this.maxStreamingCachedBufferSize = Math.max(Math.max(c16390h0A01.A22, c16390h0A01.A21), OdexSchemeArtXdex.STATE_DO_PERIODIC_PGO_COMP_ATTEMPTED);
+            Context context4 = (Context) c0m4.get();
+            C24750yX.A0G(context4, 0);
+            this.streamingBufferSize = C16320gt.A01(context4).A22;
+            this.trafficShapingEnableEventsLogging = false;
+            Context context5 = (Context) c0m4.get();
+            C24750yX.A0G(context5, 0);
+            this.transientErrorRetryLimit = C16320gt.A01(context5).A1N;
+            Context context6 = (Context) c0m4.get();
+            C24750yX.A0G(context6, 0);
+            this.nonTransientErrorRetryLimit = C16320gt.A01(context6).A1M;
+            this.retryDelayMinMs = 10;
+            this.retryDelayMaxMs = 100;
+            this.retryGrowthFactor = 1.5d;
+            this.retryStatusCodesStr = "429,503";
+            Context context7 = (Context) c0m4.get();
+            C24750yX.A0G(context7, 0);
+            this.serverErrorRetryLimit = C16320gt.A01(context7).A1k;
+            Context context8 = (Context) c0m4.get();
+            C24750yX.A0G(context8, 0);
+            this.retryOnTimeout = C16320gt.A01(context8).A8G;
+            Context context9 = (Context) c0m4.get();
+            C24750yX.A0G(context9, 0);
+            this.retryOnTransient = C16320gt.A01(context9).A8H;
+            this.enableLoggingBackgroundRetry = false;
+            this.disableBackgroundRetry = false;
+            Context context10 = (Context) c0m4.get();
+            C24750yX.A0G(context10, 0);
+            this.removeAuthTokenIfNotAllowlisted = C16320gt.A01(context10).A8j;
+            Context context11 = (Context) c0m4.get();
+            C24750yX.A0G(context11, 0);
+            str = C16320gt.A01(context11).A2I;
+            if (str != null) {
+                this.authTokenAllowlistedDomains = str.split(InbandTelemetryBweEstimate.COMPACT_DEBUG_STR_DELIMITER_LEVEL_1);
+                this.quicRetryTransient = false;
+                this.bidirectionalStreamingEnabled = true;
+                Context context12 = (Context) c0m4.get();
+                C24750yX.A0G(context12, 0);
+                this.headerValidationEnabled = C16320gt.A01(context12).A4U;
+                Context context13 = (Context) c0m4.get();
+                C24750yX.A0G(context13, 0);
+                this.headerValidationSampleWeight = C16320gt.A01(context13).A18;
+                Context context14 = (Context) c0m4.get();
+                C24750yX.A0G(context14, 0);
+                this.authHeaderValidationEnabled = C16320gt.A01(context14).A39;
+                this.urlValidationEnabled = false;
+                this.urlValidationSoftErrorSamplingFrequency = 0;
+                this.isHttpPriorityEnabled = false;
+                this.maxNumRedirectCount = 3;
+                this.redirectErrorCodes = AbstractC58852ko.A00;
+                this.logAdditionalQueueInfo = false;
+                this.thirdPartyRequestSanitizationInterceptorEnabled = false;
+                this.httpPriorityIncrementalEnabled = false;
+                this.qplEnabled = false;
+                this.retryErrorDNSgetaddrinfo = false;
+                Context context15 = (Context) c0m4.get();
+                C24750yX.A0G(context15, 0);
+                C16390h0 c16390h0A012 = C16320gt.A01(context15);
+                Context context16 = (Context) c0m4.get();
+                C24750yX.A0G(context16, 0);
+                C16390h0 c16390h0A013 = C16320gt.A01(context16);
+                if (!c16390h0A012.ABX) {
+                    boolean z = c16390h0A013.ABH;
+                    this.useOnBodyExperimental = z;
+                    Context context17 = (Context) c0m4.get();
+                    C24750yX.A0G(context17, 0);
+                    this.enableCrashReporter = C16320gt.A01(context17).A8B;
+                    Context context18 = (Context) c0m4.get();
+                    C24750yX.A0G(context18, 0);
+                    str = C16320gt.A01(context18).A2J;
+                    if (str != null) {
+                        this.combinableResponseHeaders = str.split(InbandTelemetryBweEstimate.COMPACT_DEBUG_STR_DELIMITER_LEVEL_1);
+                        this.enableHttpPriorityTrackingService = false;
+                        this.disableImmediateImageRepri = false;
+                        Context context19 = (Context) c0m4.get();
+                        C24750yX.A0G(context19, 0);
+                        this.enableRtcQueue = C16320gt.A01(context19).A4k;
+                        Context context20 = (Context) c0m4.get();
+                        C24750yX.A0G(context20, 0);
+                        this.enableXplatMhrLogger = C16320gt.A01(context20).A4r;
+                        this.requestExecutionClientSampleWeight = 0L;
+                        this.enableRequestIdInterceptor = false;
+                        Context context21 = (Context) c0m4.get();
+                        C24750yX.A0G(context21, 0);
+                        this.extendedUploadCallbacksEnabled = C16320gt.A01(context21).A4v;
+                        Context context22 = (Context) c0m4.get();
+                        C24750yX.A0G(context22, 0);
+                        this.imageDownloadRetryPolicyEnabled = C16320gt.A01(context22).A5U;
+                        Context context23 = (Context) c0m4.get();
+                        C24750yX.A0G(context23, 0);
+                        this.imageDownloadTransientErrorRetryLimit = C16320gt.A01(context23).A1A;
+                        Context context24 = (Context) c0m4.get();
+                        C24750yX.A0G(context24, 0);
+                        this.imageDownloadNonTransientErrorRetryLimit = C16320gt.A01(context24).A19;
+                        Context context25 = (Context) c0m4.get();
+                        C24750yX.A0G(context25, 0);
+                        this.imageDownloadRetryOnTransient = C16320gt.A01(context25).A5T;
+                        Context context26 = (Context) c0m4.get();
+                        C24750yX.A0G(context26, 0);
+                        this.imageDownloadRetryOnTimeout = C16320gt.A01(context26).A5S;
+                        this.enableTigonLigerServiceHolder = true;
+                        Context context27 = (Context) c0m4.get();
+                        C24750yX.A0G(context27, 0);
+                        this.enableMNS = C16320gt.A01(context27).A8C;
+                        Context context28 = (Context) c0m4.get();
+                        C24750yX.A0G(context28, 0);
+                        str = C16320gt.A01(context28).A30;
+                        if (str != null) {
+                            this.urlsServedRegex = str;
+                            Context context29 = (Context) c0m4.get();
+                            C24750yX.A0G(context29, 0);
+                            this.mnsEventLoopThreadPriority = C16320gt.A01(context29).A1K;
+                            Context context30 = (Context) c0m4.get();
+                            C24750yX.A0G(context30, 0);
+                            this.mnsEventLoopThreadStartPriority = C16320gt.A01(context30).A1L;
+                            Context context31 = (Context) c0m4.get();
+                            C24750yX.A0G(context31, 0);
+                            String str2 = C16320gt.A01(context31).A2y;
+                            C16390h0.A00(str2);
+                            this.mnsPreconnectHosts = str2.split(InbandTelemetryBweEstimate.COMPACT_DEBUG_STR_DELIMITER_LEVEL_1);
+                            Context context32 = (Context) c0m4.get();
+                            C24750yX.A0G(context32, 0);
+                            this.mnsLazyInit = C16320gt.A01(context32).A8F;
+                            return;
+                        }
+                    }
+                }
+            }
+        }
+        C16390h0.A00(str);
+        throw C0RU.createAndThrow();
+    }
+}

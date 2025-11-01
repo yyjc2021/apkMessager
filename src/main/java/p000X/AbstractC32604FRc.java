@@ -1,0 +1,8 @@
+package p000X;
+
+/* renamed from: X.FRc, reason: case insensitive filesystem */
+/* loaded from: classes7.dex */
+public abstract class AbstractC32604FRc {
+    public static int A00 = -1;
+    public static Boolean A01;
+}

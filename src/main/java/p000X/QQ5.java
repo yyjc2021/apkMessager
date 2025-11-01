@@ -1,0 +1,88 @@
+package p000X;
+
+import java.io.EOFException;
+
+/* loaded from: classes10.dex */
+public final class QQ5 {
+    public int A00;
+    public int A01;
+    public int A02;
+    public int A03;
+    public long A04;
+    public final int[] A05 = new int[255];
+    public final C6OJ A06 = AbstractC50863Ofy.A0R(255);
+
+    public boolean A00(InterfaceC56108Rw8 interfaceC56108Rw8, long j) {
+        AbstractC116205dI.A05(AnonymousClass001.A1O((interfaceC56108Rw8.B6d() > interfaceC56108Rw8.B55() ? 1 : (interfaceC56108Rw8.B6d() == interfaceC56108Rw8.B55() ? 0 : -1))));
+        C6OJ c6oj = this.A06;
+        c6oj.A0V(4);
+        while (true) {
+            if (j != -1 && interfaceC56108Rw8.B6d() + 4 >= j) {
+                break;
+            }
+            try {
+                if (!interfaceC56108Rw8.Cgr(c6oj.A02, 0, 4, true)) {
+                    break;
+                }
+                c6oj.A0X(0);
+                if (c6oj.A0L() == 1332176723) {
+                    interfaceC56108Rw8.Cs1();
+                    return true;
+                }
+                interfaceC56108Rw8.DB5(1);
+            } catch (EOFException unused) {
+            }
+        }
+        do {
+            if (j != -1 && interfaceC56108Rw8.B6d() >= j) {
+                break;
+            }
+        } while (interfaceC56108Rw8.DB0(1) != -1);
+        return false;
+    }
+
+    public boolean A01(InterfaceC56108Rw8 interfaceC56108Rw8, boolean z) throws C152217Ae, EOFException {
+        this.A03 = 0;
+        this.A04 = 0L;
+        this.A02 = 0;
+        this.A01 = 0;
+        this.A00 = 0;
+        C6OJ c6oj = this.A06;
+        c6oj.A0V(27);
+        try {
+            if (!interfaceC56108Rw8.Cgr(c6oj.A02, 0, 27, z) || c6oj.A0L() != 1332176723) {
+                return false;
+            }
+            if (c6oj.A0B() != 0) {
+                if (z) {
+                    return false;
+                }
+                throw C152217Ae.A01("unsupported bit stream revision");
+            }
+            this.A03 = c6oj.A0B();
+            this.A04 = c6oj.A0I();
+            c6oj.A0J();
+            c6oj.A0J();
+            c6oj.A0J();
+            int iA0B = c6oj.A0B();
+            this.A02 = iA0B;
+            this.A01 = iA0B + 27;
+            c6oj.A0V(iA0B);
+            if (!interfaceC56108Rw8.Cgr(c6oj.A02, 0, iA0B, z)) {
+                return false;
+            }
+            for (int i = 0; i < this.A02; i++) {
+                int[] iArr = this.A05;
+                int iA0B2 = c6oj.A0B();
+                iArr[i] = iA0B2;
+                this.A00 += iA0B2;
+            }
+            return true;
+        } catch (EOFException e) {
+            if (z) {
+                return false;
+            }
+            throw e;
+        }
+    }
+}

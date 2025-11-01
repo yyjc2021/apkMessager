@@ -1,0 +1,283 @@
+package p000X;
+
+import com.facebook.acra.util.minidump.MinidumpReader;
+import com.facebook.privacy.e2ee.EncryptedBlob;
+import com.facebookpay.offsite.models.message.MessageAvailabilityResponseId$Companion;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: X.MKu, reason: case insensitive filesystem */
+/* loaded from: classes9.dex */
+public final class EnumC46668MKu implements AnonymousClass088 {
+    public static final /* synthetic */ EnumC46668MKu[] A00;
+    public static final EnumC46668MKu A01;
+    public static final EnumC46668MKu A02;
+    public static final EnumC46668MKu A03;
+    public static final EnumC46668MKu A04;
+    public static final EnumC46668MKu A05;
+    public static final EnumC46668MKu A06;
+    public static final EnumC46668MKu A07;
+    public static final EnumC46668MKu A08;
+    public static final EnumC46668MKu A09;
+    public static final EnumC46668MKu A0A;
+    public static final EnumC46668MKu A0B;
+    public static final EnumC46668MKu A0C;
+    public static final EnumC46668MKu A0D;
+    public static final EnumC46668MKu A0E;
+    public static final EnumC46668MKu A0F;
+    public static final EnumC46668MKu A0G;
+    public static final EnumC46668MKu A0H;
+    public static final EnumC46668MKu A0I;
+    public static final EnumC46668MKu A0J;
+    public static final EnumC46668MKu A0K;
+    public static final EnumC46668MKu A0L;
+    public static final EnumC46668MKu A0M;
+    public static final EnumC46668MKu A0N;
+    public static final EnumC46668MKu A0O;
+    public static final EnumC46668MKu A0P;
+    public static final EnumC46668MKu A0Q;
+    public static final EnumC46668MKu A0R;
+    public static final EnumC46668MKu A0S;
+    public static final EnumC46668MKu A0T;
+    public static final EnumC46668MKu A0U;
+    public static final EnumC46668MKu A0V;
+    public static final EnumC46668MKu A0W;
+    public static final EnumC46668MKu A0X;
+    public static final EnumC46668MKu A0Y;
+    public static final EnumC46668MKu A0Z;
+    public static final EnumC46668MKu A0a;
+    public static final EnumC46668MKu A0b;
+    public static final EnumC46668MKu A0c;
+    public static final EnumC46668MKu A0d;
+    public static final EnumC46668MKu A0e;
+    public static final EnumC46668MKu A0f;
+    public static final EnumC46668MKu A0g;
+    public static final EnumC46668MKu A0h;
+    public static final EnumC46668MKu A0i;
+    public static final EnumC46668MKu A0j;
+    public static final EnumC46668MKu A0k;
+    public static final EnumC46668MKu A0l;
+    public static final EnumC46668MKu A0m;
+    public static final EnumC46668MKu A0n;
+    public static final EnumC46668MKu A0o;
+    public static final EnumC46668MKu A0p;
+    public static final EnumC46668MKu A0q;
+    public static final EnumC46668MKu A0r;
+    public static final EnumC46668MKu A0s;
+    public static final EnumC46668MKu A0t;
+    public static final EnumC46668MKu A0u;
+    public static final EnumC46668MKu A0v;
+    public static final EnumC46668MKu A0w;
+    public static final EnumC46668MKu A0x;
+    public static final EnumC46668MKu A0y;
+    public static final EnumC46668MKu A0z;
+    public static final EnumC46668MKu A10;
+    public static final EnumC46668MKu A11;
+    public static final EnumC46668MKu A12;
+    public static final EnumC46668MKu A13;
+    public final String mValue;
+
+    static {
+        EnumC46668MKu[] enumC46668MKuArr = new EnumC46668MKu[117];
+        EnumC46668MKu enumC46668MKuA00 = A00("APP_BECOME_ACTIVE", "app_become_active", 0);
+        EnumC46668MKu enumC46668MKuA002 = A00("APP_RESIGN_ACTIVE", "app_resign_active", 1);
+        EnumC46668MKu enumC46668MKuA003 = A00("ARCADE_CORE_LOOP_IMPRESSION", "arcade_core_loop_impression", 2);
+        EnumC46668MKu enumC46668MKuA004 = A00("ARCADE_CORE_LOOP_NEXT_CLICK", "arcade_core_loop_next_click", 3);
+        EnumC46668MKu enumC46668MKuA005 = A00("BOT_SUBSCRIBE_DIALOG_ACCEPTED", "bot_subscribe_dialog_accepted", 4);
+        A01 = enumC46668MKuA005;
+        EnumC46668MKu enumC46668MKuA006 = A00("BOT_SUBSCRIBE_DIALOG_CANCELLED", "bot_subscribe_dialog_cancelled", 5);
+        A02 = enumC46668MKuA006;
+        EnumC46668MKu enumC46668MKuA007 = A00("BOT_SUBSCRIBE_DIALOG_SHOWN", "bot_subscribe_dialog_shown", 6);
+        A03 = enumC46668MKuA007;
+        EnumC46668MKu enumC46668MKuA008 = A00("CLOUD_GAMING_TOS_SHOW", "cloud_gaming_tos_show", 7);
+        EnumC46668MKu enumC46668MKuA009 = A00("CONSUME_INITIATED", "consume_initiated", 8);
+        A04 = enumC46668MKuA009;
+        EnumC46668MKu enumC46668MKuA0010 = A00("CONSUME_SUCCESSFUL", "consume_successful", 9);
+        A05 = enumC46668MKuA0010;
+        EnumC46668MKu enumC46668MKuA0011 = A00("CONSUME_UNSUCCESSFUL", "consume_unsuccessful", 10);
+        A06 = enumC46668MKuA0011;
+        EnumC46668MKu enumC46668MKuA0012 = A00("DATA_USAGE_DIALOG_CANCEL", "data_usage_dialog_cancel", 11);
+        A07 = enumC46668MKuA0012;
+        EnumC46668MKu enumC46668MKuA0013 = A00("DATA_USAGE_DIALOG_CONTINUE", "data_usage_dialog_continue", 12);
+        A08 = enumC46668MKuA0013;
+        EnumC46668MKu enumC46668MKuA0014 = A00("DATA_USAGE_DIALOG_SHOWN", "data_usage_dialog_shown", 13);
+        A09 = enumC46668MKuA0014;
+        EnumC46668MKu enumC46668MKuA0015 = A00("EXIT_GAME_BUTTON", "exit_game_button", 14);
+        A0A = enumC46668MKuA0015;
+        EnumC46668MKu enumC46668MKuA0016 = A00("FLYTRAP_REPORT_STARTED", "flytrap_report_started", 15);
+        EnumC46668MKu enumC46668MKuA0017 = A00("FUNNEL_END", "funnel_end", 16);
+        EnumC46668MKu enumC46668MKuA0018 = A00("GAME_ACTIVE", "game_active", 17);
+        A0B = enumC46668MKuA0018;
+        EnumC46668MKu enumC46668MKuA0019 = A00("GAME_BACKGROUNDED", "game_backgrounded", 18);
+        A0C = enumC46668MKuA0019;
+        EnumC46668MKu enumC46668MKuA0020 = A00("GAME_CONTAINER_CLOSE", "game_container_close", 19);
+        EnumC46668MKu enumC46668MKuA0021 = A00("GAME_CONTEXT_UPDATE", "game_context_update", 20);
+        A0D = enumC46668MKuA0021;
+        EnumC46668MKu enumC46668MKuA0022 = A00("GAME_FOREGROUNDED", "game_foregrounded", 21);
+        A0E = enumC46668MKuA0022;
+        EnumC46668MKu enumC46668MKuA0023 = A00("GAME_HOST_START", "game_host_start", 22);
+        A0F = enumC46668MKuA0023;
+        EnumC46668MKu enumC46668MKuA0024 = A00("GAME_INFO_CHECK_FAILURE", "game_info_check_failure", 23);
+        A0G = enumC46668MKuA0024;
+        EnumC46668MKu enumC46668MKuA0025 = A00("GAME_INFO_CHECK_PASS", "game_info_check_pass", 24);
+        A0H = enumC46668MKuA0025;
+        System.arraycopy(new EnumC46668MKu[]{enumC46668MKuA00, enumC46668MKuA002, enumC46668MKuA003, enumC46668MKuA004, enumC46668MKuA005, enumC46668MKuA006, enumC46668MKuA007, enumC46668MKuA008, enumC46668MKuA009, enumC46668MKuA0010, enumC46668MKuA0011, enumC46668MKuA0012, enumC46668MKuA0013, enumC46668MKuA0014, enumC46668MKuA0015, enumC46668MKuA0016, enumC46668MKuA0017, enumC46668MKuA0018, enumC46668MKuA0019, enumC46668MKuA0020, enumC46668MKuA0021, enumC46668MKuA0022, enumC46668MKuA0023, enumC46668MKuA0024, enumC46668MKuA0025, A00("GAME_INFO_FETCH", "game_info_fetch", 25), A00("GAME_INFO_FETCH_END", "game_info_fetch_end", 26)}, 0, enumC46668MKuArr, 0, 27);
+        EnumC46668MKu enumC46668MKuA0026 = A00("GAME_INFO_QUERY_FAILURE", "game_info_query_failure", 27);
+        A0I = enumC46668MKuA0026;
+        EnumC46668MKu enumC46668MKuA0027 = A00("GAME_INFO_QUERY_START", "game_info_query_start", 28);
+        A0J = enumC46668MKuA0027;
+        EnumC46668MKu enumC46668MKuA0028 = A00("GAME_INFO_QUERY_SUCCESS", "game_info_query_success", 29);
+        A0K = enumC46668MKuA0028;
+        EnumC46668MKu enumC46668MKuA0029 = A00("GAME_LIST_DISMISS", "game_list_dismiss", 30);
+        EnumC46668MKu enumC46668MKuA0030 = A00("GAME_LOADING_VIEW_COMPLETED", "game_loading_view_completed", 31);
+        A0L = enumC46668MKuA0030;
+        EnumC46668MKu enumC46668MKuA0031 = A00("GAME_PARAM_CHANGE", "game_param_change", 32);
+        A0M = enumC46668MKuA0031;
+        EnumC46668MKu enumC46668MKuA0032 = A00("GAME_PLAY_ALL_MATCHES", "game_play_all_matches", 33);
+        EnumC46668MKu enumC46668MKuA0033 = A00("GAME_PLAY_END", "game_play_end", 34);
+        EnumC46668MKu enumC46668MKuA0034 = A00("GAME_PLAY_START", "game_play_start", 35);
+        A0N = enumC46668MKuA0034;
+        EnumC46668MKu enumC46668MKuA0035 = A00("GAME_READY", "game_ready", 36);
+        A0O = enumC46668MKuA0035;
+        EnumC46668MKu enumC46668MKuA0036 = A00("GAME_SWITCH", "game_switch", 37);
+        EnumC46668MKu enumC46668MKuA0037 = A00("GAME_SWITCH_DIALOG_ACCEPTED", "game_switch_dialog_accepted", 38);
+        A0P = enumC46668MKuA0037;
+        EnumC46668MKu enumC46668MKuA0038 = A00("GAME_SWITCH_DIALOG_DISSMISSED", "game_switch_dialog_dissmissed", 39);
+        EnumC46668MKu enumC46668MKuA0039 = A00("GAME_SWITCH_DIALOG_SHOWN", "game_switch_dialog_shown", 40);
+        EnumC46668MKu enumC46668MKuA0040 = A00("GAME_URL_LOAD_DOM_CONTENT_LOADED", "game_url_load_dom_content_loaded", 41);
+        EnumC46668MKu enumC46668MKuA0041 = A00("GAME_URL_LOAD_FINISHED", "game_url_load_finished", 42);
+        EnumC46668MKu enumC46668MKuA0042 = A00("GAME_URL_LOAD_STARTED", "game_url_load_started", 43);
+        A0Q = enumC46668MKuA0042;
+        EnumC46668MKu enumC46668MKuA0043 = A00("GAME_URL_NULL_OR_EMPTY", "game_url_null_or_empty", 44);
+        A0R = enumC46668MKuA0043;
+        EnumC46668MKu enumC46668MKuA0044 = A00("GAME_WEB_CLIENT_ERROR", "game_web_client_error", 45);
+        A0S = enumC46668MKuA0044;
+        EnumC46668MKu enumC46668MKuA0045 = A00("GAME_WEB_CLIENT_RETRIED", "game_web_client_retried", 46);
+        A0T = enumC46668MKuA0045;
+        System.arraycopy(new EnumC46668MKu[]{enumC46668MKuA0026, enumC46668MKuA0027, enumC46668MKuA0028, enumC46668MKuA0029, enumC46668MKuA0030, enumC46668MKuA0031, enumC46668MKuA0032, enumC46668MKuA0033, enumC46668MKuA0034, enumC46668MKuA0035, enumC46668MKuA0036, enumC46668MKuA0037, enumC46668MKuA0038, enumC46668MKuA0039, enumC46668MKuA0040, enumC46668MKuA0041, enumC46668MKuA0042, enumC46668MKuA0043, enumC46668MKuA0044, enumC46668MKuA0045, A00("GAMER_PROFILE_GRANT_EXISTING_TOS_DARK", "gamer_profile_grant_existing_tos_dark", 47), A00("GAMER_PROFILE_SHOW_EXISTING_TOS_DARK", "gamer_profile_show_existing_tos_dark", 48), A00("GAMING_TAB_CORE_LOOP_BS_BUTTON_CLICK", "gamint_tab_core_loop_bs_button_click", 49), A00("GAMING_TAB_CORE_LOOP_BS_GAME_CLICK", "gamint_tab_core_loop_bs_game_click", 50), A00("GAMING_TAB_CORE_LOOP_BS_IMPRESSION", "gaming_tab_core_loop_bs_impression", 51), A00("GAMING_TAB_CORE_LOOP_BUTTON_CLICK", "gamint_tab_core_loop_button_click", 52), A00("GAMING_TAB_CORE_LOOP_IMPRESSION", "gamint_tab_core_loop_impression", 53)}, 0, enumC46668MKuArr, 27, 27);
+        EnumC46668MKu enumC46668MKuA0046 = A00("HEARTBEAT", "heartbeat", 54);
+        A0U = enumC46668MKuA0046;
+        EnumC46668MKu enumC46668MKuA0047 = A00("HORIZON_AVATAR_REWARD_EQUIP", "horizon_avatar_reward_equip", 55);
+        EnumC46668MKu enumC46668MKuA0048 = A00("HORIZON_AVATAR_REWARD_PREVIEW", "horizon_avatar_reward_preview", 56);
+        EnumC46668MKu enumC46668MKuA0049 = A00("HORIZON_CORE_LOOP_ELIGIBILITY_CHECK_CORE_LOOP_UNIT_NO_DATA", "horizon_core_loop_eligibility_check_core_loop_unit_no_data", 57);
+        EnumC46668MKu enumC46668MKuA0050 = A00("HORIZON_CORE_LOOP_ELIGIBILITY_CHECK_CORE_LOOP_UNIT_NOT_AVAILABLE", "horizon_core_loop_eligibility_check_core_loop_unit_not_available", 58);
+        EnumC46668MKu enumC46668MKuA0051 = A00("HORIZON_CORE_LOOP_ELIGIBILITY_CHECK_FAILED_QE_EVALUATION", "horizon_core_loop_eligibility_check_FAILED_QE_EVALUATION", 59);
+        EnumC46668MKu enumC46668MKuA0052 = A00("HORIZON_CORE_LOOP_ELIGIBILITY_CHECK_GK_PASSED", "horizon_core_loop_eligibility_check_gk_passed", 60);
+        EnumC46668MKu enumC46668MKuA0053 = A00("HORIZON_CORE_LOOP_ELIGIBILITY_CHECK_GK_RESULT", "horizon_core_loop_eligibility_check_gk_result", 61);
+        EnumC46668MKu enumC46668MKuA0054 = A00("HORIZON_CORE_LOOP_ELIGIBILITY_CHECK_NO_HZ_PROFILE", "horizon_core_loop_eligibility_check_no_hz_profile", 62);
+        EnumC46668MKu enumC46668MKuA0055 = A00("HORIZON_CORE_LOOP_ELIGIBILITY_CHECK_NOT_PASS_GAME_CHECK", "horizon_core_loop_eligibility_check_not_pass_game_check", 63);
+        EnumC46668MKu enumC46668MKuA0056 = A00("HORIZON_CORE_LOOP_ELIGIBILITY_CHECK_PASSED_QE_EVALUATION", "horizon_core_loop_eligibility_check_passed_qe_evaluation", 64);
+        EnumC46668MKu enumC46668MKuA0057 = A00("HORIZON_CORE_LOOP_ELIGIBILITY_CHECK_START", "horizon_core_loop_eligibility_check_start", 65);
+        EnumC46668MKu enumC46668MKuA0058 = A00("HORIZON_FAILED_TO_GENERATE_CORE_LOOP_QUEST_CARD_DATA", "horizon_failed_to_generate_core_loop_quest_card_data", 66);
+        EnumC46668MKu enumC46668MKuA0059 = A00("HORIZON_GOAL_COMPLETE", "horizon_goal_complete", 67);
+        EnumC46668MKu enumC46668MKuA0060 = A00("HORIZON_GOAL_INIT", "horizon_goal_init", 68);
+        EnumC46668MKu enumC46668MKuA0061 = A00("HORIZON_GOAL_UPDATE", "horizon_goal_update", 69);
+        EnumC46668MKu enumC46668MKuA0062 = A00("HORIZON_QUEST_COMPLETE_BS_DISMISS_CLICK", "horizon_quest_complete_bs_dismiss_click", 70);
+        EnumC46668MKu enumC46668MKuA0063 = A00("HORIZON_QUEST_COMPLETE_BS_EQUIP_CLICK", "horizon_quest_complete_bs_equip_click", 71);
+        EnumC46668MKu enumC46668MKuA0064 = A00("HORIZON_QUEST_COMPLETE_BS_IMPRESSION", "horizon_quest_complete_bs_impression", 72);
+        EnumC46668MKu enumC46668MKuA0065 = A00("HORIZON_QUEST_COMPLETE_TOAST_BUTTON_CLICK", "horizon_quest_complete_toast_button_click", 73);
+        EnumC46668MKu enumC46668MKuA0066 = A00("HORIZON_QUEST_COMPLETE_TOAST_IMPRESSION", "horizon_quest_complete_toast_impression", 74);
+        EnumC46668MKu enumC46668MKuA0067 = A00("HORIZON_STAT_ENTRY_UPDATE", "horizon_stat_entry_update", 75);
+        EnumC46668MKu enumC46668MKuA0068 = A00("IAB_CLIENT_WEBVIEW_ERROR", "iab_client_webview_error", 76);
+        EnumC46668MKu enumC46668MKuA0069 = A00("INDEX_HTML_LOAD_END", "index_html_load_end", 77);
+        A0V = enumC46668MKuA0069;
+        EnumC46668MKu enumC46668MKuA0070 = A00("INDEX_HTML_LOAD_START", "index_html_load_start", 78);
+        A0W = enumC46668MKuA0070;
+        EnumC46668MKu enumC46668MKuA0071 = A00("INIT_ASYNC", "init_async", 79);
+        A0X = enumC46668MKuA0071;
+        EnumC46668MKu enumC46668MKuA0072 = A00("LOADING_STARTED", "loading_started", 80);
+        System.arraycopy(new EnumC46668MKu[]{enumC46668MKuA0046, enumC46668MKuA0047, enumC46668MKuA0048, enumC46668MKuA0049, enumC46668MKuA0050, enumC46668MKuA0051, enumC46668MKuA0052, enumC46668MKuA0053, enumC46668MKuA0054, enumC46668MKuA0055, enumC46668MKuA0056, enumC46668MKuA0057, enumC46668MKuA0058, enumC46668MKuA0059, enumC46668MKuA0060, enumC46668MKuA0061, enumC46668MKuA0062, enumC46668MKuA0063, enumC46668MKuA0064, enumC46668MKuA0065, enumC46668MKuA0066, enumC46668MKuA0067, enumC46668MKuA0068, enumC46668MKuA0069, enumC46668MKuA0070, enumC46668MKuA0071, enumC46668MKuA0072}, 0, enumC46668MKuArr, 54, 27);
+        A0Y = enumC46668MKuA0072;
+        EnumC46668MKu enumC46668MKuA0073 = A00(MessageAvailabilityResponseId$Companion.NOT_SUPPORTED, "not_supported", 81);
+        EnumC46668MKu enumC46668MKuA0074 = A00("PLAY_FUNNEL_END", "play_funnel_end", 82);
+        A0Z = enumC46668MKuA0074;
+        EnumC46668MKu enumC46668MKuA0075 = A00("PLAY_FUNNEL_START", "play_funnel_start", 83);
+        A0a = enumC46668MKuA0075;
+        EnumC46668MKu enumC46668MKuA0076 = A00("PRIVACY_INFO_GRANT_PERMISSIONS", "privacy_info_grant_permissions", 84);
+        A0b = enumC46668MKuA0076;
+        EnumC46668MKu enumC46668MKuA0077 = A00("PRIVACY_INFO_SHOW", "privacy_info_show", 85);
+        A0c = enumC46668MKuA0077;
+        EnumC46668MKu enumC46668MKuA0078 = A00("PURCHASE_INITIATED", "purchase_initiated", 86);
+        A0d = enumC46668MKuA0078;
+        EnumC46668MKu enumC46668MKuA0079 = A00("PURCHASE_SUCCESSFUL", "purchase_successful", 87);
+        A0e = enumC46668MKuA0079;
+        EnumC46668MKu enumC46668MKuA0080 = A00("PURCHASE_UNSUCCESSFUL", "purchase_unsuccessful", 88);
+        A0f = enumC46668MKuA0080;
+        EnumC46668MKu enumC46668MKuA0081 = A00("QUICKSILVER_END", "quicksilver_end", 89);
+        EnumC46668MKu enumC46668MKuA0082 = A00("QUICKSILVER_START", "quicksilver_start", 90);
+        A0g = enumC46668MKuA0082;
+        EnumC46668MKu enumC46668MKuA0083 = A00("RECEIVE_GENERIC_EVENT", "receive_generic_event", 91);
+        A0h = enumC46668MKuA0083;
+        EnumC46668MKu enumC46668MKuA0084 = A00("REGISTER_SCREENSHOT_PROVIDER", "register_screenshot_provider", 92);
+        A0i = enumC46668MKuA0084;
+        EnumC46668MKu enumC46668MKuA0085 = A00("RESOLVED_INIT_ASYNC", "resolved_init_async", 93);
+        A0j = enumC46668MKuA0085;
+        EnumC46668MKu enumC46668MKuA0086 = A00("RETRY_LOAD_BACK_BUTTON_CLICK", "retry_load_back_button_click", 94);
+        A0k = enumC46668MKuA0086;
+        EnumC46668MKu enumC46668MKuA0087 = A00("RETRY_LOAD_BUTTON_CLICK", "retry_load_button_click", 95);
+        A0l = enumC46668MKuA0087;
+        EnumC46668MKu enumC46668MKuA0088 = A00("RETRY_LOAD_BUTTON_IMPRESSION", "retry_load_button_impression", 96);
+        A0m = enumC46668MKuA0088;
+        EnumC46668MKu enumC46668MKuA0089 = A00("SCREENSHOT_CAPTURE_BUTTON_CLICK", "screenshot_capture_button_click", 97);
+        A0n = enumC46668MKuA0089;
+        EnumC46668MKu enumC46668MKuA0090 = A00("SCREENSHOT_DETECTED", "screenshot_detected", 98);
+        A0o = enumC46668MKuA0090;
+        EnumC46668MKu enumC46668MKuA0091 = A00("SDK_INFO_FAILED", "sdk_info_failed", 99);
+        A0p = enumC46668MKuA0091;
+        EnumC46668MKu enumC46668MKuA0092 = A00("SDK_INFO_SUCCEEDED", "sdk_info_succeeded", 100);
+        A0q = enumC46668MKuA0092;
+        EnumC46668MKu enumC46668MKuA0093 = A00("SDK_PROMISE_REJECT", "sdk_promise_reject", 101);
+        EnumC46668MKu enumC46668MKuA0094 = A00("SHARE_BUTTON_TAPPED", "share_button_tapped", 102);
+        EnumC46668MKu enumC46668MKuA0095 = A00("SHARE_LINK_COPIED", "share_link_copied", 103);
+        A0r = enumC46668MKuA0095;
+        EnumC46668MKu enumC46668MKuA0096 = A00("SHARE_MENU_CLOSE_TAP", "share_menu_close_tap", EncryptedBlob.ENCRYPTED_DEK_LENGTH_VERSION1);
+        A0s = enumC46668MKuA0096;
+        EnumC46668MKu enumC46668MKuA0097 = A00("SHARE_MENU_HIDE", "share_menu_hide", 105);
+        A0t = enumC46668MKuA0097;
+        EnumC46668MKu enumC46668MKuA0098 = A00("SHARE_MENU_SHARE_GAME_FACEBOOK_TAP", "share_menu_share_game_facebook_tap", 106);
+        A0u = enumC46668MKuA0098;
+        EnumC46668MKu enumC46668MKuA0099 = A00("SHARE_MENU_SHARE_GAME_MESSENGER_TAP", "share_menu_share_game_messenger_tap", 107);
+        System.arraycopy(new EnumC46668MKu[]{enumC46668MKuA0073, enumC46668MKuA0074, enumC46668MKuA0075, enumC46668MKuA0076, enumC46668MKuA0077, enumC46668MKuA0078, enumC46668MKuA0079, enumC46668MKuA0080, enumC46668MKuA0081, enumC46668MKuA0082, enumC46668MKuA0083, enumC46668MKuA0084, enumC46668MKuA0085, enumC46668MKuA0086, enumC46668MKuA0087, enumC46668MKuA0088, enumC46668MKuA0089, enumC46668MKuA0090, enumC46668MKuA0091, enumC46668MKuA0092, enumC46668MKuA0093, enumC46668MKuA0094, enumC46668MKuA0095, enumC46668MKuA0096, enumC46668MKuA0097, enumC46668MKuA0098, enumC46668MKuA0099}, 0, enumC46668MKuArr, 81, 27);
+        A0v = enumC46668MKuA0099;
+        EnumC46668MKu enumC46668MKuA00100 = A00("SHARE_MENU_SHOW", "share_menu_show", MinidumpReader.MODULE_FULL_SIZE);
+        A0w = enumC46668MKuA00100;
+        EnumC46668MKu enumC46668MKuA00101 = A00("SHORTCUT_API_CHECK", "shortcut_api_check", 109);
+        A0x = enumC46668MKuA00101;
+        EnumC46668MKu enumC46668MKuA00102 = A00("SHORTCUT_CREATED", "shortcut_created", 110);
+        A0y = enumC46668MKuA00102;
+        EnumC46668MKu enumC46668MKuA00103 = A00("SHORTCUT_DIALOG_ACCEPTED", "shortcut_dialog_accepted", 111);
+        A0z = enumC46668MKuA00103;
+        EnumC46668MKu enumC46668MKuA00104 = A00("SHORTCUT_DIALOG_CANCELLED", "shortcut_dialog_cancelled", 112);
+        A10 = enumC46668MKuA00104;
+        EnumC46668MKu enumC46668MKuA00105 = A00("SHORTCUT_DIALOG_SHOWN", "shortcut_dialog_shown", 113);
+        A11 = enumC46668MKuA00105;
+        EnumC46668MKu enumC46668MKuA00106 = A00("TOOL_BAR_BUTTON_CLICKED", "tool_bar_button_clicked", 114);
+        EnumC46668MKu enumC46668MKuA00107 = A00("WEBVIEW_CRASH", "webview_crash", 115);
+        A12 = enumC46668MKuA00107;
+        EnumC46668MKu enumC46668MKuA00108 = A00("WEBVIEW_FIRST_USER_INTERACTION", "webview_first_user_interaction", 116);
+        System.arraycopy(new EnumC46668MKu[]{enumC46668MKuA00100, enumC46668MKuA00101, enumC46668MKuA00102, enumC46668MKuA00103, enumC46668MKuA00104, enumC46668MKuA00105, enumC46668MKuA00106, enumC46668MKuA00107, enumC46668MKuA00108}, 0, enumC46668MKuArr, MinidumpReader.MODULE_FULL_SIZE, 9);
+        A13 = enumC46668MKuA00108;
+        A00 = enumC46668MKuArr;
+    }
+
+    public EnumC46668MKu(String str, int i, String str2) {
+        this.mValue = str2;
+    }
+
+    public static EnumC46668MKu A00(String str, String str2, int i) {
+        return new EnumC46668MKu(str, i, str2);
+    }
+
+    public static EnumC46668MKu valueOf(String str) {
+        return (EnumC46668MKu) Enum.valueOf(EnumC46668MKu.class, str);
+    }
+
+    public static EnumC46668MKu[] values() {
+        return (EnumC46668MKu[]) A00.clone();
+    }
+
+    @Override // p000X.AnonymousClass088
+    public /* bridge */ /* synthetic */ Object getValue() {
+        return this.mValue;
+    }
+}

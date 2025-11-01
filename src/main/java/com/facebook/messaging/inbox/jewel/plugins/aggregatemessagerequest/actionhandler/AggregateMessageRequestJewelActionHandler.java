@@ -1,0 +1,10 @@
+package com.facebook.messaging.inbox.jewel.plugins.aggregatemessagerequest.actionhandler;
+
+import com.facebook.auth.usersession.FbUserSession;
+import p000X.InterfaceC875145m;
+
+/* loaded from: classes11.dex */
+public final class AggregateMessageRequestJewelActionHandler {
+    public FbUserSession A00;
+    public InterfaceC875145m A01;
+}

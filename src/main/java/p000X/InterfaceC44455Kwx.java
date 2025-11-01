@@ -1,0 +1,11 @@
+package p000X;
+
+import java.util.List;
+
+/* renamed from: X.Kwx, reason: case insensitive filesystem */
+/* loaded from: classes8.dex */
+public interface InterfaceC44455Kwx {
+    void Bmf(C0L8 c0l8, List list);
+
+    void Bmg(Object obj);
+}

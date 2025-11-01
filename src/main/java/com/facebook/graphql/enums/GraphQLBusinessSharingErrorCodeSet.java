@@ -1,0 +1,19 @@
+package com.facebook.graphql.enums;
+
+import java.util.Set;
+import p000X.AbstractC50865Og0;
+import p000X.C18O;
+
+/* loaded from: classes11.dex */
+public final class GraphQLBusinessSharingErrorCodeSet {
+    public static final Set A00;
+
+    static {
+        String[] strArr = new String[28];
+        A00 = AbstractC50865Og0.A16(new String[]{"UNSUPPORTED_IG_ATTACHMENT_TYPE"}, strArr, C18O.A1X(new String[]{"BOOST_POST_EDIT_FAILURE", "DELETE_FAILED", "EDIT_FAILED", "EMPTY_CHANNELS", "FB_POST_CREATION_FAILURE", "FB_REEL_CREATION_FAILURE", "GROUP_POST_CREATION_FAILURE", "IG_POST_CREATION_FAILURE", "IG_POST_WITHOUT_MEDIA", "IG_REEL_CREATION_FAILURE", "IG_REEL_INPUT_EMPTY_MEDIA_SOURCE", "IG_STORY_CREATION_FAILURE", "IG_STORY_INPUT_EMPTY_MEDIA_SOURCE", "INVALID_IGVC", "NO_ENT_STORY_FOR_FB_POST", "NO_ENT_VIDEO_FOR_IG_REEL", "NO_ENT_VIDEO_FOR_IG_STORY", "NO_FB_POST_PERMISSION", "NO_IG_DELETE_PERMISSION", "NO_IG_EDIT_PERMISSION", "NO_IG_POST_PERMISSION", "POST_CREATION_FAILURE", "RESHARED_POST_IS_NULL", "UNABLE_TO_CANCEL_SCHEDULE_POST", "UNABLE_TO_DELETE_POST", "UNABLE_TO_EDIT_POST", "UNABLE_TO_POST"}, strArr) ? 1 : 0, 27, 1);
+    }
+
+    public static final Set getSet() {
+        return A00;
+    }
+}

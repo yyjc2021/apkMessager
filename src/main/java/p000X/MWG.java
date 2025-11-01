@@ -1,0 +1,64 @@
+package p000X;
+
+import com.facebook.bugreporter.core.model.BugReportExtraData;
+import com.google.common.collect.ImmutableList;
+import com.google.common.collect.ImmutableMap;
+import com.meta.flytrap.attachment.model.AttachmentCounter;
+import com.meta.flytrap.attachment.model.BugReportAttachment;
+
+/* loaded from: classes9.dex */
+public final class MWG {
+    public int A00;
+    public int A01;
+    public int A02;
+    public BugReportExtraData A03;
+    public FN1 A04;
+    public ImmutableList A05;
+    public ImmutableList A06;
+    public ImmutableList A07;
+    public ImmutableList A08;
+    public ImmutableList A09;
+    public ImmutableList A0A;
+    public ImmutableMap A0B;
+    public ImmutableMap A0C;
+    public ImmutableMap A0D;
+    public ImmutableMap A0E;
+    public AttachmentCounter A0F;
+    public AttachmentCounter A0G;
+    public AttachmentCounter A0H;
+    public AttachmentCounter A0I;
+    public BugReportAttachment A0J;
+    public Boolean A0K;
+    public String A0L;
+    public String A0M;
+    public String A0N;
+    public String A0O;
+    public String A0P;
+    public String A0Q;
+    public String A0R;
+    public String A0S;
+    public String A0T;
+    public String A0U;
+    public String A0V;
+    public String A0W;
+    public String A0X;
+    public String A0Y;
+    public String A0Z;
+    public String A0a;
+    public String A0b;
+    public String A0c;
+    public String A0d;
+    public String A0e;
+    public String A0f;
+    public String A0g;
+    public String A0h;
+    public String A0i;
+    public String A0j;
+    public String A0k;
+    public String A0l;
+    public String A0m;
+    public String A0n;
+    public boolean A0o;
+    public boolean A0p;
+    public boolean A0q;
+}

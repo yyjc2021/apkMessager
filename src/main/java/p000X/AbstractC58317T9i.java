@@ -1,0 +1,102 @@
+package p000X;
+
+import com.facebook.cameracore.ardelivery.xplat.modelmanager.versionfetcher.ARDRemoteModelVersionFetcher;
+import com.facebook.common.dextricks.Constants;
+import com.facebook.proxygen.LigerSamplePolicy;
+import redex.C$StoreFenceHelper;
+
+/* renamed from: X.T9i, reason: case insensitive filesystem */
+/* loaded from: classes11.dex */
+public abstract class AbstractC58317T9i {
+    public static TUQ A00;
+    public static TUQ A01;
+    public static TUQ A02;
+    public static TUQ A03;
+    public static TUQ A04;
+    public static TUQ A05;
+    public static TUQ A06;
+    public static TUQ A07;
+    public static TUQ A08;
+    public static TUQ A09;
+    public static TUQ A0A;
+    public static TUQ A0B;
+    public static TUQ A0E;
+    public static TUQ A0F;
+    public static TUQ A0G;
+    public static TUQ A0H;
+    public static TUQ A0I;
+    public static TUQ A0J;
+    public static TUQ A0K;
+    public static TUQ A0L;
+    public static TUQ A0M;
+    public static TUQ A0N;
+    public static TUQ A0O;
+    public static TUQ A0P;
+    public static TUQ A0Q;
+    public static TUQ A0R;
+    public static TUQ A0S;
+    public static TUQ A0T;
+    public static TUQ A0U;
+    public static TUQ A0V;
+    public static TUQ A0W;
+    public static TUQ A0X;
+    public static TUQ A0Y;
+    public static TUQ A0Z;
+    public static TUQ A0a;
+    public static TUQ A0d;
+    public static TUQ A0e;
+    public static TUQ A0f;
+    public static TUQ A0g;
+    public static TUQ A0h;
+    public static TUQ A0b = TUQ.A03(false, false);
+    public static TUQ A0C = TUQ.A03(true, true);
+    public static TUQ A0D = TUQ.A02("GAv4", "GAv4-SVC");
+    public static TUQ A0c = TUQ.A01(60, 60);
+
+    static {
+        Float fValueOf = Float.valueOf(0.5f);
+        C56671SRa c56671SRa = new C56671SRa();
+        c56671SRa.A00 = fValueOf;
+        C$StoreFenceHelper.DUMMY_VOLATILE = 0;
+        A0d = new TUQ(c56671SRa, fValueOf);
+        A0E = TUQ.A00(2000, 20000);
+        A0e = TUQ.A00(2000, 2000);
+        A0F = TUQ.A00(100, 100);
+        A0G = TUQ.A01(1800000L, 120000L);
+        A0H = TUQ.A01(LigerSamplePolicy.CERT_DATA_SAMPLE_WEIGHT, LigerSamplePolicy.CERT_DATA_SAMPLE_WEIGHT);
+        A0f = TUQ.A01(120000L, 120000L);
+        A0g = TUQ.A01(7200000L, 7200000L);
+        A0I = TUQ.A01(7200000L, 7200000L);
+        A0J = TUQ.A01(32400000L, 32400000L);
+        A0K = TUQ.A00(20, 20);
+        A0L = TUQ.A00(20, 20);
+        A0M = TUQ.A02("http://www.google-analytics.com", "http://www.google-analytics.com");
+        A0N = TUQ.A02("https://ssl.google-analytics.com", "https://ssl.google-analytics.com");
+        A0O = TUQ.A02("/collect", "/collect");
+        A0P = TUQ.A02("/batch", "/batch");
+        A0Q = TUQ.A00(2036, 2036);
+        A0R = TUQ.A02("BATCH_BY_COUNT", "BATCH_BY_COUNT");
+        A0S = TUQ.A02("GZIP", "GZIP");
+        A0h = TUQ.A00(20, 20);
+        A0T = TUQ.A00(Constants.LOAD_RESULT_MIXED_MODE_ATTEMPTED, Constants.LOAD_RESULT_MIXED_MODE_ATTEMPTED);
+        A0U = TUQ.A00(Constants.LOAD_RESULT_MIXED_MODE_ATTEMPTED, Constants.LOAD_RESULT_MIXED_MODE_ATTEMPTED);
+        A0V = TUQ.A00(Constants.LOAD_RESULT_MIXED_MODE_ATTEMPTED, Constants.LOAD_RESULT_MIXED_MODE_ATTEMPTED);
+        A00 = TUQ.A02("404,502", "404,502");
+        A01 = TUQ.A00(ARDRemoteModelVersionFetcher.REQUEST_CACHE_TTL_SECONDS, ARDRemoteModelVersionFetcher.REQUEST_CACHE_TTL_SECONDS);
+        A0W = TUQ.A01(86400000L, 86400000L);
+        A02 = TUQ.A00(60000, 60000);
+        A03 = TUQ.A00(61000, 61000);
+        A04 = TUQ.A01(86400000L, 86400000L);
+        A0X = TUQ.A02("", "");
+        A0Y = TUQ.A00(0, 0);
+        A05 = TUQ.A03(false, false);
+        A06 = TUQ.A01(10000L, 10000L);
+        A07 = TUQ.A01(LigerSamplePolicy.CERT_DATA_SAMPLE_WEIGHT, LigerSamplePolicy.CERT_DATA_SAMPLE_WEIGHT);
+        A0Z = TUQ.A01(LigerSamplePolicy.CERT_DATA_SAMPLE_WEIGHT, LigerSamplePolicy.CERT_DATA_SAMPLE_WEIGHT);
+        A0a = TUQ.A01(60000L, 60000L);
+        A08 = TUQ.A01(1800000L, 1800000L);
+        A09 = TUQ.A01(86400000L, 86400000L);
+        A0A = TUQ.A01(LigerSamplePolicy.CERT_DATA_SAMPLE_WEIGHT, LigerSamplePolicy.CERT_DATA_SAMPLE_WEIGHT);
+        A0B = TUQ.A03(false, false);
+    }
+}
